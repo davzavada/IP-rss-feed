@@ -1,8 +1,49 @@
 {
- "generated": "2026-11-28T08:00:20Z",
+ "generated": "2026-11-29T07:40:39Z",
  "soud": "ns",
  "okno_od": "2026-10-01",
  "polozky": [
+  {
+   "id": "ns:AD8E5BBCB63CD7CFC1258EBD0052D701",
+   "spz": "22 Cdo 2848/2026",
+   "ecli": "ECLI:CZ:NS:2026:22.CDO.2848.2026.1",
+   "druh": "usnesení",
+   "senat": 22,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-19",
+   "zverejneno": "2026-11-28",
+   "first_seen": "2026-11-29T07:40:39Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/AD8E5BBCB63CD7CFC1258EBD0052D701?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/C447473CB32FED5EC1258EBE002112D9/$file/22%20Cdo%202848_2026.pdf?openElement",
+   "heslo": "Existence veřejně přístupné účelové komunikace vylučuje nezbytnou cestu",
+   "shrnuti": "Žalobkyně se domáhala zřízení práva nezbytné cesty přes pozemky žalovaného za účelem přístupu ke svým pozemkům a stavbám. Nejvyšší soud posuzoval otázku, zda lze podmínku nedostatečného spojení s veřejnou cestou považovat za nenaplněnou, jestliže se na sousedním pozemku nachází veřejně přístupná účelová komunikace. Dovolací soud uzavřel, že existence takové komunikace představuje dostatečné spojení s veřejnou cestou, a proto dovolání žalobkyně odmítl.",
+   "oblasti": [
+    "vecna_prava",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:31A9F3740C0FD2ABC1258EBD0052D6F9",
+   "spz": "22 Cdo 2414/2026",
+   "ecli": "ECLI:CZ:NS:2026:22.CDO.2414.2026.1",
+   "druh": "rozsudek",
+   "senat": 22,
+   "rejstrik": "Cdo",
+   "datum": "2026-10-27",
+   "zverejneno": "2026-11-28",
+   "first_seen": "2026-11-29T07:40:39Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/31A9F3740C0FD2ABC1258EBD0052D6F9?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/273DD76D59EC8DDFC1258EBE0021074B/$file/22%20Cdo%202414_2026.pdf?openElement",
+   "heslo": "Posouzení povahy stavby jako samostatné věci",
+   "shrnuti": "Dopravní rozvojové středisko ČR se soudilo s KOVOŠROT GROUP CZ o zaplacení bezdůvodného obohacení za užívání pozemků, na nichž se nacházela železniční vlečka. Nejvyšší soud řešil otázku, zda železniční vlečka představovala samostatnou věc v právním smyslu, či součást pozemku, a zda soud může převzít právní závěr ze znaleckého posudku. Dospěl k závěru, že povaha stavby je právním posouzením, které musí soud provést sám a komplexně podle relevantních kritérií.",
+   "oblasti": [
+    "vecna_prava",
+    "zavazky",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
   {
    "id": "ns:FB7325B469A2920FC1258EBC0052C04A",
    "spz": "20 Ncu 141/2026",
@@ -626,6 +667,25 @@
    "procesni": true
   },
   {
+   "id": "ns:deska:22cdo1853/2026",
+   "spz": "22 Cdo 1853/2026",
+   "druh": "rozsudek",
+   "senat": 22,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-26",
+   "zverejneno": "2026-11-26",
+   "first_seen": "2026-11-29T07:40:39Z",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_22_Cdo_1853_2026.pdf",
+   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_22_Cdo_1853_2026.pdf",
+   "heslo": "Dobrá víra v katastr nemovitostí vylučuje nezapsané věcné břemeno",
+   "shrnuti": "Žalobci se domáhali určení, že pozemek ve spoluvlastnictví žalovaných je zatížen věcným břemenem chůze a jízdy. Nejvyšší soud řešil otázku aplikace materiální publicity katastru nemovitostí a dobré víry nabyvatele věcného práva. Dospěl k závěru, že nezapsané věcné břemeno nepůsobí vůči úplatnému nabyvateli, který nabyl pozemek v dobré víře ve stav zapsaný v katastru nemovitostí.",
+   "oblasti": [
+    "vecna_prava",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
    "id": "ns:E4E48FB7D2CD361EC1258EBB0052BFF9",
    "spz": "25 Cdo 1830/2026",
    "ecli": "ECLI:CZ:NS:2026:25.CDO.1830.2026.1",
@@ -1068,6 +1128,44 @@
    "procesni": false
   },
   {
+   "id": "ns:deska:26cdo2246/2026",
+   "spz": "26 Cdo 2246/2026",
+   "druh": "rozsudek",
+   "senat": 26,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-25",
+   "zverejneno": "2026-11-25",
+   "first_seen": "2026-11-29T07:40:39Z",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_26_Cdo_2246_2026.pdf",
+   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_26_Cdo_2246_2026.pdf",
+   "heslo": "Bezdůvodné obohacení z neplatné smlouvy",
+   "shrnuti": "Stavební bytové družstvo Svatopluk se žalobou domáhalo po žalované zaplacení bezdůvodného obohacení za užívání bytových jednotek. Nejvyšší soud řešil otázku časové působnosti občanského zákoníku na nároky z bezdůvodného obohacení vyvolaného plněním na základě absolutně neplatné nájemní smlouvy uzavřené do 31. 12. 2013. Dovolací soud uzavřel, že na takové vztahy se aplikuje starý občanský zákoník z roku 1964.",
+   "oblasti": [
+    "zavazky",
+    "vecna_prava",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:deska:21cdo2446/2026",
+   "spz": "21 Cdo 2446/2026",
+   "druh": "rozsudek",
+   "senat": 21,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-25",
+   "zverejneno": "2026-11-25",
+   "first_seen": "2026-11-29T07:40:39Z",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_21_Cdo_2446_2026.pdf",
+   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_21_Cdo_2446_2026.pdf",
+   "heslo": "Porušení povinností a ochranná doba při výpovědi",
+   "shrnuti": "Žalobkyně se domáhala po žalovaném Statutárním městě Pardubice náhrady mzdy z důvodu údajného prodloužení výpovědní doby pro dočasnou pracovní neschopnost. Nejvyšší soud řešil otázku, zda se na zaměstnance v případě výpovědi pro závažné porušení povinností vztahuje ochrana spočívající v nezapočítávání ochranné doby do výpovědní doby. Dospěl k závěru, že v takovém případě se ochrana podle § 53 odst. 2 zákoníku práce neuplatní a výpovědní doba běží standardně.",
+   "oblasti": [
+    "pracovni"
+   ],
+   "procesni": false
+  },
+  {
    "id": "ns:deska:5tdo983/2026",
    "spz": "5 Tdo 983/2026",
    "druh": "rozsudek",
@@ -1440,6 +1538,25 @@
     "zavazky",
     "vecna_prava",
     "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:deska:25cdo2328/2026",
+   "spz": "25 Cdo 2328/2026",
+   "druh": "rozsudek",
+   "senat": 25,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-24",
+   "zverejneno": "2026-11-24",
+   "first_seen": "2026-11-29T07:40:39Z",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_25_Cdo_2328_2026.pdf",
+   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_25_Cdo_2328_2026.pdf",
+   "heslo": "Porušení prevenční povinnosti pořadatele sportovního turnaje",
+   "shrnuti": "Žalobce se soudil s Tělovýchovnou jednotou SLOVAN Černá Pole Brno o náhradu škody za zranění, které utrpěl při basketbalovém turnaji kvůli příliš blízko umístěné konstrukci koše. Soud řešil otázku, zda pořadatel neoficiální sportovní akce porušil prevenční povinnost podle § 2900 občanského zákoníku tím, že uspořádal hřiště v rozporu s doporučenými bezpečnostními standardy. Nejvyšší soud dospěl k závěru, že pořadatel odpovídá za škodu, neboť nezajištěním bezpečného uspořádání hřiště porušil obecnou prevenční povinnost.",
+   "oblasti": [
+    "skoda",
+    "zavazky"
    ],
    "procesni": false
   },
