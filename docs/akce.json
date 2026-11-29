@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T07:41:27+00:00",
+  "generated": "2026-11-29T07:19:12+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
@@ -7,7 +7,7 @@
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
       "pocet": 12,
-      "stazeno": "2026-11-28T07:41:19+00:00",
+      "stazeno": "2026-11-29T07:18:50+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -18,7 +18,7 @@
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
       "pocet": 9,
-      "stazeno": "2026-11-28T07:41:20+00:00",
+      "stazeno": "2026-11-29T07:18:51+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "8f9bc05f4159084c"
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 6,
-      "stazeno": "2026-11-28T07:41:25+00:00",
+      "stazeno": "2026-11-29T07:19:03+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "7316454c3487858c"
+      "otisk": "00889761b966879d"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 0,
-      "stazeno": "2026-11-28T07:41:26+00:00",
+      "stazeno": "2026-11-29T07:19:04+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d1679be9822a0030"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 1,
-      "stazeno": "2026-11-28T07:41:27+00:00",
+      "stazeno": "2026-11-29T07:19:05+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "53a07eddbd738ac0"
@@ -102,72 +102,6 @@
       "detail_pokusy": 1,
       "oblasti": [],
       "oblasti_klic": "0081288c8db5"
-    },
-    {
-      "id": "ebf7539fdeafefcbdeaa",
-      "poradatel": "CAK",
-      "datum": "2026-10-14",
-      "zacatek": "09:00",
-      "konec": "16:00",
-      "nazev": "Stanovení výživného ve specifických rodinných situacích - ekonomické souvislosti",
-      "misto": "Brno, hybridní forma (prezenčně v Kleinově paláci / online v aplikaci Cisco Webex)",
-      "forma": "hybridne",
-      "lektori": [
-        "Ing. Veronika Mindlová"
-      ],
-      "cena": "1.050,- Kč včetně DPH",
-      "anotace": "Seminář se zaměřuje na ekonomické aspekty specifických rodinných situací při stanovení výše výživného, které nelze řešit standardním postupem ani prostou aplikací doporučující tabulky Ministerstva spravedlnosti.",
-      "url": "https://www.cak.cz/akce/1309",
-      "oblasti": [
-        "rodina_dedictvi"
-      ],
-      "oblasti_klic": "2ca3839692f5",
-      "detail_pokusy": 1
-    },
-    {
-      "id": "8a844123d50e426f295c",
-      "poradatel": "CAK",
-      "datum": "2026-10-14",
-      "zacatek": "09:00",
-      "konec": "13:00",
-      "nazev": "Umělá inteligence v advokátní praxi, od základů až po takřka plnohodnotného právního asistenta",
-      "misto": "Praha, ONLINE SEMINÁŘ",
-      "forma": "online",
-      "lektori": [
-        "JUDr. Daniel Pospíšil, Ph.D."
-      ],
-      "cena": "650,- Kč včetně DPH",
-      "anotace": "Seminář představuje praktické způsoby, jak efektivně a bezpečně integrovat umělou inteligenci do každodenních pracovních procesů v advokátní praxi.",
-      "url": "https://www.cak.cz/akce/1171",
-      "detail_pokusy": 1,
-      "oblasti": [
-        "it"
-      ],
-      "oblasti_klic": "4e7307740760"
-    },
-    {
-      "id": "f5e482b4a0eacb1f6076",
-      "poradatel": "PFUK",
-      "datum": "2026-10-14",
-      "zacatek": "10:00",
-      "konec": "14:30",
-      "nazev": "Pozvánka na seminář: Umělá inteligence a její využití v praxi právníků",
-      "misto": "Justiční akademie, Hybernská 1006/18, Nové Město, 110 00 Praha 1",
-      "forma": "prezencne",
-      "lektori": [
-        "Mgr. Tomáš Fabík"
-      ],
-      "cena": "",
-      "anotace": "Seminář ukazuje, kde AI přináší skutečnou úsporu času a kde naopak zvyšuje riziko chyby. Propojuje praktickou práci s ověřitelnými zdroji, zachování profesní odpovědnosti a nezávislého právního úsudku.",
-      "url": "https://www.prf.cuni.cz/aktuality/pozvanka-na-seminar-umela-inteligence-a-jeji-vyuziti-v-praxi-pravniku",
-      "detail_pokusy": 2,
-      "z_detailu": [
-        "misto"
-      ],
-      "oblasti": [
-        "it"
-      ],
-      "oblasti_klic": "f05771e05bfb"
     },
     {
       "id": "776fbe1f1e6b9082e660",
@@ -2023,7 +1957,7 @@
       "datum": "2026-12-08",
       "zacatek": "09:00",
       "konec": "12:00",
-      "nazev": "Názor nezletilého dítěte v opatrovnickém řízení před soudem (online - živé vysílání)",
+      "nazev": "Názor nezletilého dítěte v opatrovnickém řízení před soudem",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2039,7 +1973,7 @@
       "oblasti": [
         "rodina_dedictvi"
       ],
-      "oblasti_klic": "7988f2d8ae84"
+      "oblasti_klic": "2bddc0c4631b"
     },
     {
       "id": "dab792773f90dc6edd6b",
@@ -2047,7 +1981,7 @@
       "datum": "2026-12-08",
       "zacatek": "13:00",
       "konec": "16:00",
-      "nazev": "Když léčba neproběhne podle očekávání: Odpovědnost a náhrada újmy z pohledu lékaře a pacienta (online - živé vysílání)",
+      "nazev": "Když léčba neproběhne podle očekávání: Odpovědnost a náhrada újmy z pohledu lékaře a pacienta",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2062,9 +1996,10 @@
         "misto"
       ],
       "oblasti": [
-        "skoda"
+        "skoda",
+        "spravni"
       ],
-      "oblasti_klic": "6364b02319b6"
+      "oblasti_klic": "038ac821bbff"
     },
     {
       "id": "e863c66b0c7bd79577ba",
@@ -2096,7 +2031,7 @@
       "datum": "2026-12-09",
       "zacatek": "09:00",
       "konec": "12:00",
-      "nazev": "Dětský certifikát v praxi: povinnosti zaměstnavatelů, dopady na odsouzené a možnosti právní obrany (online - živé vysílání)",
+      "nazev": "Dětský certifikát v praxi: povinnosti zaměstnavatelů, dopady na odsouzené a možnosti právní obrany",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2113,7 +2048,7 @@
         "pracovni",
         "trestni"
       ],
-      "oblasti_klic": "3fc89b2d4f63"
+      "oblasti_klic": "f95bc2e4d715"
     },
     {
       "id": "a18cbd4e4cdd2c25cf57",
@@ -2143,7 +2078,7 @@
       "datum": "2026-12-09",
       "zacatek": "13:00",
       "konec": "16:00",
-      "nazev": "AI-bezpečné právní psaní 2.0 (online - živé vysílání)",
+      "nazev": "AI-bezpečné právní psaní 2.0",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2156,10 +2091,8 @@
       "z_detailu": [
         "misto"
       ],
-      "oblasti": [
-        "it"
-      ],
-      "oblasti_klic": "03cfb7739c52"
+      "oblasti": [],
+      "oblasti_klic": "99ca123fb5e0"
     },
     {
       "id": "b5bd3ab762c24dba84ff",
@@ -2235,7 +2168,7 @@
       "datum": "2026-12-10",
       "zacatek": "13:00",
       "konec": "16:00",
-      "nazev": "AI v pracovním právu: agenda HR a právního oddělení rychleji (online - živé vysílání)",
+      "nazev": "AI v pracovním právu: agenda HR a právního oddělení rychleji",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2249,10 +2182,10 @@
         "misto"
       ],
       "oblasti": [
-        "it",
-        "pracovni"
+        "pracovni",
+        "it"
       ],
-      "oblasti_klic": "dbec8e6e3e50"
+      "oblasti_klic": "01a05d93e704"
     },
     {
       "id": "6c0cb9e845731b7ab848",
