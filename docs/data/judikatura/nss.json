@@ -1,8 +1,71 @@
 {
- "generated": "2026-11-28T08:00:20Z",
+ "generated": "2026-11-30T08:40:14Z",
  "soud": "nss",
  "okno_od": "2026-10-01",
  "polozky": [
+  {
+   "id": "nss:787909",
+   "spz": "21 As 160/2026-34",
+   "ecli": "ECLI:CZ:NSS:2026:21.As.160.2026.34",
+   "druh": "rozsudek",
+   "senat": 21,
+   "rejstrik": "As",
+   "datum": "2026-11-27",
+   "zverejneno": "2026-11-30",
+   "first_seen": "2026-11-30T08:40:14Z",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/787909",
+   "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/787909",
+   "soudce": "Tomáš Rychlý",
+   "heslo": "Včasná žádost o osvobození vylučuje zastavení pro poplatek",
+   "shrnuti": "Žalobce podal kasační stížnost proti usnesení Krajského soudu v Plzni, kterým bylo zastaveno řízení o žalobě pro nezaplacení soudního poplatku. Nejvyšší správní soud řešil otázku, zda soud může zastavit řízení pro nezaplacení poplatku, aniž by rozhodl o včas podané žádosti o osvobození od soudních poplatků. Soud dospěl k závěru, že pokud účastník podá žádost o osvobození před uplynutím lhůty k úhradě, soud o ní musí nejprve rozhodnout.",
+   "oblasti": [
+    "civilni_proces",
+    "spravni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "nss:787908",
+   "spz": "21 Azs 132/2026-37",
+   "ecli": "ECLI:CZ:NSS:2026:21.Azs.132.2026.37",
+   "druh": "usnesení",
+   "senat": 21,
+   "rejstrik": "Azs",
+   "datum": "2026-11-27",
+   "zverejneno": "2026-11-30",
+   "first_seen": "2026-11-30T08:40:14Z",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/787908",
+   "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/787908",
+   "soudce": "Radovan Havelec",
+   "heslo": "Kasační stížnost musí konkrétně zpochybňovat závěry soudu",
+   "shrnuti": "Žalobkyně se podanou kasační stížností domáhala zrušení rozsudku Krajského soudu v Praze, kterým byla zamítnuta její žaloba proti rozhodnutí žalovaného o správním vyhoštění. Nejvyšší správní soud řešil otázku přípustnosti a přijatelnosti kasačních námitek směřujících primárně proti postupu správních orgánů namísto závěrů krajského soudu. Soud dospěl k závěru, že kasační stížnost je nepřijetelná, neboť stěžovatelka neuplatnila přípustné námitky zpochybnění napadeného rozsudku.",
+   "oblasti": [
+    "socialni_cizinci",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "nss:787907",
+   "spz": "21 As 183/2026-14",
+   "ecli": "ECLI:CZ:NSS:2026:21.As.183.2026.14",
+   "druh": "usnesení",
+   "senat": 21,
+   "rejstrik": "As",
+   "datum": "2026-11-27",
+   "zverejneno": "2026-11-30",
+   "first_seen": "2026-11-30T08:40:14Z",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/787907",
+   "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/787907",
+   "soudce": "Tomáš Rychlý",
+   "heslo": "Zastavení řízení o kasační stížnosti pro nezaplacení soudního poplatku",
+   "shrnuti": "Žalobce podal kasační stížnost proti rozsudku Krajského soudu v Ostravě, aniž by současně uhradil soudní poplatek. Nejvyšší správní soud jej k úhradě řádně vyzval a poučil jej o následcích, avšak stěžovatel poplatek ve stanovené lhůtě nezaplatil. Soud proto řízení o kasační stížnosti zastavil.",
+   "oblasti": [
+    "spravni",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
   {
    "id": "nss:787906",
    "spz": "2 As 84/2026-42",
