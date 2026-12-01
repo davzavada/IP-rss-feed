@@ -1,13 +1,13 @@
 {
-  "generated": "2026-11-30T08:10:35+00:00",
+  "generated": "2026-12-01T16:02:38+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
       "zkratka": "ČAK",
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
-      "pocet": 12,
-      "stazeno": "2026-11-30T08:10:20+00:00",
+      "pocet": 11,
+      "stazeno": "2026-12-01T16:02:16+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -17,11 +17,11 @@
       "zkratka": "PF UK",
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
-      "pocet": 9,
-      "stazeno": "2026-11-30T08:10:27+00:00",
+      "pocet": 10,
+      "stazeno": "2026-12-01T16:02:21+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "8f9bc05f4159084c"
+      "otisk": "5c4fba40f4fc2334"
     },
     "EPRAVO": {
       "nazev": "epravo.cz",
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 6,
-      "stazeno": "2026-11-30T08:10:32+00:00",
+      "stazeno": "2026-12-01T16:02:25+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "537ba3f44bbd5e58"
+      "otisk": "c2f2c16cfbfb2984"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 0,
-      "stazeno": "2026-11-30T08:10:33+00:00",
+      "stazeno": "2026-12-01T16:02:26+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d1679be9822a0030"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 1,
-      "stazeno": "2026-11-30T08:10:34+00:00",
+      "stazeno": "2026-12-01T16:02:27+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "53a07eddbd738ac0"
@@ -123,51 +123,6 @@
       ],
       "oblasti": [],
       "oblasti_klic": "b00886542e8c"
-    },
-    {
-      "id": "7c35d89213f478c432a9",
-      "poradatel": "PFUK",
-      "datum": "2026-10-16",
-      "zacatek": "10:00",
-      "konec": "",
-      "nazev": "From Discontent to Conflict. Tax Reform and Fiscal Protests in Italy since the 1970s",
-      "misto": "Právnická fakulta UK, místnost č. 38",
-      "forma": "prezencne",
-      "lektori": [
-        "Dr. Lars Döpking"
-      ],
-      "cena": "",
-      "anotace": "Hostující přednáška je věnována vztahu daňového práva, demokratické politiky a historického vývoje zdanění v Itálii od 70. let 20. století. Poskytuje úvod do historie italského daňového státu a zkoumá, jak daňové reformy generovaly nespokojenost a konflikty.",
-      "url": "https://www.prf.cuni.cz/aktuality/discontent-conflict-tax-reform-and-fiscal-protests-italy-1970s",
-      "detail_pokusy": 2,
-      "z_detailu": [
-        "misto"
-      ],
-      "oblasti": [
-        "dane"
-      ],
-      "oblasti_klic": "64446543f2a3"
-    },
-    {
-      "id": "adef4c8386a4dc48ba94",
-      "poradatel": "CAK",
-      "datum": "2026-10-16",
-      "zacatek": "13:00",
-      "konec": "17:00",
-      "nazev": "Umělá inteligence v advokátní praxi, od základů až po takřka plnohodnotného právního asistenta",
-      "misto": "Liberec, CLA Czech Republic",
-      "forma": "prezencne",
-      "lektori": [
-        "JUDr. Daniel Pospíšil, Ph.D."
-      ],
-      "cena": "650,- Kč včetně DPH",
-      "anotace": "Během praktické části budou představeny konkrétní způsoby, jak lze umělou inteligenci efektivně, bezpečně a v souladu s právními předpisy integrovat do každodenních pracovních procesů v advokátní kanceláři.",
-      "url": "https://www.cak.cz/akce/1340",
-      "detail_pokusy": 2,
-      "oblasti": [
-        "it"
-      ],
-      "oblasti_klic": "128aa47b201b"
     },
     {
       "id": "c44aed0be13b44d1b20f",
@@ -1735,26 +1690,6 @@
       "oblasti_klic": "06113549a35e"
     },
     {
-      "id": "652d0acc4c735879e7b9",
-      "poradatel": "CAK",
-      "datum": "2026-12-03",
-      "zacatek": "09:00",
-      "konec": "13:00",
-      "nazev": "Přesvědčivé právní psaní I: Jak si získat čtenáře na svou stranu?",
-      "misto": "Brno, Kleinův palác - IV. poschodí, přednášková místnost",
-      "forma": "prezencne",
-      "lektori": [
-        "Mgr. Michaela Bejčková",
-        "Mgr. Štěpán Janků"
-      ],
-      "cena": "650,- Kč",
-      "anotace": "Soudci i psychologové se už roky shodují na jedné věci: při přesvědčování nezáleží jen na tom, jak silné máme argumenty, ale i zda je umíme dobře podat. Právě o tom bude tento seminář.",
-      "url": "https://www.cak.cz/akce/1335",
-      "oblasti": [],
-      "oblasti_klic": "5475fcdf5054",
-      "detail_pokusy": 2
-    },
-    {
       "id": "3042b4084a246c9b573e",
       "poradatel": "CAK",
       "datum": "2026-12-03",
@@ -2028,6 +1963,28 @@
       "oblasti_klic": "03cfb7739c52"
     },
     {
+      "id": "4d357ff2098676861578",
+      "poradatel": "PFUK",
+      "datum": "2026-12-09",
+      "zacatek": "18:30",
+      "konec": "",
+      "nazev": "Data Protection Reading Club se vrací i v zimním semestru.",
+      "misto": "Božská lahvice",
+      "forma": "prezencne",
+      "lektori": [],
+      "cena": "zdarma",
+      "anotace": "Pravidelné setkání zájemců o téma ochrany osobních údajů, tentokrát nad stanoviskem generální advokátky ve věci C-643/25 k tématu „Free digital service“.",
+      "url": "https://www.prf.cuni.cz/aktuality/data-protection-reading-club-se-vraci-i-v-zimnim-semestru",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [
+        "gdpr"
+      ],
+      "oblasti_klic": "759be00c1874"
+    },
+    {
       "id": "b5bd3ab762c24dba84ff",
       "poradatel": "CAK",
       "datum": "2026-12-10",
@@ -2119,6 +2076,33 @@
         "it"
       ],
       "oblasti_klic": "dbec8e6e3e50"
+    },
+    {
+      "id": "52fcda3455aa0f2a83f5",
+      "poradatel": "PFUK",
+      "datum": "2026-12-10",
+      "zacatek": "16:00",
+      "konec": "",
+      "nazev": "Odborné kolokvium: Aktuální rozhodovací praxe soudů ve věcech sportovních spolků – kde jsou limity spolkové autonomie?",
+      "misto": "Právnická fakulta UK, místnost č. 38",
+      "forma": "prezencne",
+      "lektori": [
+        "JUDr. Ing. Dušan Hrabánek",
+        "JUDr. David Kohout, Ph.D.",
+        "Mgr. Christián Müller",
+        "JUDr. Petr Tomášek, Ph.D., LL.M."
+      ],
+      "cena": "zdarma",
+      "anotace": "Diskuzní kolokvium je zaměřené na aktuální otázky judikatury soudů ČR ve spolkových věcech se zvláštním zaměřením na prostředí sportu. Diskutována budou témata právní povahy spolkových orgánů a rozsahu disciplinární pravomoci spolků.",
+      "url": "https://www.prf.cuni.cz/aktuality/odborne-kolokvium-aktualni-rozhodovaci-praxe-soudu-ve-vecech-sportovnich-spolku-kde-jsou",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [
+        "korporace"
+      ],
+      "oblasti_klic": "95b25caf561b"
     },
     {
       "id": "6c0cb9e845731b7ab848",

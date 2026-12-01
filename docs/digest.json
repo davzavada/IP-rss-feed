@@ -1,77 +1,105 @@
 {
-  "generated": "2026-11-11T07:25:52.733787+00:00",
-  "from": "2026-10-01",
-  "to": "2026-10-31",
-  "total": 172,
-  "covered": 5,
-  "cekajici": 2,
-  "intro": "Uplynulý měsíc přinesl řadu významných rozhodnutí Soudního dvora EU a Tribunálu v oblasti ochranných známek, autorského práva i platforem, doplněnou o podstatnou judikaturu českých soudů a odborné debaty o regulaci umělé inteligence. Pozornost se soustředila na financování kolektivní správy, ochranu soukromí v digitálním prostředí a interpretaci unijních předpisů včetně Aktu o digitálních službách.",
+  "generated": "2026-12-01T16:02:38.232332+00:00",
+  "from": "2026-11-01",
+  "to": "2026-11-30",
+  "total": 117,
+  "covered": 9,
+  "cekajici": 3,
+  "intro": "Uplynulý měsíc přinesl řadu významných rozhodnutí Soudního dvora EU a odborných analýz zaměřených na průnik duševního vlastnictví, ochrany osobních údajů a umělé inteligence. Do centra pozornosti se dostaly otázky odpovědnosti platforem, autorskoprávní limity trénování AI modelů a zpřesňování pravidel v oblasti ochranných známek a dat.",
   "blocks": [
     {
-      "title": "Financování kolektivní správy",
-      "text": "Soudní dvůr EU rozhodl, že organizace kolektivní správy nesmějí financovat sociální či kulturní služby pro osoby bez autorských práv ze srážek z příjmů z výkonu práv před jejich rozdělením. Takové financování je přípustné pouze z nerozdělitelných částek, což posiluje ochranu skutečných nositelů práv. Pro praxi to znamená nutnost úpravy interních finančních mechanismů kolektivních správců.",
+      "title": "AI a autorské právo",
+      "text": "Soudní dvůr EU a odborná literatura intenzivně řeší dopad generativní inteligence a chatbotů využívajících technologie jako RAG na autorská práva a práva vydavatelů tiskovin. Generální advokát navrhl, že použití tiskových publikací AI chatboty spadá pod ochranu vydavatelů, pokud dochází k obcházení technických opatření nebo k nahrazení původního zdroje, což posiluje pozici tvůrců obsahu vůči provozovatelům AI systémů.",
       "sources": [
         {
           "src": "sdeu",
           "label": "SDEU",
           "tag": "",
-          "title": "C-840/24 – VG Wort (Bénéficiaire des services fournis par une société de gestion collective) ",
-          "link": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62024CJ0840"
+          "title": "C-829/26 – Mobilguru",
+          "link": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62026CN0829"
+        },
+        {
+          "src": "sdeu",
+          "label": "SDEU",
+          "tag": "",
+          "title": "C-250/25 – Like Company",
+          "link": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CC0250"
+        },
+        {
+          "src": "sdeu",
+          "label": "SDEU",
+          "tag": "",
+          "title": "C-806/26 – Manchester United Fanatics Klub",
+          "link": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62026CN0806"
         }
       ]
     },
     {
-      "title": "Výjimka pro svobodu projevu",
-      "text": "Velký senát SDEU potvrdil, že svoboda projevu třetí osoby může představovat řádný důvod ospravedlňující užití označení shodného nebo podobného známce s reputací. Vnitrostátní soudy musí při střetu exkluzivních práv a svobody projevu pečlivě poměřovat všechny okolnosti případu včetně kontextu veřejného zájmu. Toto rozhodnutí poskytuje silnější argumentační základ pro kritické či parodické užití známkových chráněných symbolů.",
+      "title": "GDPR a dozorové úřady",
+      "text": "Soudní dvůr EU rozhodl, že dozorový úřad vyřizující stížnost podle GDPR je ve vztahu ke stěžovateli správcem osobních údajů, který mu musí poskytnout přístup k těmto údajům. Paušální vyloučení práva na přístup do spisu úřadu je v rozporu s unijním právem, což zvyšuje transparentnost správních postupů vůči občanům.",
+      "sources": [
+        {
+          "src": "sdeu",
+          "label": "SDEU",
+          "tag": "",
+          "title": "C-205/25 – Bayerisches Landesamt für Datenschutzaufsicht",
+          "link": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CJ0205"
+        }
+      ]
+    },
+    {
+      "title": "Odpovědnost hostingových služeb",
+      "text": "Nejvyšší soud přerušil řízení a položil Soudnímu dvoru EU předběžné otázky týkající se odpovědnosti poskytovatele hostingu za anonymní recenze zasahující do osobnostních práv. Soud zjišťuje, zda prosté upozornění poškozeného na nepravdivost obsahu zbavuje hostingovou službu výjimky z odpovědnosti a zakládá povinnost aktivně ověřovat fakta, což má zásadní význam pro provozovatele online platforem.",
+      "sources": [
+        {
+          "src": "nsoud",
+          "label": "NS",
+          "tag": "",
+          "title": "25 Cdo 354/2024",
+          "link": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/5FFBF25F6C1BB640C1258EAC0052C9A4?openDocument"
+        }
+      ]
+    },
+    {
+      "title": "Kolektivní správa práv",
+      "text": "Soudní dvůr EU ve věci VG Wort potvrdil, že příjmy z autorských práv nelze používat k financování sociálních či kulturních služeb pro osoby bez autorských práv formou srážek z těchto příjmů, ale pouze z nerozdělitelných částek. Rozhodnutí nastavuje přísnější finanční pravidla pro činnost organizací kolektivní správy v praxi.",
       "sources": [
         {
           "src": "journals",
           "label": "Časopis",
           "tag": "IIC",
-          "title": "“Inter IKEA Systems” – Decision of the Court of Justice of the European Union (Grand Chamber) 8 September 2026 – Case No. C-298/23",
-          "link": "https://doi.org/10.1007/s40319-026-01787-6"
+          "title": "“VG Wort” – Decision of the Court of Justice of the European Union (Fifth Chamber) 22 October 2026 – Case No. C-840/24",
+          "link": "https://doi.org/10.1007/s40319-026-01802-w"
         }
       ]
     },
     {
-      "title": "Automatizované profilování spotřebitelů",
-      "text": "Generální advokát SDEU navrhl, že odmítnutí platebních metod na základě automatizovaného profilování bonity spadá pod zákaz dle GDPR, pokud může zabránit uzavření smlouvy. Správce údajů nese důkazní břemeno a musí proázat přímou věcnou nezbytnost takového postupu, kterou nelze nahradit šetrnější alternativou. Pro praxi to znamená přísnější nároky na automatizované schvalovací procesy v e-commerce.",
+      "title": "Ochranné známky a zlá víra",
+      "text": "Tribunál EU se v několika rozsudcích zabýval prokazováním řádného užívání ochranných známek a posuzováním zlé víry při podávání přihlášek. Judikatura potvrzuje, že mírná stylizace slovních známek nemění jejich rozlišovací způsobilost a že podání barevných či pozměněných variant známek představuje standardní obchodní praktiku, pokud není prokazatelně prokázán úmysl obcházet práva třetích stran.",
       "sources": [
         {
           "src": "sdeu",
           "label": "SDEU",
           "tag": "",
-          "title": "C-568/25 – Universal Versand",
-          "link": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CC0568"
-        }
-      ]
-    },
-    {
-      "title": "Ochranné známky ve zlé víře",
-      "text": "Tribunál SDEU potvrdil, že přihlášení téměř totožné ochranné známky krátce po uplynutí ochranné lhůty pro dřívější známku bez legitimního obchodního důvodu naplňuje znaky přihlášky ve zlé víře. Cílem takového jednání je obvykle obcházení povinnosti prokázat skutečné užívání starší známky. Tento závěr efektivně chrání držitele dřívějších práv před zneužitím systémů průmyslového vlastnictví.",
-      "sources": [
+          "title": "T-849/25 – Excursus v. EUIPO - Bigfinite (AIZOON)",
+          "link": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025TJ0849"
+        },
         {
           "src": "sdeu",
           "label": "SDEU",
           "tag": "",
-          "title": "T-541/25 – Qingdao Ecopure Filter v. EUIPO - Waterdrop Microdrink (Waterdrop)",
-          "link": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025TJ0541"
-        }
-      ]
-    },
-    {
-      "title": "Selektivní distribuce kosmetiky",
-      "text": "Nejvyšší soud rozhodl, že podmínky selektivního distribučního systému luxusní kosmetiky vylučující prodejce porušující v minulosti ochranné známky nepředstavují zakázané omezení hospodářské soutěže. Závěr potvrzuje legálnost přísnějších kritérií pro ochranu distribučních sítí prémiových značek. Pro praxi to znamená větší jistotu při nastavování smluvních podmínek prodeje luxusního zboží.",
-      "sources": [
+          "title": "T-840/25 – Łosowski v. EUIPO - Skawiński a Tkaczyk (kombii)",
+          "link": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025TJ0840"
+        },
         {
-          "src": "journals",
-          "label": "Časopis",
-          "tag": "IIC",
-          "title": "“Chanel” – Decision of the Supreme Court of the Czech Republic (Nejvyšší soud) 30 April 2025 – Case No. 23 Cdo 1504/2024",
-          "link": "https://doi.org/10.1007/s40319-026-01792-9"
+          "src": "sdeu",
+          "label": "SDEU",
+          "tag": "",
+          "title": "T-499/25 – Maurten v. EUIPO - 226ers Sports Things (SOLID 225)",
+          "link": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025TJ0499"
         }
       ]
     }
   ],
-  "input_hash": "9be15783fc56e0e6522f2bc3339a4cd0c3ccdcb266f6b84f9e586b2d5cbc77d0"
+  "input_hash": "69025c3856b7577b469a75c8d7a594879110bc67c96ec80e31b15d7a1bdee665"
 }
