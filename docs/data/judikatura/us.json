@@ -1,8 +1,130 @@
 {
- "generated": "2026-12-01T16:15:36Z",
+ "generated": "2026-12-02T21:42:19Z",
  "soud": "us",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "us:4-2531-26_1",
+   "spz": "IV. ÚS 2531/26",
+   "ecli": "ECLI:CZ:US:2026:4.US.2531.26.1",
+   "druh": "nález",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-11",
+   "zverejneno": "2026-12-01",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "nazev": "Navrácení lhůty k podání odvolání v trestním řízení",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-2531-26_1",
+   "soudce": "Michal Bartoň",
+   "heslo": "Nesprávná informace o doručení od soudu odůvodňuje navrácení lhůty",
+   "shrnuti": "Stěžovatel napadal usnesení, kterým mu nebylo povoleno navrácení lhůty k podání odvolání. Ústavní soud shledal porušení práva na přístup k soudu zaručeného čl. 36 odst. 1 Listiny, neboť obhájce stěžovatele důvodně spoléhal na nesprávnou informaci o datu doručení poskytnutou soudem prvního stupně. Chyba státního orgánu nemůže jít k tíži stěžovatele.",
+   "oblasti": [
+    "trestni",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:3-3633-25_2",
+   "spz": "III. ÚS 3633/25",
+   "ecli": "ECLI:CZ:US:2026:3.US.3633.25.2",
+   "druh": "nález",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-12",
+   "zverejneno": "2026-12-01",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "nazev": "Úhrada nedoplatku na výživném pro nezletilé dítě na spořící účet",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-3633-25_2",
+   "soudce": "Daniela Zemanová",
+   "heslo": "Nedoplatek na běžném výživném nelze hradit na spořicí účet",
+   "shrnuti": "Stěžovatelka napadla rozsudek krajského soudu, kterým bylo rozhodnuto, že celý zpětně vyměřený nedoplatkový dluh na výživném má být uhrazen na stavební spoření nezletilého dítěte, aniž by zohlednil složku běžného výživného určeného k rukám matky. Ústavní soud shledal porušení práva na soudní ochranu podle čl. 36 odst. 1 Listiny, neboť napadené rozhodnutí postrádalo řádné odůvodnění a vykazovalo prvky svévole tím, že nerozlišilo běžnou a spořicí složku výživného.",
+   "oblasti": [
+    "rodina_dedictvi",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:3-3121-25_1",
+   "spz": "III. ÚS 3121/25",
+   "ecli": "ECLI:CZ:US:2026:3.US.3121.25.1",
+   "druh": "nález",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-29",
+   "zverejneno": "2026-12-01",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "nazev": "Extrémní nesoulad se skutkovým stavem ve sporu o pojistné plnění po požáru",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-3121-25_1",
+   "soudce": "Daniela Zemanová",
+   "heslo": "Odpovědnost zprostředkovatele za škodu způsobenou podpojištěním",
+   "shrnuti": "Stěžovatel napadal rozhodnutí obecných soudů, které zamítly jeho žalobu na náhradu škody proti zprostředkovateli pojištění za nesprávné stanovení pojistné částky vedoucí k podpojištění a krácení pojistného plnění. Ústavní soud shledal porušení práva na soudní ochranu podle čl. 36 odst. 1 Listiny, protože závěry soudů o tom, že stěžovatel požadoval co nejnižší pojistné a sám snížil pojistnou částku, jsou v extrémním nesouladu s provedenými důkazy.",
+   "oblasti": [
+    "zavazky",
+    "skoda",
+    "finance"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:3-2839-25_1",
+   "spz": "III. ÚS 2839/25",
+   "ecli": "ECLI:CZ:US:2026:3.US.2839.25.1",
+   "druh": "nález",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-19",
+   "zverejneno": "2026-12-01",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "nazev": "Odlišné rozhodnutí Nejvyššího správního soudu ve skutkově a právně obdobné věci téhož stěžovatele",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2839-25_1",
+   "soudce": "Daniela Zemanová",
+   "heslo": "Odlišné rozhodnutí v obdobné věci porušuje princip předvídatelnosti",
+   "shrnuti": "Stěžovatel Český rozhlas napadal rozsudky Nejvyššího správního soudu a Městského soudu v Praze týkající se výpočtu nároku na odpočet DPH z veřejnoprávního vysílání. Ústavní soud shledal porušení práva na soudní ochranu a spravedlivý proces, protože Nejvyšší správní soud v skutkově a právně srovnatelné věci téhož stěžovatele rozhodl odlišně od svého dřívějšího rozhodnutí, aniž by tento odklon odůvodnil. V části směřující proti rozsudku městského soudu byla ústavní stížnost odmítnuta jako nepřípustná pro možnost nápravy v dalším řízení před Nejvyšším správním soudem.",
+   "oblasti": [
+    "civilni_proces",
+    "dane"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:2-2626-26_2",
+   "spz": "II. ÚS 2626/26",
+   "ecli": "ECLI:CZ:US:2026:2.US.2626.26.2",
+   "druh": "nález",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-18",
+   "zverejneno": "2026-12-01",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "nazev": "Participační práva dítěte v řízení o vydání prozatímního rozhodnutí",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-2626-26_2",
+   "soudce": "Martin Smolek",
+   "heslo": "Participační práva dítěte v prozatímním rozhodnutí",
+   "shrnuti": "Stěžovatelka napadla prozatímní rozhodnutí o úpravě poměrů dětí kvůli nedostatečnému seznámení s vyjádřením protistrany a opomenutí participačních práv nezletilých. Ústavní soud shledal porušení práva na soudní ochranu, neboť soud nezajistil dtem skutečnou možnost vyjádřit se k věci a vycházel z neaktuálního pohovoru. Návrh na zrušení rozhodnutí byl zamítnut, protože napadené rozhodnutí již mezitím pozbylo účinků.",
+   "oblasti": [
+    "rodina_dedictvi",
+    "civilni_proces",
+    "ustavni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:1-1897-26_1",
+   "spz": "I. ÚS 1897/26",
+   "ecli": "ECLI:CZ:US:2026:1.US.1897.26.1",
+   "druh": "nález",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-19",
+   "zverejneno": "2026-12-01",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "nazev": "Přiměřenost délky zajištění majetku v trestním řízení",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1897-26_1",
+   "soudce": "Kateřina Ronovská",
+   "heslo": "Přiměřenost trvání zajištění majetku v trestním řízení",
+   "shrnuti": "Stěžovatel napadal trvání zajištění svého majetku v trestním řízení, které dosáhlo téměř devíti let. Ústavní soud neshledal porušení ústavně zaručených práv, protože délka zajištění byla způsobena objektivní složitostí trestní věci a vysokou škodou, přičemž v řízení nebyly shledány neodůvodněné průtahy na straně orgánů činných v trestním řízení.",
+   "oblasti": [
+    "trestni",
+    "vecna_prava"
+   ],
+   "procesni": false
+  },
   {
    "id": "us:Pl-24-26_2",
    "spz": "Pl. ÚS 24/26",

@@ -1,8 +1,162 @@
 {
- "generated": "2026-12-01T16:15:36Z",
+ "generated": "2026-12-02T21:42:19Z",
  "soud": "ns",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "ns:F1CBF605BED84915C1258EC10052BF8E",
+   "spz": "3 Tdo 806/2026",
+   "ecli": "ECLI:CZ:NS:2026:3.TDO.806.2026.1",
+   "druh": "usnesení",
+   "senat": 3,
+   "rejstrik": "Tdo",
+   "datum": "2026-10-21",
+   "zverejneno": "2026-12-02",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/F1CBF605BED84915C1258EC10052BF8E?openDocument",
+   "heslo": "Dovolací důvod nezakládá pouhá polemika s hodnocením důkazů",
+   "shrnuti": "Dva obvinění se domáhali zrušení odsuzujícího rozsudku pro majetkovou trestnou činnost, protože podle jejich názoru soudy nevěrohodně hodnotily stěžejní svědeckou výpověď a zatížily řízení vadou opomenutých důkazů. Nejvyšší soud rozhodl, že námitky směřující výhradně proti hodnocení důkazů a skutkovým zjištěním nelze podřadit pod uplatněné dovolací důvody, a proto dovolání odmítl. Samotná nespokojenost s rozsahem dokazování a hodnocením věrohodnosti svědka nezakládá zjevný rozpor mezi důkazy a skutkovými zjištěními.",
+   "oblasti": [
+    "civilni_proces",
+    "skoda"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:9F5D3692CA2EB6E2C1258EC10052BFAD",
+   "spz": "24 Cdo 2229/2026",
+   "ecli": "ECLI:CZ:NS:2026:24.CDO.2229.2026.1",
+   "druh": "usnesení",
+   "senat": 24,
+   "rejstrik": "Cdo",
+   "datum": "2026-10-27",
+   "zverejneno": "2026-12-02",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/9F5D3692CA2EB6E2C1258EC10052BFAD?openDocument",
+   "heslo": "Duševní porucha vylučuje způsobilost pořídit závěť",
+   "shrnuti": "Žalobce se domáhal určení, že je dědicem zůstavitelky ze závěti, přičemž zpochybnil platnost mladší závěti pořízené ve prospěch žalované s odkazem na duševní poruchu zůstavitelky. Nejvyšší soud řešil otázku posouzení platnosti závěti z hlediska způsobilosti k právnímu jednání při duševní poruše a přípustnosti dovolání směřujícího proti hodnocení důkazů. Dovolání odmítl s tím, že závěry soudů nižších stupňů o neschopnosti zůstavitelky posoudit důsledky pořízení závěti odpovídají ustálené judikatuře.",
+   "oblasti": [
+    "rodina_dedictvi",
+    "zavazky",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:9DA1F201FC7BCB4FC1258EC10052BFA4",
+   "spz": "27 Cdo 1929/2025",
+   "ecli": "ECLI:CZ:NS:2026:27.CDO.1929.2025.1",
+   "druh": "usnesení",
+   "senat": 27,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-23",
+   "zverejneno": "2026-12-02",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/9DA1F201FC7BCB4FC1258EC10052BFA4?openDocument",
+   "heslo": "Poskytnutí informací bývalým členem orgánu korporace",
+   "shrnuti": "Společnost Czech Republic Realty se v řízení domáhala po bývalé jednatelce Iloně Monferini Mančíkové poskytnutí informací o obchodním vedení. Nejvyšší soud řešil přípustnost dovolání ve věci údajně překvapivého rozhodnutí odvolacího soudu, které odmítl, neboť žalobkyně měla možnost na změnu právního názoru reagovat a sama neposkytla potřebnou součinnost. Dovolání bylo odmítnuto jako nepřípustné.",
+   "oblasti": [
+    "korporace",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:78E0AD9D1C4CD08FC1258EC10052BF9C",
+   "spz": "3 Tdo 898/2026",
+   "ecli": "ECLI:CZ:NS:2026:3.TDO.898.2026.1",
+   "druh": "usnesení",
+   "senat": 3,
+   "rejstrik": "Tdo",
+   "datum": "2026-10-21",
+   "zverejneno": "2026-12-02",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/78E0AD9D1C4CD08FC1258EC10052BF9C?openDocument",
+   "heslo": "Uplatnění nepravdivých údajů v pokusu pojistného podvodu",
+   "shrnuti": "Obviněný podal dovolání proti odsuzujícímu rozsudku za pokus přečinu pojistného podvodu, kterého se dopustil uvedením nepravdivých údajů při oznámení pojistné události. Nejvyšší soud řešil otázku naplnění objektivní i subjektivní stránky a zavinění k výši škody. Dovolání odmítl jako zjevně neopodstatněné, neboť obviněného jednání vykazovalo všechny znaky pokusu trestného činu.",
+   "oblasti": [
+    "trestni",
+    "finance"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:6A8C32705B00B068C1258EC10052BFB3",
+   "spz": "27 Cdo 1219/2026",
+   "ecli": "ECLI:CZ:NS:2026:27.CDO.1219.2026.1",
+   "druh": "usnesení",
+   "senat": 27,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-24",
+   "zverejneno": "2026-12-02",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/6A8C32705B00B068C1258EC10052BFB3?openDocument",
+   "heslo": "Nemoc jednatele nezakládá omluvitelné zmeškání lhůty",
+   "shrnuti": "Žalobce se domáhal po žalované zaplacení pohledávky z kupní smlouvy, přičemž soud vydal platební rozkaz, proti kterému žalovaná podala odpor a návrh na prominutí zmeškání lhůty z důvodu nemoci své jednatelky. Nejvyšší soud řešil otázku, zda nemoc jediného jednatele společnosti představuje omluvitelný důvod pro prominutí zmeškání lhůty, a dospěl k závěru, že závěry soudů nižších stupňů o neomluvitelnosti takového zmeškání za daných individuálních okolností odpovídají ustálené judikatuře, a proto dovolání odmítl.",
+   "oblasti": [
+    "civilni_proces",
+    "zavazky"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:68489F7ACFB41270C1258EC10052BFA8",
+   "spz": "27 Cdo 1992/2025",
+   "ecli": "ECLI:CZ:NS:2026:27.CDO.1992.2025.1",
+   "druh": "usnesení",
+   "senat": 27,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-23",
+   "zverejneno": "2026-12-02",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/68489F7ACFB41270C1258EC10052BFA8?openDocument",
+   "heslo": "Zápis v seznamu akcionářů a neplatnost usnesení valné hromady",
+   "shrnuti": "Žalobce se domáhal vyslovení neplatnosti usnesení valné hromady akciové společnosti CHILLI PEPPER, neboť mu nebylo umožněno zúčastnit se valné hromady a hlasovat na ní jako akcionáři. Nejvyšší soud řešil otázku posouzení domněnky postavení akcionáře a odmítnutí důkazů k jejímu vyvrácení. Dovolání odmítl s tím, že se akcionář nemůže domáhat neplatnosti usnesení valné hromady, pokud sám způsobil, že nebyl zapsán v seznamu akcionářů.",
+   "oblasti": [
+    "korporace",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:4E2A7E43BAE62C1DC1258EC10052BF96",
+   "spz": "5 Tdo 935/2026",
+   "ecli": "ECLI:CZ:NS:2026:5.TDO.935.2026.1",
+   "druh": "usnesení",
+   "senat": 5,
+   "rejstrik": "Tdo",
+   "datum": "2026-10-21",
+   "zverejneno": "2026-12-02",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/4E2A7E43BAE62C1DC1258EC10052BF96?openDocument",
+   "heslo": "Přezkum skutkových zjištění a odmítnutí dovolání v trestním řízení",
+   "shrnuti": "Obviněný podal dovolání proti usnesení Městského soudu v Praze, kterým bylo zamítnuto jeho odvolání proti odsuzujícímu rozsudku za přečin krádeže. Nejvyšší soud řešil otázku naplnění dovolacího důvodu ohledně zjevného rozporu skutkových zjištění s provedenými důkazy a odmítnutí provedení důkazů. Dovolání odmítl, protože uplatněné námitky představovaly jen polemiku se skutkovými závěry soudů a neodpovídaly zákonným dovolacím důvodům.",
+   "oblasti": [
+    "trestni",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:06FF45C5FF9FF87BC1258EC10052BF84",
+   "spz": "5 Tdo 826/2026",
+   "ecli": "ECLI:CZ:NS:2026:5.TDO.826.2026.1",
+   "druh": "usnesení",
+   "senat": 5,
+   "rejstrik": "Tdo",
+   "datum": "2026-09-30",
+   "zverejneno": "2026-12-02",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/06FF45C5FF9FF87BC1258EC10052BF84?openDocument",
+   "heslo": "Nesplnění závazku k dodání zboží jako podvod",
+   "shrnuti": "Obviněný podal dovolání proti odsuzujícímu rozsudku za zvlášť závažný zločin podvodu, kterého se dopustil tím, že nabízel k prodeji investiční zlato, ačkoliv jím nedisponoval a peníze od poškozených použil pro vlastní potřebu. Nejvyšší soud řešil otázku naplnění subjektivní stránky podvodu a posouzení dovolacích důvodů týkajících se dokazování a právního posouzení. Dovolání odmítl jako zjevně neopodstatněné, neboť soudy nižších stupňů dospěly ke správným skutkovým zjištěním a nešlo o pouhý občanskoprávní neúspěch.",
+   "oblasti": [
+    "zavazky",
+    "trestni",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
   {
    "id": "ns:FF5813D697404DD7C1258EC00052BF80",
    "spz": "3 Tdo 837/2026",
@@ -14,6 +168,7 @@
    "zverejneno": "2026-12-01",
    "first_seen": "2026-12-01T16:15:36Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/FF5813D697404DD7C1258EC00052BF80?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/472DF8F6FBC5722EC1258EC10031CDE1/$file/3%20Tdo%20837_2026.pdf?openElement",
    "heslo": "Úhrada daně třetí osobou nevylučuje zkrácení daně",
    "shrnuti": "Obviněný podal dovolání proti rozhodnutí odvolacího soudu, kterým byl uznán vinným trestnou činností na úseku daní a odvodů. Nejvyšší soud řešil otázku, zda pozdější úhrada daně ručitelem či odběrateli může vyloučit naplnění znaků zločinu zkrácení daně, a dospěl k závěru, že nikoliv. Dovolání proto odmítl jako zjevně neopodstatněné.",
    "oblasti": [
@@ -33,6 +188,7 @@
    "zverejneno": "2026-12-01",
    "first_seen": "2026-12-01T16:15:36Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/F82641FD6B471253C1258EC00052BFBF?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/F6BC908B446D63E6C1258EC100319C15/$file/22%20Cdo%202242_2026.pdf?openElement",
    "heslo": "Komín jako součást stavby kotelny",
    "shrnuti": "Žalobce se domáhal určení vlastnického práva ke komínu a zaplacení bezdůvodného obohacení proti žalované. Nejvyšší soud řešil otázku, zda je komínové těleso samostatnou věcí, resp. součástí technologického zařízení, či součástí budovy kotelny. Dovolací soud dospěl k závěru, že komín pevně spojený se zemí, který byl vybudován současně s kotelnou a je s ní funkčně propojen, je součástí stavby kotelny jako věci hlavní.",
    "oblasti": [
@@ -53,6 +209,7 @@
    "zverejneno": "2026-12-01",
    "first_seen": "2026-12-01T16:15:36Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/EB5B9AD2D484C05DC1258EC00052BF8B?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/87B92F1AF7218439C1258EC10031A682/$file/3%20Tdo%20628_2026.pdf?openElement",
    "heslo": "Podvodné vylákání peněz a subsidiarita trestní represe",
    "shrnuti": "Obviněný podal dovolání proti usnesení odvolacího soudu, kterým bylo potvrzeno jeho odsouzení za zvlášť závažný zločin podvodu a uložení nepodmíněného trestu odnětí svobody. Nejvyšší soud řešil otázku naplnění znaků trestného činu podvodu, posouzení příčinné souvislosti, existence škody a přiměřenosti uloženého trestu ve vztahu k zásadě subsidiarity trestní represe. Dovolání obviněného odmítl jako zjevně neopodstatněné, neboť soudy nižších stupňů řádně zjistily skutkový stav a jejich právní posouzení je správné.",
    "oblasti": [
@@ -73,6 +230,7 @@
    "zverejneno": "2026-12-01",
    "first_seen": "2026-12-01T16:15:36Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/D89E4B43786D2730C1258EC00052BF97?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/2A24A8CE199F1FB0C1258EC10031A0C8/$file/27%20Cdo%201887_2025.pdf?openElement",
    "heslo": "Odsouzení za podvod vylučuje bezúhonnost člena nadace",
    "shrnuti": "Nadace Moravské Slovácko se domáhala změny zápisu v nadačním rejstříku spočívající v zápisu předsedy správní rady, který byl pravomocně odsouzen za trestný čin podvodu spáchaný v souvislosti s podnikáním. Nejvyšší soud řešil otázku, zda se na členství ve správní radě nadace vztahuje překážka bezúhonnosti ve vazbě na majetkové trestné činy obdobně jako u obchodních korporací. Dovolací soud uzavřel, že osoba pravomocně odsouzená pro takový majetkový trestný čin není ve vztahu k účelu nadace bezúhonná, a proto je k výkonu funkce nezpůsobilá.",
    "oblasti": [
@@ -111,6 +269,7 @@
    "zverejneno": "2026-12-01",
    "first_seen": "2026-12-01T16:15:36Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/9437854670C5AF95C1258EC00052BFAF?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/13A9C7F92D223BC1C1258EC10031E653/$file/30%20Cdo%201571_2026.pdf?openElement",
    "heslo": "Nejasnost v kumulaci odpovědnostních titulů nezakládá vadu žaloby",
    "shrnuti": "Žalobkyně se domáhaly po České republice – Ministerstvu práce a sociálních věcí náhrady škody a nemajetkové újmy v důsledku nezákonných rozhodnutí a nesprávného úředního postupu. Nejvyšší soud řešil otázku, zda lze odmítnout žalobu pro neurčitost, pokud žalobkyně nerozlišily výši nemajetkové újmy pro každý odpovědnostní titul zvlášť. Rozhodl, že výzva k odstranění vad žaloby nemůže být podmíněna právní konstrukcí rozdělení nároku, pokud z žaloby vyplývá skutkový základ.",
    "oblasti": [
@@ -130,6 +289,7 @@
    "zverejneno": "2026-12-01",
    "first_seen": "2026-12-01T16:15:36Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/521E03A8BFF6CDF7C1258EC00052BFAA?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/3F8A549BD1E3718FC1258EC1003199C7/$file/22%20Cdo%202132_2026.pdf?openElement",
    "heslo": "Spoluvlastnictví nelze dovodit bez prokázané vůle stran",
    "shrnuti": "Žalobce se domáhal zrušení a vypořádání spoluvlastnictví k psovi, avšak odvolací soud žalobu zamítl s tím, že pes je ve výlučném vlastnictví žalovaného. Nejvyšší soud řešil otázku, zda lze dospět ke vzniku spoluvlastnictví přes odlišné znění kupní smlouvy, a dovolání odmítl, neboť dovolatel stavěl své tvrzení na jiném než zjištěném skutkovém stavu ohledně vůle účastníků.",
    "oblasti": [
@@ -149,6 +309,7 @@
    "zverejneno": "2026-12-01",
    "first_seen": "2026-12-01T16:15:36Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/4656A8E87D953BDAC1258EC00052BF9B?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/990DB462F2410F41C1258EC10031A463/$file/27%20Cdo%201944_2025.pdf?openElement",
    "heslo": "Převod části závodu vyžaduje souhlas valné hromady",
    "shrnuti": "Mlýnu Bělkovice se soudil se Stavební firmą Mahovský o určení vlastnického práva k nemovitým a movitým věcem. Nejvyšší soud řešil otázku, zda k převodu významné části majetku společnosti, která netvoří samostatnou organizační složku závodu, je nutný souhlas valné hromady. Dovolací soud uzavřel, že k převodu pouhé významné části majetku se souhlas valné hromady nevyžaduje.",
    "oblasti": [
@@ -168,6 +329,7 @@
    "zverejneno": "2026-12-01",
    "first_seen": "2026-12-01T16:15:36Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/3C1A8C3EA71B826AC1258EC00052BF6B?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/04C5A2EF9FC29E26C1258EC10032034F/$file/8%20Tdo%20834_2026.pdf?openElement",
    "heslo": "Použití dotace na fiktivní plnění naplňuje dotační podvod",
    "shrnuti": "Obviněný Jiří Streit a obviněný Lubomír Janota podali dovolání proti usnesení Krajského soudu v Brně, kterým byla zamítnuta jejich odvolání proti odsuzujícímu rozsudku za dotační podvod spáchaný formou spolupachatelství. Nejvyšší soud řešil otázku naplnění skutkové podstaty dotačního podvodu a subjektivní stránky při vystavení fiktivních faktur a shledal dovolání zjevně neopodstatněnými.",
    "oblasti": [
@@ -187,6 +349,7 @@
    "zverejneno": "2026-12-01",
    "first_seen": "2026-12-01T16:15:36Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/1FB1A37612E51F05C1258EC00052BF75?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/B6749B9A38947716C1258EC10031DD0E/$file/3%20Tdo%20865_2026.pdf?openElement",
    "heslo": "Dovolací důvody nelze naplňovat polemikou se skutkovými zjištěními",
    "shrnuti": "Obviněná podala dovolání proti odsuzujícímu rozsudku za krádež, padělání listin a podvod spáchaný na osobách, o které pečovala. Nejvyšší soud řešil, zda její námitky naplňují uplatněné dovolací důvody týkající se nesprávných skutkových zjištění a právního posouzení. Dovolání odmítl, protože obviněná namísto právních otázek polemizovala s hodnocením důkazů a stavěla argumentaci na vlastní skutkové verzi.",
    "oblasti": [
@@ -205,6 +368,7 @@
    "zverejneno": "2026-12-01",
    "first_seen": "2026-11-21T07:23:10Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/1D0D17E694557413C1258EC00052BFB7?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/D78B2B4583C1536FC1258EC10031F447/$file/33%20Cdo%20729_2026.pdf?openElement",
    "heslo": "Automatická prolongace smlouvy o dodávce plynu a zveřejnění ceníku",
    "shrnuti": "Žalobce se domáhal, aby žalovaná Innogy Energie vyhotovila řádné vyúčtování odběru plynu za účtování předchozího období, neboť mu při automatické prolongaci smlouvy nezvýšila cenu adresně. Nejvyšší soud řešil otázku, zda měl dodavatel před 1. 1. 2024 povinnost adresně oznámit spotřebiteli výši ceny pro další období při automatické prolongaci. Dovolací soud uzavřel, že právní úprava nevylučovala informování spotřebitele o výši ceny na další období uveřejněním ceníku na webových stránkách, bylo-li to sjednáno.",
    "oblasti": [
@@ -225,6 +389,7 @@
    "zverejneno": "2026-12-01",
    "first_seen": "2026-11-20T07:28:29Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/FBFD9B4DA2E12601C1258EC00052BF9F?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/E71E15771D45D545C1258EC10031EB06/$file/33%20Cdo%203308_2025.pdf?openElement",
    "heslo": "Smluvní dílčí fakturace má přednost",
    "shrnuti": "Žalobce HOLBORN GROUP se soudil s žalovaným Družstvo POM 470-1 o zaplacení doplatku ceny díla na základě faktury za provedené stavební práce. Nejvyšší soud řešil otázku výkladu smluvních platebních podmínek ve vztahu k povinnosti provést dílo bez vad a dospěl k závěru, že odvolací soud pochybil, pokud zcela pominul ujednání o dílčím fakturování a aplikoval extrémně formalistický výklad smlouvy.",
    "oblasti": [
@@ -1541,6 +1706,66 @@
     "civilni_proces"
    ],
    "procesni": true
+  },
+  {
+   "id": "ns:deska:26cdo2263/2026",
+   "spz": "26 Cdo 2263/2026",
+   "druh": "rozsudek",
+   "senat": 26,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-26",
+   "zverejneno": "2026-11-26",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_26_Cdo_2263_2026.pdf",
+   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_26_Cdo_2263_2026.pdf",
+   "heslo": "Neplatná nájemní smlouva podléhá starému občanskému zákoníku",
+   "shrnuti": "Stavební bytové družstvo Svatopluk se žalobou domáhalo po Mileně Švecové vydání bezdůvodného obohacení za užívání bytu na základě neplatné nájemní smlouvy. Nejvyšší soud řešil, zda se nárok na vydání bezdůvodného obohacení z neplatné smlouvy uzavřené před rokem 2014 řídí novým, nebo starým občanským zákoníkem. Dospěl k závěru, že na takové vztahy se aplikuje dosavadní právní úprava podle zákona č. 40/1964 Sb.",
+   "oblasti": [
+    "zavazky",
+    "vecna_prava",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:deska:26cdo1718/2026",
+   "spz": "26 Cdo 1718/2026",
+   "druh": "rozsudek",
+   "senat": 26,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-26",
+   "zverejneno": "2026-11-26",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_26_Cdo_1718_2026.pdf",
+   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_26_Cdo_1718_2026.pdf",
+   "heslo": "Bezdůvodné obohacení z neplatné smlouvy uzavřené dříve",
+   "shrnuti": "Stavební bytové družstvo Svatopluk se žalobou domáhalo po žalovaném zaplacení bezdůvodného obohacení za užívání bytu na základě neplatné nájemní smlouvy z roku 2003. Nejvyšší soud řešil otázku, zda se nárok na vydání bezdůvodného obohacení z neplatné smlouvy uzavřené před 1. 1. 2014 posuzuje podle starého občanského zákoníku, a dospěl k závěru, že odvolací soud nesprávně aplikoval nový občanský zákoník.",
+   "oblasti": [
+    "zavazky",
+    "vecna_prava",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:deska:24cdo985/2026",
+   "spz": "24 Cdo 985/2026",
+   "druh": "rozsudek",
+   "senat": 24,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-26",
+   "zverejneno": "2026-11-26",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_24_Cdo_985_2026.pdf",
+   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_24_Cdo_985_2026.pdf",
+   "heslo": "Dědická nezpůsobilost vyžaduje čin povahy trestného činu",
+   "shrnuti": "Žalobce se soudil se žalovanou o určení, že není dědičkou ze závěti a že je závěť neplatná z důvodu její dědické nezpůsobilosti. Nejvyšší soud řešil, zda je pro posouzení dědické nezpůsobilosti nutné hodnotit materiální znak trestného činu. Rozhodl, že při zkoumání činu povahy úmyslného trestného činu je třeba vycházet z formálního pojetí a zohlednit zásadu subsidiarity trestní represe.",
+   "oblasti": [
+    "rodina_dedictvi",
+    "civilni_proces",
+    "trestni"
+   ],
+   "procesni": false
   },
   {
    "id": "ns:deska:22cdo1853/2026",
