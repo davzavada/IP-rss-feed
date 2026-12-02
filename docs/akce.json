@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-01T16:02:38+00:00",
+  "generated": "2026-12-02T21:38:04+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
       "zkratka": "ČAK",
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
-      "pocet": 11,
-      "stazeno": "2026-12-01T16:02:16+00:00",
+      "pocet": 10,
+      "stazeno": "2026-12-02T21:37:52+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -17,11 +17,11 @@
       "zkratka": "PF UK",
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
-      "pocet": 10,
-      "stazeno": "2026-12-01T16:02:21+00:00",
+      "pocet": 7,
+      "stazeno": "2026-12-02T21:37:57+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "5c4fba40f4fc2334"
+      "otisk": "0aabad987998ecfc"
     },
     "EPRAVO": {
       "nazev": "epravo.cz",
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 6,
-      "stazeno": "2026-12-01T16:02:25+00:00",
+      "stazeno": "2026-12-02T21:38:02+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "c2f2c16cfbfb2984"
+      "otisk": "97aa16327e6741e4"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 0,
-      "stazeno": "2026-12-01T16:02:26+00:00",
+      "stazeno": "2026-12-02T21:38:03+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d1679be9822a0030"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 1,
-      "stazeno": "2026-12-01T16:02:27+00:00",
+      "stazeno": "2026-12-02T21:38:03+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "53a07eddbd738ac0"
@@ -1671,25 +1671,6 @@
       "oblasti_klic": "169b1e8a81ef"
     },
     {
-      "id": "fd50ebc025fee153bbd1",
-      "poradatel": "PFUK",
-      "datum": "2026-12-03",
-      "zacatek": "",
-      "konec": "",
-      "nazev": "Zkoušky a zápočty očima učitelů i studentů: kdy jsou férové a smysluplné?",
-      "misto": "",
-      "forma": "prezencne",
-      "lektori": [
-        "Klára Tichá"
-      ],
-      "cena": "",
-      "anotace": "Diskuse o podobě zkoušek a zápočtů z pohledu pedagogů i studentů.",
-      "url": "https://www.prf.cuni.cz/aktuality/zkousky-a-zapocty-ocima-ucitelu-i-studentu-kdy-jsou-ferove-a-smysluplne",
-      "detail_pokusy": 2,
-      "oblasti": [],
-      "oblasti_klic": "06113549a35e"
-    },
-    {
       "id": "3042b4084a246c9b573e",
       "poradatel": "CAK",
       "datum": "2026-12-03",
@@ -1825,7 +1806,7 @@
       "datum": "2026-12-08",
       "zacatek": "09:00",
       "konec": "12:00",
-      "nazev": "Názor nezletilého dítěte v opatrovnickém řízení před soudem (online - živé vysílání)",
+      "nazev": "Názor nezletilého dítěte v opatrovnickém řízení před soudem",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1841,7 +1822,7 @@
       "oblasti": [
         "rodina_dedictvi"
       ],
-      "oblasti_klic": "7988f2d8ae84"
+      "oblasti_klic": "2bddc0c4631b"
     },
     {
       "id": "dab792773f90dc6edd6b",
@@ -1849,7 +1830,7 @@
       "datum": "2026-12-08",
       "zacatek": "13:00",
       "konec": "16:00",
-      "nazev": "Když léčba neproběhne podle očekávání: Odpovědnost a náhrada újmy z pohledu lékaře a pacienta (online - živé vysílání)",
+      "nazev": "Když léčba neproběhne podle očekávání: Odpovědnost a náhrada újmy z pohledu lékaře a pacienta",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1865,9 +1846,9 @@
       ],
       "oblasti": [
         "skoda",
-        "spravni"
+        "zavazky"
       ],
-      "oblasti_klic": "6364b02319b6"
+      "oblasti_klic": "038ac821bbff"
     },
     {
       "id": "e863c66b0c7bd79577ba",
@@ -1899,7 +1880,7 @@
       "datum": "2026-12-09",
       "zacatek": "09:00",
       "konec": "12:00",
-      "nazev": "Dětský certifikát v praxi: povinnosti zaměstnavatelů, dopady na odsouzené a možnosti právní obrany (online - živé vysílání)",
+      "nazev": "Dětský certifikát v praxi: povinnosti zaměstnavatelů, dopady na odsouzené a možnosti právní obrany",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1916,7 +1897,7 @@
         "pracovni",
         "trestni"
       ],
-      "oblasti_klic": "3fc89b2d4f63"
+      "oblasti_klic": "f95bc2e4d715"
     },
     {
       "id": "a18cbd4e4cdd2c25cf57",
@@ -1946,7 +1927,7 @@
       "datum": "2026-12-09",
       "zacatek": "13:00",
       "konec": "16:00",
-      "nazev": "AI-bezpečné právní psaní 2.0 (online - živé vysílání)",
+      "nazev": "AI-bezpečné právní psaní 2.0",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1959,30 +1940,10 @@
       "z_detailu": [
         "misto"
       ],
-      "oblasti": [],
-      "oblasti_klic": "03cfb7739c52"
-    },
-    {
-      "id": "4d357ff2098676861578",
-      "poradatel": "PFUK",
-      "datum": "2026-12-09",
-      "zacatek": "18:30",
-      "konec": "",
-      "nazev": "Data Protection Reading Club se vrací i v zimním semestru.",
-      "misto": "Božská lahvice",
-      "forma": "prezencne",
-      "lektori": [],
-      "cena": "zdarma",
-      "anotace": "Pravidelné setkání zájemců o téma ochrany osobních údajů, tentokrát nad stanoviskem generální advokátky ve věci C-643/25 k tématu „Free digital service“.",
-      "url": "https://www.prf.cuni.cz/aktuality/data-protection-reading-club-se-vraci-i-v-zimnim-semestru",
-      "detail_pokusy": 2,
-      "z_detailu": [
-        "misto"
-      ],
       "oblasti": [
-        "gdpr"
+        "it"
       ],
-      "oblasti_klic": "759be00c1874"
+      "oblasti_klic": "99ca123fb5e0"
     },
     {
       "id": "b5bd3ab762c24dba84ff",
@@ -2058,7 +2019,7 @@
       "datum": "2026-12-10",
       "zacatek": "13:00",
       "konec": "16:00",
-      "nazev": "AI v pracovním právu: agenda HR a právního oddělení rychleji (online - živé vysílání)",
+      "nazev": "AI v pracovním právu: agenda HR a právního oddělení rychleji",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2075,7 +2036,7 @@
         "pracovni",
         "it"
       ],
-      "oblasti_klic": "dbec8e6e3e50"
+      "oblasti_klic": "01a05d93e704"
     },
     {
       "id": "52fcda3455aa0f2a83f5",
