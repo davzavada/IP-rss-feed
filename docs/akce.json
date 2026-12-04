@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-02T21:38:04+00:00",
+  "generated": "2026-12-04T01:04:48+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
       "zkratka": "ČAK",
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
-      "pocet": 10,
-      "stazeno": "2026-12-02T21:37:52+00:00",
+      "pocet": 9,
+      "stazeno": "2026-12-04T01:03:33+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -17,10 +17,10 @@
       "zkratka": "PF UK",
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
-      "pocet": 7,
+      "pocet": 4,
       "stazeno": "2026-12-02T21:37:57+00:00",
       "cesta": "ai",
-      "chyba": null,
+      "chyba": "AI výpis nepřečetla (bez odpovědi nebo prázdná stránka)",
       "otisk": "0aabad987998ecfc"
     },
     "EPRAVO": {
@@ -29,32 +29,32 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 6,
-      "stazeno": "2026-12-02T21:38:02+00:00",
+      "stazeno": "2026-12-04T01:04:24+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "97aa16327e6741e4"
+      "otisk": "8fda14ebf6c97a20"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
       "zkratka": "ALAI",
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
-      "pocet": 0,
-      "stazeno": "2026-12-02T21:38:03+00:00",
+      "pocet": 1,
+      "stazeno": "2026-12-04T01:04:28+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "d1679be9822a0030"
+      "otisk": "00d634d98cdd402a"
     },
     "UPV": {
       "nazev": "Úřad průmyslového vlastnictví",
       "zkratka": "ÚPV",
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
-      "pocet": 1,
-      "stazeno": "2026-12-02T21:38:03+00:00",
+      "pocet": 0,
+      "stazeno": "2026-12-04T01:04:36+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "53a07eddbd738ac0"
+      "otisk": "58c253f7ae265174"
     }
   },
   "formy": {
@@ -102,27 +102,6 @@
       "detail_pokusy": 1,
       "oblasti": [],
       "oblasti_klic": "0081288c8db5"
-    },
-    {
-      "id": "776fbe1f1e6b9082e660",
-      "poradatel": "PFUK",
-      "datum": "2026-10-15",
-      "zacatek": "",
-      "konec": "",
-      "nazev": "Signal Festival na půdě Právnické fakulty",
-      "misto": "Právnická fakulta UK, vstupní vestibul",
-      "forma": "prezencne",
-      "lektori": [],
-      "cena": "",
-      "anotace": "Prezentace Signal Festivalu na Právnické fakultě UK.",
-      "url": "https://www.prf.cuni.cz/aktuality/signal-festival-na-pude-pravnicke-fakulty",
-      "datum_do": "2026-10-18",
-      "detail_pokusy": 2,
-      "z_detailu": [
-        "misto"
-      ],
-      "oblasti": [],
-      "oblasti_klic": "b00886542e8c"
     },
     {
       "id": "c44aed0be13b44d1b20f",
@@ -1806,7 +1785,7 @@
       "datum": "2026-12-08",
       "zacatek": "09:00",
       "konec": "12:00",
-      "nazev": "Názor nezletilého dítěte v opatrovnickém řízení před soudem",
+      "nazev": "Názor nezletilého dítěte v opatrovnickém řízení před soudem (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1822,7 +1801,7 @@
       "oblasti": [
         "rodina_dedictvi"
       ],
-      "oblasti_klic": "2bddc0c4631b"
+      "oblasti_klic": "7988f2d8ae84"
     },
     {
       "id": "dab792773f90dc6edd6b",
@@ -1830,7 +1809,7 @@
       "datum": "2026-12-08",
       "zacatek": "13:00",
       "konec": "16:00",
-      "nazev": "Když léčba neproběhne podle očekávání: Odpovědnost a náhrada újmy z pohledu lékaře a pacienta",
+      "nazev": "Když léčba neproběhne podle očekávání: Odpovědnost a náhrada újmy z pohledu lékaře a pacienta (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1846,9 +1825,9 @@
       ],
       "oblasti": [
         "skoda",
-        "zavazky"
+        "spravni"
       ],
-      "oblasti_klic": "038ac821bbff"
+      "oblasti_klic": "6364b02319b6"
     },
     {
       "id": "e863c66b0c7bd79577ba",
@@ -1880,7 +1859,7 @@
       "datum": "2026-12-09",
       "zacatek": "09:00",
       "konec": "12:00",
-      "nazev": "Dětský certifikát v praxi: povinnosti zaměstnavatelů, dopady na odsouzené a možnosti právní obrany",
+      "nazev": "Dětský certifikát v praxi: povinnosti zaměstnavatelů, dopady na odsouzené a možnosti právní obrany (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1897,7 +1876,7 @@
         "pracovni",
         "trestni"
       ],
-      "oblasti_klic": "f95bc2e4d715"
+      "oblasti_klic": "3fc89b2d4f63"
     },
     {
       "id": "a18cbd4e4cdd2c25cf57",
@@ -1927,7 +1906,7 @@
       "datum": "2026-12-09",
       "zacatek": "13:00",
       "konec": "16:00",
-      "nazev": "AI-bezpečné právní psaní 2.0",
+      "nazev": "AI-bezpečné právní psaní 2.0 (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1940,10 +1919,8 @@
       "z_detailu": [
         "misto"
       ],
-      "oblasti": [
-        "it"
-      ],
-      "oblasti_klic": "99ca123fb5e0"
+      "oblasti": [],
+      "oblasti_klic": "03cfb7739c52"
     },
     {
       "id": "b5bd3ab762c24dba84ff",
@@ -2019,7 +1996,7 @@
       "datum": "2026-12-10",
       "zacatek": "13:00",
       "konec": "16:00",
-      "nazev": "AI v pracovním právu: agenda HR a právního oddělení rychleji",
+      "nazev": "AI v pracovním právu: agenda HR a právního oddělení rychleji (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2033,10 +2010,10 @@
         "misto"
       ],
       "oblasti": [
-        "pracovni",
-        "it"
+        "it",
+        "pracovni"
       ],
-      "oblasti_klic": "01a05d93e704"
+      "oblasti_klic": "dbec8e6e3e50"
     },
     {
       "id": "52fcda3455aa0f2a83f5",
@@ -2130,6 +2107,32 @@
       ],
       "oblasti_klic": "ba400172212d",
       "detail_pokusy": 2
+    },
+    {
+      "id": "f1b5363d06c60ce08cd4",
+      "poradatel": "ALAI",
+      "datum": "2026-12-16",
+      "zacatek": "13:00",
+      "konec": "",
+      "nazev": "Přeshraniční spory o AI a převod autorských práv",
+      "misto": "Jazz Dock, Praha",
+      "forma": "prezencne",
+      "lektori": [
+        "prof. Markéta Trimble"
+      ],
+      "cena": "1000 Kč (pro členy ALAI zdarma)",
+      "anotace": "Přednáška profesorky Markéty Trimble představí její monografii Intellectual Property and Conflict of Laws a zaměří se na přeshraniční spory o AI a převod autorských práv.",
+      "url": "https://www.alai.cz/index.php?uid=107",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [
+        "autorske",
+        "it",
+        "mps"
+      ],
+      "oblasti_klic": "725cd0878d9b"
     },
     {
       "id": "09db632102d36da071d4",
