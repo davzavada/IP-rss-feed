@@ -1,8 +1,200 @@
 {
- "generated": "2026-12-02T21:42:19Z",
+ "generated": "2026-12-04T01:12:31Z",
  "soud": "sdeu",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "sdeu:62025CJ0728",
+   "spz": "C-728/25",
+   "ecli": "ECLI:EU:C:2026:1073",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-03",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-04T01:12:31Z",
+   "nazev": "Komise v. Francie (Bruit dans l’environnement)",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CJ0728",
+   "heslo": "Nesplnění povinnosti přijmout plán akcí pro hluk",
+   "shrnuti": "Soudní dvůr EU posuzoval žalobu Evropské komise pro nesplnění povinnosti Francouzské republiky podle směrnice 2002/49/ES. Soud konstatoval, že žalovaný stát porušil povinnost tím, že v předepsané lhůtě nestanovil akční plány pro hluk na velkých silničních komunikacích a nezaslal Evropské komisi jejich shrnutí. Pozdější přijetí plánů po uplynutí lhůty stanovené v odůvodněném stanovisku nelze pro posouzení manku zohlednit.",
+   "oblasti": [
+    "spravni",
+    "stavebni_zp"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025CJ0149",
+   "spz": "C-149/25",
+   "ecli": "ECLI:EU:C:2026:1065",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-03",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-04T01:12:31Z",
+   "nazev": "I Fly",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CJ0149",
+   "heslo": "Vyloučení letů VFR z přidělování letištních časů",
+   "shrnuti": "Soudní dvůr řešil otázku, zda unijní pravidla o přidělování letištních časů na letištích brání vnitrostátní úpravě, která z tohoto systému vylučuje lety za viditelnosti a naopak jej rozšiřuje na letiště s plánovaným provozem. Rozhodl, že vnitrostátní opatření může vyloučit lety VFR z přidělování časů na koordinovaných letištích za předpokladu, že splňuje podmínky proporcionality a požadavky unijního práva, avšak unijní pravidla brání tomu, aby byl systém přidělování časů pro koordinovaná letiště rozšiřován na letiště s plánovaným provozem.",
+   "oblasti": [
+    "spravni",
+    "dane"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025CJ0017",
+   "spz": "C-17/25",
+   "ecli": "ECLI:EU:C:2026:1066",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-03",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-04T01:12:31Z",
+   "nazev": "Società Cattolica di Assicurazione",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CJ0017",
+   "heslo": "Překážka věci rozsouzené a uplatnění výluky z pojištění",
+   "shrnuti": "Soudní dvůr řešil, zda unijní právo brání vnitrostátní úpravě, podle níž nelze poprvé až v kasačním řízení namítat neuplatnitelnost výluky z pojištění odpovědnosti z provozu motorových vozidel z důvodu překážky věci pravomocně rozsouzené. Rozhodl, že zásada efektivity a směrnice nebrání takové vnitrostátní úpravě, neboť unijní právo nevyžaduje prolomení překážky věci rozsouzené v situaci, kdy účastník v řízení zcela pasivně opomenul námitku uplatnit včas.",
+   "oblasti": [
+    "civilni_proces",
+    "zavazky"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025CC0625",
+   "spz": "C-625/25",
+   "ecli": "ECLI:EU:C:2026:1069",
+   "druh": "stanovisko GA",
+   "rejstrik": "C",
+   "datum": "2026-12-03",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-04T01:12:31Z",
+   "nazev": "Prudniez",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CC0625",
+   "heslo": "Evropská vyšetřovací příkaz a přenos důkazů",
+   "shrnuti": "Generální advokát navrhuje, že právo na účinný prostředek nápravy podle směrnice 2014/41 a Charty základních práv EU brání vnitrostátní úpravě, která neumožňuje obviněné osobě ve státě původu napadnout před soudy vykonávajícího státu zákonnost shromáždění důkazů předaných na základě evropského vyšetřovacího příkazu, pokud takový přezkum vnitrostátní právo pro čistě vnitrostátní situace zná. Podle názoru generálního advokáta musí mít dotčená osoba možnost účinně zpochybnit regularitu získání důkazů, které jsou jí v trestním řízení předkládány.",
+   "oblasti": [
+    "civilni_proces",
+    "mps"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025CC0596",
+   "spz": "C-596/25",
+   "ecli": "ECLI:EU:C:2026:1070",
+   "druh": "stanovisko GA",
+   "rejstrik": "C",
+   "datum": "2026-12-03",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-04T01:12:31Z",
+   "nazev": "Sonifer",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CC0596",
+   "heslo": "Nečinnost správního orgánu a konkludentní souhlas v potravinovém právu",
+   "shrnuti": "Generální advokát navrhuje odpovědět, že unijní pravidla o úředních kontrolách v potravinovém právu nebrání vnitrostátní úpravě, podle které se marným uplynutím lhůty pro vydání rozhodnutí má za to, že byl udělen konkludentní souhlas. Zásada předběžné opatrnosti sama o sobě nevyžaduje, aby byla nečinnost správního orgánu systematicky vykládána jako zamítnutí žádosti. Takový vnitrostátní postup neohrožuje účinnost kontrol a přiměřeně omezuje administrativní zátěž provozovatelů.",
+   "oblasti": [
+    "spravni",
+    "spotrebitel",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025CC0576",
+   "spz": "C-576/25",
+   "ecli": "ECLI:EU:C:2026:1067",
+   "druh": "stanovisko GA",
+   "rejstrik": "C",
+   "datum": "2026-12-03",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-04T01:12:31Z",
+   "nazev": "Deutsche Umwelthilfe (District hydrographique du Rhin) ",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CC0576",
+   "heslo": "Programy opatření k ochraně vod mohou být vícero",
+   "shrnuti": "Generální advokát navrhuje odpovědět, že směrnice 2000/60 umožňuje federativním členským státům vypracovat v rámci jedné oblasti povodí několik programů opatření prostřednictvím různých příslušných orgánů, pokud jsou tyto programy řádně koordinovány, jsou právně závazné, pokrývají celou oblast povodí a zajišťují účast veřejnosti. Stávající koordinační struktura v německé části povodí Rýna tyto požadavky splňuje, a proto není nutný jediný vnitrostátní program opatření.",
+   "oblasti": [
+    "spravni",
+    "stavebni_zp"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025CC0507",
+   "spz": "C-507/25",
+   "ecli": "ECLI:EU:C:2026:1071",
+   "druh": "stanovisko GA",
+   "rejstrik": "C",
+   "datum": "2026-12-03",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-04T01:12:31Z",
+   "nazev": "Protect East Meath",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CC0507",
+   "heslo": "Běh lhůty pro žalobu proti povolení",
+   "shrnuti": "Generální advokát navrhuje, že unijní právo brání vnitrostátní úpravě, podle které lhůta pro napadení rozhodnutí o povolení záměru počíná běžet dnem jeho přijetí, pokud tato úprava nezaručuje včasné oznámení či zveřejnění rozhodnutí nebo neumožňuje přiměřené prodloužení lhůty v případě prodlení úřadů. Takový systém totiž porušuje zásadu efektivity a právo na účinnou právní ochranu.",
+   "oblasti": [
+    "stavebni_zp",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62024CJ0394",
+   "spz": "C-394/24",
+   "ecli": "ECLI:EU:C:2026:1072",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-03",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-04T01:12:31Z",
+   "nazev": "Komise v. Itálie (Location d’équipements d’écoute)",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62024CJ0394",
+   "heslo": "Pronájem odposlechových zařízení představuje obchodní transakci",
+   "shrnuti": "Evropská komise podala žalobu pro nesplnění povinnosti proti Italské republice kvůli tomu, že odmítala považovat poskytování služeb pronájmu zařízení pro telefonní a prostorový odposlech za obchodní transakci ve smyslu směrnice 2011/7 a nedodržovala zákonné lhůty splatnosti faktur. Soudní dvůr konstatoval, že tyto služby splňují znaky obchodní transakce mezi podnikem a orgánem veřejné moci a že Italská republika porušila své povinnosti plynoucí ze směrnice, neboť platby byly prováděny se systematickým překročením třicetidenní lhůty.",
+   "oblasti": [
+    "spravni",
+    "zavazky"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62024CJ0156",
+   "spz": "C-156/24",
+   "ecli": "ECLI:EU:C:2026:1068",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-03",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-04T01:12:31Z",
+   "nazev": "STM",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62024CJ0156",
+   "heslo": "Poskytnutí odposlechů státu je obchodní transakcí",
+   "shrnuti": "Soudní dvůr EU rozhodl, že služba pronájmu zařízení pro odposlech poskytovaná podniky vnitrostátním státním zastupitelstvím představuje obchodní transakci ve smyslu směrnice 2000/35 o postupu proti opožděným platbám. Vnitrostátní úprava, která proplacení odměny podmiňuje vydáním usnesení státního zástupce bez pevné lhůty a omezuje obranu dodavatele pouze na námitku, je v rozporu s unijním právem. Poskytovatelé mají nárok na úroky z prodlení a účinnou právní ochranu.",
+   "oblasti": [
+    "zavazky",
+    "spravni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62023CJ0770",
+   "spz": "C-770/23",
+   "ecli": "ECLI:EU:C:2026:1064",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-03",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-04T01:12:31Z",
+   "nazev": "Komise v. HB",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62023CJ0770",
+   "heslo": "Započtení smluvní pohledávky Komisí nepředjímá její opodstatnění",
+   "shrnuti": "Soudní dvůr řešil, zda Evropská komise může v rámci smluvních vztahů podléhajících vnitrostátnímu soudu provést mimosoudní započtení pohledávky, aniž by tím obcházela rozdělení pravomocí. Rozhodl, že unijní soud při přezkumu legality rozhodnutí o započtení nerozhoduje o opodstatnění dotčené pohledávky, a proto Komise takovou pravomoc má, jsou-li splněny podmínky finančního nařízení. Zrušil proto napadený rozsudek Tribunálu.",
+   "oblasti": [
+    "zavazky",
+    "spravni",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
   {
    "id": "sdeu:ipc:C-1264/26",
    "spz": "C-1264/26",
@@ -127,12 +319,14 @@
    "first_seen": "2026-12-02T21:42:19Z",
    "nazev": "EG v. Europol",
    "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025TJ0660",
-   "heslo": "",
-   "shrnuti": "",
-   "oblasti": [],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "heslo": "Ztráta důvěry odůvodňuje rozvázání smlouvy",
+   "shrnuti": "Tribunal řešil žalobu bývalého zaměstnance agentury Europol na zrušení rozhodnutí o rozvázání jeho pracovní smlouvy na dobu neurčitou pro ztrátu důvěry. Soud konstatoval, že agentura nezatížila své rozhodnutí zjevnou nesprávností posouzení, když žalobci vytkla opožděné nahlášení zmizení citelných osobních složek, a žalobu v celém rozsahu zamítl.",
+   "oblasti": [
+    "pracovni",
+    "spravni",
+    "civilni_proces"
+   ],
+   "procesni": false
   },
   {
    "id": "sdeu:62025TJ0595",
@@ -374,6 +568,44 @@
    "procesni": true
   },
   {
+   "id": "sdeu:62026CO0218",
+   "spz": "C-218/26",
+   "ecli": "ECLI:EU:C:2026:1037",
+   "druh": "usnesení",
+   "rejstrik": "C",
+   "datum": "2026-11-26",
+   "zverejneno": "2026-11-26",
+   "first_seen": "2026-12-04T01:12:31Z",
+   "nazev": "Kaavere Kaubandus v. Estonsko",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62026CO0218",
+   "heslo": "Požadavky na jasnost opravného prostředku",
+   "shrnuti": "Soudní dvůr EU posuzoval projednatelnost podaného opravného prostředku proti usnesení Tribunálu EU ve věci náhrady škody způsobené vnitrostátním soudem. Soudní dvůr EU rozhodl, že podaný opravný prostředek je zjevně nepřípustný, protože nesplňuje požadavky na jasnost a přesnost právní argumentace.",
+   "oblasti": [
+    "spravni",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "sdeu:62026CO0088",
+   "spz": "C-88/26",
+   "ecli": "ECLI:EU:C:2026:1036",
+   "druh": "usnesení",
+   "rejstrik": "C",
+   "datum": "2026-11-26",
+   "zverejneno": "2026-11-26",
+   "first_seen": "2026-12-04T01:12:31Z",
+   "nazev": "Hrvatski zavod za zdravstveno osiguranje",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62026CO0088",
+   "heslo": "Omezení proplacení přeshraničních zdravotních služeb",
+   "shrnuti": "Soudní dvůr EU se zabýval tím, zda právní úprava členského státu může omezit náhradu nákladů na přeshraniční zdravotní péči na výši úhrady platnou v domovském státě. Rozhodl, že unijní právo brání takovému omezení v případech, kdy byla péče předem schválena nebo kdy byl původní požadavek na předchozí souhlas zamítnut neoprávněně.",
+   "oblasti": [
+    "socialni_cizinci",
+    "spravni"
+   ],
+   "procesni": false
+  },
+  {
    "id": "sdeu:62026CJ0167",
    "spz": "C-167/26",
    "ecli": "ECLI:EU:C:2026:1027",
@@ -569,6 +801,25 @@
     "ustavni"
    ],
    "procesni": false
+  },
+  {
+   "id": "sdeu:62026CO0644",
+   "spz": "C-644/26",
+   "ecli": "ECLI:EU:C:2026:1023",
+   "druh": "usnesení",
+   "rejstrik": "C",
+   "datum": "2026-11-25",
+   "zverejneno": "2026-11-25",
+   "first_seen": "2026-12-04T01:12:31Z",
+   "nazev": "Romagnoli Fratelli v. CPVO",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62026CO0644",
+   "heslo": "Nepřípustnost odbočky bez důkazu významu pro unijní právo",
+   "shrnuti": "Soudní dvůr posuzoval žádost o povolení k podání odvolání proti rozhodnutí Tribunálu týkajícímu se zrušení odrůdových práv k bramborám odrůdy Melrose. Soudní dvůr konstatoval, že navrhovatel dostatečně neprokázal, že by odvolání nastolovalo otázku významnou pro jednotu, konsistenci nebo vývoj unijního práva. Proto rozhodl, že se odvolání nepřipouští.",
+   "oblasti": [
+    "prumyslova_prava",
+    "civilni_proces"
+   ],
+   "procesni": true
   },
   {
    "id": "sdeu:62026CO0717",
