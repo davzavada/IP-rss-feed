@@ -1,8 +1,610 @@
 {
- "generated": "2026-12-04T01:12:31Z",
+ "generated": "2026-12-05T07:59:44Z",
  "soud": "us",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "us:Pl-25-26_1",
+   "spz": "Pl. ÚS 25/26",
+   "ecli": "ECLI:CZ:US:2026:Pl.US.25.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-11",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "nazev": "Obnova řízení po rozhodnutí ESLP ve věci Švaříčková proti ČR",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=Pl-25-26_1",
+   "soudce": "Dita Řepková",
+   "heslo": "Obnova řízení po vyškrtnutí stížnosti",
+   "shrnuti": "Stěžovatelka navrhovala obnovu řízení o ústavní stížnosti na základě rozhodnutí Evropského soudu pro lidská práva o vyškrtnutí její stížnosti ze seznamu projednávaných věcí po jednostranném prohlášení vlády. Ústavní soud návrh odmítl jako podaný zjevně neoprávněnou osobou, neboť rozhodnutí o vyškrtnutí stížnosti z důvodu jednostranného prohlášení neznamená, že by mezinárodní soud sám shledal porušení práva za podmínek vyžadovaných pro obnovu řízení.",
+   "oblasti": [
+    "civilni_proces",
+    "ustavni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "us:4-363-25_1",
+   "spz": "IV. ÚS 363/25",
+   "ecli": "ECLI:CZ:US:2026:4.US.363.25.1",
+   "druh": "nález",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-18",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "nazev": "Vypořádání dovolací argumentace a přípustnost dovolání",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-363-25_1",
+   "soudce": "Josef Baxa",
+   "heslo": "Započtení vzájemných pohledávek z téhož vztahu a přípustnost dovolání",
+   "shrnuti": "Stěžovatelka napadla usnesení Nejvyššího soudu, kterým bylo odmítnuto její dovolání proti rozhodnutí o nezpůsobilosti vzájemných pohledávek k započtení. Ústavní soud shledal porušení práva na soudní ochranu podle čl. 36 odst. 1 Listiny, protože Nejvyšší soud nesprávně dovodil existenci dvou samostatných důvodů rozhodnutí odvolacího soudu a nedostatečně se vypořádal s dovolací argumentací ohledně posouzení pohledávek pocházejících z téhož právního vztahu.",
+   "oblasti": [
+    "civilni_proces",
+    "zavazky"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:4-3305-26_1",
+   "spz": "IV. ÚS 3305/26",
+   "ecli": "ECLI:CZ:US:2026:4.US.3305.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-18",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-3305-26_1",
+   "soudce": "Zdeněk Kühn",
+   "heslo": "Subsidiarita ústavní stížnosti při podané žalobě pro zmatečnost",
+   "shrnuti": "Stěžovatel napadal rozhodnutí obecných soudů v exekučním řízení. Ústavní soud ústavní stížnost odmítl pro nepřípustnost z důvodu nesplnění materiální stránky subsidiarity, neboť stěžovatel podal souběžně žalobu pro zmatečnost a věc tak nebyla pro obecné soudy definitivně uzavřena.",
+   "oblasti": [
+    "civilni_proces",
+    "ustavni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "us:4-2889-26_1",
+   "spz": "IV. ÚS 2889/26",
+   "ecli": "ECLI:CZ:US:2026:4.US.2889.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-21",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-2889-26_1",
+   "soudce": "Lucie Dolanská Bányaiová",
+   "heslo": "Náhrada škody způsobená trestným činem zkrácení daně",
+   "shrnuti": "Stěžovatel napadal odsouzení za trestný čin zkrácení daně a uloženou povinnost k náhradě škody, namítaje porušení presumpce neviny a práva na obhajobu. Ústavní soud neshledal porušení základních práv stěžovatele, neboť obecné soudy své závěry o vině i nepřímých důkazech řádně odůvodnily a vypořádaly se s návrhy na dokazování. Ústavní stížnost proto odmítl jako zjevně neopodstatněnou.",
+   "oblasti": [
+    "trestni",
+    "skoda",
+    "dane"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:4-2860-26_1",
+   "spz": "IV. ÚS 2860/26",
+   "ecli": "ECLI:CZ:US:2026:4.US.2860.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-21",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-2860-26_1",
+   "soudce": "Lucie Dolanská Bányaiová",
+   "heslo": "Stanovení ceny nemovitostí v exekuci",
+   "shrnuti": "Stěžovatelka napadala usnesení soudního exekutora, krajského soudu a Nejvyššího soudu týkající se určení výsledné ceny nemovitostí v exekuci znaleckým posudkem. Ústavní soud neshledal porušení práva na soudní ochranu, neboť smyslem ocenění je stanovení podkladu pro nejnižší podání v dražbě, nikoliv určení konečné prodejní ceny. Ústavní stížnost odmítl jako zjevně neopodstatněnou.",
+   "oblasti": [
+    "civilni_proces",
+    "vecna_prava"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:4-2718-26_1",
+   "spz": "IV. ÚS 2718/26",
+   "ecli": "ECLI:CZ:US:2026:4.US.2718.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-18",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-2718-26_1",
+   "soudce": "Lucie Dolanská Bányaiová",
+   "heslo": "Náhrada nákladů nutné obhajoby a účelnost úkonů advokáta",
+   "shrnuti": "Stěžovatel se ústavní stížností domáhal zrušení usnesení Vrchního soudu v Praze, kterým bylo rozhodnuto o jeho odměně a náhradě hotových výdajů jako obhájce. Namítal porušení svých základních práv, zejména práva na soudní ochranu a spravedlivý proces kvůli údajné překvapivosti rozhodnutí a nesprávnému posouzení účelnosti některých úkonů právní služby. Ústavní soud ústavní stížnost odmítl jako zjevně neopodstatněnou, neboť neshledal porušení ústavně zaručených práv a posuzování účelnosti úkonů právní služby spadá do výlučné pravomoci obecných soudů.",
+   "oblasti": [
+    "civilni_proces",
+    "skoda",
+    "ustavni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:4-2645-26_1",
+   "spz": "IV. ÚS 2645/26",
+   "ecli": "ECLI:CZ:US:2026:4.US.2645.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-05",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-2645-26_1",
+   "soudce": "Michal Bartoň",
+   "heslo": "Přípustnost ústavní stížnosti na průtahy v řízení",
+   "shrnuti": "Stěžovatel napadal průtahy v trestním řízení a požadoval určení porušení práv, příkaz k urychlení řízení a peněžitou náhradu. Ústavní soud stížnost odmítl pro nepřípustnost z důvodu nevyčerpání zákonných prostředků nápravy, jako je návrh na určení lhůty nebo uplatnění nároku na odškodnění, a ohledně peněžité náhrady pro nepříslušnost.",
+   "oblasti": [
+    "civilni_proces",
+    "ustavni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "us:4-2589-26_1",
+   "spz": "IV. ÚS 2589/26",
+   "ecli": "ECLI:CZ:US:2026:4.US.2589.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-05",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-2589-26_1",
+   "soudce": "Josef Baxa",
+   "heslo": "Subsidiarita ústavní stížnosti proti nákladům řízení při podaném dovolání",
+   "shrnuti": "Stěžovatel napadal rozhodnutí o nákladech řízení, aniž by byla vyčerpána všechna procesní ochrana práv. Ústavní soud ústavní stížnost odmítl pro nepřípustnost z důvodu nesplnění principu subsidiarity, protože o podaném dovolání protistrany nebylo dosud rozhodnuto.",
+   "oblasti": [
+    "civilni_proces",
+    "ustavni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "us:4-2532-26_1",
+   "spz": "IV. ÚS 2532/26",
+   "ecli": "ECLI:CZ:US:2026:4.US.2532.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-15",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-2532-26_1",
+   "soudce": "Josef Baxa",
+   "heslo": "Přípustnost ústavní stížnosti proti zahájení řízení o péči",
+   "shrnuti": "Stěžovatelé napadli usnesení opatrovnického soudu, kterým bylo bez změny poměrů znovu zahájeno řízení o péči o nezletilé děti podle novely občanského zákoníku. Ústavní soud ústavní stížnost odmítl pro nepřípustnost, neboť směřuje proti dílčímu procesnímu rozhodnutí, které lze efektivně napadnout v dalším řízení. Námitky stěžovatelů o přesahu vlastních zájmů neshledal důvodnými.",
+   "oblasti": [
+    "rodina_dedictvi",
+    "civilni_proces",
+    "ustavni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "us:4-2002-25_1",
+   "spz": "IV. ÚS 2002/25",
+   "ecli": "ECLI:CZ:US:2026:4.US.2002.25.1",
+   "druh": "nález",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-18",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "nazev": "Zákonnost cenového rozhodnutí ERÚ o příspěvku na podporu obnovitelných zdrojů energie",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-2002-25_1",
+   "soudce": "Josef Baxa",
+   "heslo": "Zákonnost příspěvku na obnovitelné zdroje",
+   "shrnuti": "Stěžovatelka ČEZ Distribuce napadla rozhodnutí obecných soudů a Energetického regulačního úřadu, jimiž byla zamítnuta její žaloba na vydání bezdůvodného obohacení vůči operátorovi trhu OTE. Ústavní soud shledal porušení práva na soudní ochranu a ochranu vlastnictví, neboť obecné soudy vycházely z neústavního závěru o zákonnosti výběru příspěvku na podporu obnovitelných zdrojů ve výši 583 Kč/MWh po 2. říjnu 2013. Ústavní stížnost byla částečně odmítnuta jako nepřípustná v části směřující proti správním rozhodnutím.",
+   "oblasti": [
+    "zavazky",
+    "spravni",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:4-1464-26_1",
+   "spz": "IV. ÚS 1464/26",
+   "ecli": "ECLI:CZ:US:2026:4.US.1464.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-02",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-1464-26_1",
+   "soudce": "Lucie Dolanská Bányaiová",
+   "heslo": "Odmítnutí ústavní stížnosti pro chybějící zastoupení",
+   "shrnuti": "Stěžovatelé napadli rozhodnutí obecných soudů v občanskoprávní věci a domáhali se zrušení pro porušení Úmluvy o ochraně lidských práv a základních svobod. Ústavní soud stěžovní stížnost odmítl, protože stěžovatelé přes řádnou výzvu a poučení neodstranili vadu spočívající v absenci povinného právního zastoupení advokátem.",
+   "oblasti": [
+    "civilni_proces",
+    "ustavni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "us:3-3029-26_1",
+   "spz": "III. ÚS 3029/26",
+   "ecli": "ECLI:CZ:US:2026:3.US.3029.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-04",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-3029-26_1",
+   "soudce": "Daniela Zemanová",
+   "heslo": "Odmítnutí zjevně vadného návrhu bez výzvy",
+   "shrnuti": "Stěžovatelka napadla rozhodnutí Krajského soudu v Praze ústavní stížností, aniž byla zastoupena advokátem a aniž splnila další náležitosti návrhu. Ústavní soud návrh odmítl pro neodstraněné vady bez předchozí výzvy k jejich odstranění, jelikož stěžovatelka podala již přes 130 obdobných návrhů a byla o náležitostech a povinném zastoupení opakovaně poučena v předchozích řízeních.",
+   "oblasti": [
+    "civilni_proces",
+    "ustavni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "us:3-2941-26_1",
+   "spz": "III. ÚS 2941/26",
+   "ecli": "ECLI:CZ:US:2026:3.US.2941.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-12",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2941-26_1",
+   "soudce": "Jan Svatoň",
+   "heslo": "Mezinárodní sankce a zmrazení majetku",
+   "shrnuti": "Stěžovatel napadal rozhodnutí správních orgánů a soudů o zmrazení majetku na základě mezinárodních sankcí. Ústavní soud dospěl k závěru, že napadená rozhodnutí jsou ústavně konformní a stěžovatelova argumentace pomíjí smysl a účel mezinárodních sankcí. Ústavní stížnost proto odmítl jako zjevně neopodstatněnou.",
+   "oblasti": [
+    "spravni",
+    "civilni_proces",
+    "ustavni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:3-2786-26_1",
+   "spz": "III. ÚS 2786/26",
+   "ecli": "ECLI:CZ:US:2026:3.US.2786.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-05",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2786-26_1",
+   "soudce": "Daniela Zemanová",
+   "heslo": "Ústavní stížnost proti nákladům při probíhajícím dovolání",
+   "shrnuti": "Stěžovatel napadal výrok o nákladech řízení odvolacího soudu. Ústavní soud stížnost odmítl pro nepřípustnost, protože dosud nebylo rozhodnuto o dovolání podaném protistranou, a nebyly tak vyčerpány všechny procesní prostředky ochrany práva.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "us:3-2488-26_1",
+   "spz": "III. ÚS 2488/26",
+   "ecli": "ECLI:CZ:US:2026:3.US.2488.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-29",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2488-26_1",
+   "soudce": "Daniela Zemanová",
+   "heslo": "Odmítnutí informací o činnosti Finančního analytického úřadu",
+   "shrnuti": "Stěžovatel napadal rozhodnutí správních soudů, která zamítla jeho žalobu proti neposkytnutí informací podle zákona o svobodném přístupu k informacím. Ústavní soud shledal stížnost zjevně neopodstatněnou, neboť soudy svá rozhodnutí řádně odůvodnily a provedly ústavně konformní test proporcionality. K porušení základních práv stěžovatele nedošlo.",
+   "oblasti": [
+    "spravni",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:3-2448-26_1",
+   "spz": "III. ÚS 2448/26",
+   "ecli": "ECLI:CZ:US:2026:3.US.2448.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-29",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2448-26_1",
+   "soudce": "Milan Hulmák",
+   "heslo": "Posouzení majetkových poměrů pro bezplatnou obhajobu",
+   "shrnuti": "Stěžovatel napadal usnesení trestních soudů, jimiž mu bylo v trestním řízení přiznáno právo na obhajobu za sníženou odměnu o 50 % namísto požadovaných 80 %. Ústavní soud shledal ústavní stížnost zjevně neopodstatněnou, neboť obecné soudy své závěry o stěžovatelově majetkové potencialitě a schopnosti hradit část nákladů obhajoby řádně odůvodnily. Zohlednily jeho práceschopnost a absenci doložení reálného vynakládání prostředků na dluhy.",
+   "oblasti": [
+    "civilni_proces",
+    "ustavni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "us:3-2387-26_1",
+   "spz": "III. ÚS 2387/26",
+   "ecli": "ECLI:CZ:US:2026:3.US.2387.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-29",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2387-26_1",
+   "soudce": "Daniela Zemanová",
+   "heslo": "Odklad výkonu trestu vyžaduje zvlášť důležité důvody",
+   "shrnuti": "Stěžovatelka napadla usnesení soudu, kterým byla zamítnuta její žádost o další odklad výkonu trestu odnětí svobody. Ústavní soud neshledal porušení jejích základních práv a ústavní stížnost odmítl jako zjevně neopodstatněnou, neboť soud prvního stupně již dříve její žádosti částečně vyhověl za účelem uspořádání péče o děti a stěžovatelka neprokázala existenci nových zvlášť důležitých důvodů pro další odklad.",
+   "oblasti": [
+    "civilni_proces",
+    "ustavni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "us:3-2291-26_1",
+   "spz": "III. ÚS 2291/26",
+   "ecli": "ECLI:CZ:US:2026:3.US.2291.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-29",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2291-26_1",
+   "soudce": "Milan Hulmák",
+   "heslo": "Účinné vyšetřování úmrtí a povinnosti státu po letech",
+   "shrnuti": "Stěžovatelka napadla vyrozumění státních zastupitelství, která odmítla pokračovat v prověřování okolností úmrtí jejího syna po zhruba deseti letech. Ústavní soud konstatoval, že s ohledem na časový odstup a nepresvědčivost nových důkazů stát neporušil povinnost provést účinné vyšetřování podle Listiny a Úmluvy. Ústavní stížnost proto odmítl jako zjevně neopodstatněnou.",
+   "oblasti": [
+    "trestni",
+    "ustavni",
+    "skoda"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:3-1878-26_1",
+   "spz": "III. ÚS 1878/26",
+   "ecli": "ECLI:CZ:US:2026:3.US.1878.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-29",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-1878-26_1",
+   "soudce": "Milan Hulmák",
+   "heslo": "Předpoklad existence volného pracovního místa",
+   "shrnuti": "Stěžovatel napadal rozhodnutí soudů, jimiž byla zamítnuta jeho žaloba na náhradu mzdy, a namítal porušení práva na spravedlivý proces pro opomenutí důkazů a nesprávné hodnocení podmínek pro převedení na jinou práci. Ústavní soud ústavní stížnost odmítl jako zjevně neopodstatněnou, neboť obecné soudy své závěry řádně odůvodnily a v provedeném dokazování měly oporu pro závěr, že zaměstnavatel nedisponoval volným pracovním místem.",
+   "oblasti": [
+    "pracovni",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:2-970-26_2",
+   "spz": "II. ÚS 970/26",
+   "ecli": "ECLI:CZ:US:2026:2.US.970.26.2",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-21",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-970-26_2",
+   "soudce": "Jiří Přibáň",
+   "heslo": "Advokát v pozici statutárního orgánu odpovídá kárně za etiku",
+   "shrnuti": "Stěžovatel napadal kárné rozhodnutí České advokátní komory a navazující rozsudky správních soudů, jimiž byl uznán vinným kárným proviněním za zveřejnění textů varujících školy před porušováním práv dětí a rodičů v souvislosti s protiepidemickými opatřeními. Ústavní soud shledal ústavní stížnost zjevně neopodstatněnou, neboť závěry o porušení povinností advokáta a nepřiměřenosti jeho projevu ústavně obstály. Advokát nese kárnou odpovědnost za své jednání i tehdy, vystupuje-li jako statutární orgán spolku.",
+   "oblasti": [
+    "pracovni",
+    "spravni",
+    "ustavni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:2-3005-26_1",
+   "spz": "II. ÚS 3005/26",
+   "ecli": "ECLI:CZ:US:2026:2.US.3005.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-21",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-3005-26_1",
+   "soudce": "Veronika Křesťanová",
+   "heslo": "Předběžné opatření k ochraně dětí v rodičovském konfliktu",
+   "shrnuti": "Stěžovatel napadal rozhodnutí obecných soudů o zamítnutí jeho návrhů na výkon rozhodnutí a o nařízení předběžného opatření, jímž byly děti umístěny do péče matky. Ústavní soud neshledal porušení stěžovatelových základních práv, neboť postup soudů byl veden nejlepším zájmem dětí a snahou zklidnit vyhrocenou situaci po selhání pokusů o kontakt. Ústavní stížnost proto odmítl jako zjevně neopodstatněnou.",
+   "oblasti": [
+    "rodina_dedictvi",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:2-2979-26_1",
+   "spz": "II. ÚS 2979/26",
+   "ecli": "ECLI:CZ:US:2026:2.US.2979.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-29",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-2979-26_1",
+   "soudce": "Jiří Přibáň",
+   "heslo": "Odklad vykonatelnosti exekučního příkazu k nákladům",
+   "shrnuti": "Stěžovatel napadl usnesení obvodního soudu o zamítnutí námitek proti příkazu k úhradě nákladů exekuce a samotný příkaz exekutora, namítaje porušení práva na soudní ochranu a vlastnické právo kvůli uložení obrovských předpokládaných hotových výdajů bez předchozí kontradiktornosti. Ústavní soud vyhověl jeho návrhu na odklad vykonatelnosti, neboť by okamžitá exekuce a prodej nemovitostí znamenaly pro stěžovatele nepoměrně větší újmu než odklad a byly by fakticky nevratné. Rozhodnutí o samotné ústavní stížnosti dosud nepadlo.",
+   "oblasti": [
+    "civilni_proces",
+    "skoda"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "us:2-2894-26_1",
+   "spz": "II. ÚS 2894/26",
+   "ecli": "ECLI:CZ:US:2026:2.US.2894.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-21",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-2894-26_1",
+   "soudce": "Jiří Přibáň",
+   "heslo": "Podnět k dohledu je přípustným opravným prostředkem",
+   "shrnuti": "Stěžovatelka napadla usnesení policie o odložení věci a usnesení státního zastupitelství o zamítnutí stížnosti. Ústavní soud ústavní stížnost odmítl pro nepřípustnost, protože stěžovatelka nevyčerpala všechny zákonné prostředky nápravy, konkrétně podnět k výkonu dohledu.",
+   "oblasti": [
+    "trestni",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "us:2-2841-26_1",
+   "spz": "II. ÚS 2841/26",
+   "ecli": "ECLI:CZ:US:2026:2.US.2841.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-07",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-2841-26_1",
+   "soudce": "Pavel Šámal",
+   "heslo": "Vydržení studny a oprávněná držba",
+   "shrnuti": "Stěžovatel napadal rozhodnutí obecných soudů o určení vlastnictví studny a vodovodu vedlejšími účastníky. Ústavní soud neshledal porušení jeho základních práv, neboť obecné soudy řádně odůvodnily závěr o vydržení vlastnického práva na základě oprávněné držby a dlouhodobého hospodářského užívání. Ústavní stížnost proto odmítl pro zjevnou neopodstatněnost.",
+   "oblasti": [
+    "vecna_prava",
+    "zavazky"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:2-1815-26_1",
+   "spz": "II. ÚS 1815/26",
+   "ecli": "ECLI:CZ:US:2026:2.US.1815.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-21",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-1815-26_1",
+   "soudce": "Pavel Šámal",
+   "heslo": "Faktické užívání pozemku a bezdůvodné obohacení",
+   "shrnuti": "Stěžovatelka se domáhala zaplacení bezdůvodného obohacení za užívání pozemku veřejností, avšak obecné soudy žalobu zamítly s odůvodněním, že nešlo o veřejné prostranství ani o materiálně srovnatelné užívání a nárok byl v rozporu s dobrými mravy. Ústavní soud shledal ústavní stížnost zjevně neopodstatněnou, neboť obecné soudy svá rozhodnutí řádně a srozumitelně odůvodnily a vypořádaly se se všemi námitkami.",
+   "oblasti": [
+    "zavazky",
+    "vecna_prava",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:2-1802-26_1",
+   "spz": "II. ÚS 1802/26",
+   "ecli": "ECLI:CZ:US:2026:2.US.1802.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-21",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-1802-26_1",
+   "soudce": "Pavel Šámal",
+   "heslo": "Znepřístupnění utajovaných informací v pobytovém řízení",
+   "shrnuti": "Stěžovatel napadal zamítnutí žádosti o povolení k dlouhodobému pobytu pro ohrožení veřejného pořádku a nepřiměřenost zásahu do rodinného života. Ústavní soud neshledal porušení základních práv, neboť správní orgány i soudy postupovaly v souladu s judikaturou a jejich rozhodnutí se opírala o přezkoumatelné a aktuální podklady. Ústavní stížnost byla proto odmítnuta jako zjevně neopodstatněná.",
+   "oblasti": [
+    "socialni_cizinci",
+    "spravni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:2-1140-25_3",
+   "spz": "II. ÚS 1140/25",
+   "ecli": "ECLI:CZ:US:2026:2.US.1140.25.3",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-21",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-1140-25_3",
+   "soudce": "Jiří Přibáň",
+   "heslo": "Náhrada nákladů řízení před Ústavním soudem",
+   "shrnuti": "Ústavní soud rozhodl o výši náhrady nákladů řízení, které je povinen zaplatit Krajský soud v Brně stěžovateli k rukám jeho právního zástupce. Zohlednil přitom úkony právní služby poskytnuté původním i novým zástupcem stěžovatele po tragickém úmrtí předchozího advokáta. Celková přiznaná částka zahrnuje odměnu za úkony, režijní paušály a DPH.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "us:1-2415-26_1",
+   "spz": "I. ÚS 2415/26",
+   "ecli": "ECLI:CZ:US:2026:1.US.2415.26.1",
+   "druh": "nález",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-19",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "nazev": "Soudní ochrana práv podle GDPR",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2415-26_1",
+   "soudce": "Jan Wintr",
+   "heslo": "Zastavení přestupkového řízení nezakládá aktivní legitimaci k žalobě",
+   "shrnuti": "Stěžovatel napadal rozhodnutí správních soudů, jež odmítly jeho žalobu proti zastavení přestupkového řízení zahájeného na základě jeho stížnosti podle GDPR. Ústavní soud konstatoval, že stěžovatel nemá právo na soudní přezkum přestupkového řízení vedeného s jinou osobou, avšak právo na účinnou soudní ochranu proti vyřízení stížnosti podle GDPR zůstává zachováno v rámci samostatného řízení před dozorovým úřadem. Ústavní soud proto ústavní stížnost zamítl.",
+   "oblasti": [
+    "gdpr",
+    "civilni_proces",
+    "spravni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:1-2312-26_1",
+   "spz": "I. ÚS 2312/26",
+   "ecli": "ECLI:CZ:US:2026:1.US.2312.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-21",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2312-26_1",
+   "soudce": "Dita Řepková",
+   "heslo": "Bagatelní náklady řízení a ústavní přezkum",
+   "shrnuti": "Stěžovatel napadal výrok o nákladech řízení v bagatelní věci s tvrzením, že soud nesprávně aplikoval advokátní tarif a své rozhodnutí řádně neodůvodnil. Ústavní soud ústavní stížnost odmítl jako zjevně neopodstatněnou, neboť věc postrádala mimořádný ústavní přesah a napadené rozhodnutí nedosahovalo intenzity porušení základních práv.",
+   "oblasti": [
+    "civilni_proces",
+    "ustavni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "us:1-2088-26_1",
+   "spz": "I. ÚS 2088/26",
+   "ecli": "ECLI:CZ:US:2026:1.US.2088.26.1",
+   "druh": "usnesení",
+   "rejstrik": "ÚS",
+   "datum": "2026-10-22",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2088-26_1",
+   "soudce": "Jan Wintr",
+   "heslo": "Platnost pracovní smlouvy a zastřené zaměstnávání",
+   "shrnuti": "Stěžovatelka napadla rozhodnutí obecných soudů, které zamítly její žalobu na zaplacení náhrady nemajetkové újmy vyplacené pozůstalým po zemřelém zaměstnanci. Ústavní soud shledal stížnost zjevně neopodstatněnou, neboť soudy řádně odůvodnily závěr o neplatnosti pracovní smlouvy coby zastírajícího právního jednání, když zaměstnanec fakticky pracoval pro jiný subjekt.",
+   "oblasti": [
+    "pracovni",
+    "skoda",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:1-1816-26_1",
+   "spz": "I. ÚS 1816/26",
+   "ecli": "ECLI:CZ:US:2026:1.US.1816.26.1",
+   "druh": "nález",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-19",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "nazev": "Právo na informační sebeurčení oběti v trestním řízení",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1816-26_1",
+   "soudce": "Jan Wintr",
+   "heslo": "Ochrana práva oběti na informační sebeurčení v přípravném řízení",
+   "shrnuti": "Stěžovatelka napadala postup orgánů činných v trestním řízení, které v rámci prověřování nařídily podání vysvětlení jejích rodinných příslušníků, čímž se tito dozvěděli o prožitém znásilnění. Ústavní soud shledal porušení práva stěžovatelky na informační sebeurčení podle čl. 10 odst. 3 Listiny, neboť zásah do jejího soukromí byl s ohledem na existující znalecké posudky a absenci přiměřeného zvážení nepřiměřený.",
+   "oblasti": [
+    "trestni",
+    "osobnost_media"
+   ],
+   "procesni": false
+  },
   {
    "id": "us:4-3528-25_1",
    "spz": "IV. ÚS 3528/25",

@@ -1,8 +1,473 @@
 {
- "generated": "2026-12-04T01:12:31Z",
+ "generated": "2026-12-05T07:59:44Z",
  "soud": "ns",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "ns:F2D4171BA3F2F8C8C1258EC30052D747",
+   "spz": "28 Cdo 2320/2026 - II.",
+   "ecli": "ECLI:CZ:NS:2026:28.CDO.2320.2026.3",
+   "druh": "rozsudek",
+   "senat": 28,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-03",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/F2D4171BA3F2F8C8C1258EC30052D747?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/1CD9835C6B7A20E6C1258EC400216626/$file/28%20Cdo%202320_2026.pdf?openElement",
+   "heslo": "Restituční náhrada vyžaduje zohlednění reálného růstu cen",
+   "shrnuti": "Žalobce se domáhal po Státním pozemkovém úřadu zaplacení peněžité náhrady za nevydaný pozemek podle zákona o půdě. Nejvyšší soud řešil otázku stanovení výše této náhrady a dospěl k závěru, že soudy nižších stupňů pochybily, když neprovedly dokazování k zjištění reálného růstu cen nemovitostí od roku 1991 a namísto administrativní ceny vycházely přímo z ceny obvyklé.",
+   "oblasti": [
+    "zavazky",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:E49650E87294686CC1258EC30052D71D",
+   "spz": "23 ICdo 136/2026",
+   "ecli": "ECLI:CZ:NS:2026:23.ICDO.136.2026.1",
+   "druh": "usnesení",
+   "senat": 23,
+   "rejstrik": "ICdo",
+   "datum": "2026-11-10",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/E49650E87294686CC1258EC30052D71D?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/DE205580EA77E5EFC1258EC400213C0C/$file/23%20ICdo%20136_2026.pdf?openElement",
+   "heslo": "Vázanost civilního soudu rozsudkem trestního soudu",
+   "shrnuti": "Žalobkyně se domáhala vyloučení nemovitostí z majetkových podstat dlužníků, přičemž soudy jí vyhověly s odkazem na absolutní neplatnost kupní smlouvy pro lichevní charakter. Nejvyšší soud dovolání insolvenčních správců odmítl, neboť otázka posouzení lichevní smlouvy a vázanosti trestním rozsudkem byla posouzena v souladu s ustálenou judikaturou.",
+   "oblasti": [
+    "civilni_proces",
+    "insolvence",
+    "zavazky"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:D2B1994C5D7145EFC1258EC30052D6FA",
+   "spz": "29 ICdo 141/2026",
+   "ecli": "ECLI:CZ:NS:2026:29.ICDO.141.2026.1",
+   "druh": "rozsudek",
+   "senat": 29,
+   "rejstrik": "ICdo",
+   "datum": "2026-10-29",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/D2B1994C5D7145EFC1258EC30052D6FA?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/A27AF59293BCC534C1258EC400219238/$file/29%20ICdo%20141_2026.pdf?openElement",
+   "heslo": "Platba z účtu ovládané společnosti za dlužníka",
+   "shrnuti": "Insolvenční správce podal odpůrčí žalobu proti platbě dlužníkovu věřiteli, která byla realizována z bankovního účtu společnosti založené a ovládané dlužníkem. Odvolací soud žalobu zamítl s tím, že nešlo o právní jednání dlužníka, avšak Nejvyšší soud rozhodnutí zrušil. Dovodil, že je třeba zkoumat právní vztah mezi dlužníkem a jeho ovládanou společností, neboť platba učiněná z jejího účtu na základě pokynu dlužníka může být právním jednáním dlužníka.",
+   "oblasti": [
+    "civilni_proces",
+    "insolvence",
+    "zavazky"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:C6B78D3D1F8E9DE4C1258EC30052D75D",
+   "spz": "28 Cdo 2306/2026",
+   "ecli": "ECLI:CZ:NS:2026:28.CDO.2306.2026.1",
+   "druh": "usnesení",
+   "senat": 28,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-18",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/C6B78D3D1F8E9DE4C1258EC30052D75D?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/DE51E2B22BA224E5C1258EC400216258/$file/28%20Cdo%202306_2026.pdf?openElement",
+   "heslo": "Časové omezení nároku na náhradní pozemek pro postupníky",
+   "shrnuti": "Žalobci (postupníci restitučních nároků) se domáhali po Státním pozemkovém úřadu uzavření dohody o převodu pozemku k uspokojení nároků za živý a mrtvý inventář a za znehodnocení budov. Nejvyšší soud řešil otázku, zda na tyto nároky postupníků dopadá časové omezení a zda dlouhodobá praxe úřadu může založit legitimní očekávání. Dovolací soud dospěl k závěru, že právo na převod náhradního pozemku postupníkům zaniklo uplynutím zákonné lhůty a dovolání odmítl.",
+   "oblasti": [
+    "vecna_prava",
+    "zavazky",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:C193D78091AD9F58C1258EC30052D712",
+   "spz": "3 Tdo 996/2026",
+   "ecli": "ECLI:CZ:NS:2026:3.TDO.996.2026.1",
+   "druh": "usnesení",
+   "senat": 3,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-11",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/C193D78091AD9F58C1258EC30052D712?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/896E903E6A77C161C1258EC40021BA4F/$file/3%20Tdo%20996_2026.pdf?openElement",
+   "heslo": "Dovolací námitky proti trestu a souhrnný trest",
+   "shrnuti": "Obviněný podal dovolání proti usnesení odvolacího soudu, kterým byl potvrzen souhrnný trest odnětí svobody a zamítnuto upuštění od jeho uložení podle trestního zákoníku. Nejvyšší soud řešil, zda lze v dovolání namítat nepřiměřenost trestu a nesprávné posouzení podmínek pro upuštění od uložení souhrnného trestu pod záminkou hmotněprávního posouzení. Dovolání odmítl, protože uplatněné námitky neodpovídaly zvolenému dovolacímu důvodu.",
+   "oblasti": [
+    "trestni",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:B7F2AD56C0B70FB2C1258EC30052D779",
+   "spz": "22 Cdo 2006/2026",
+   "ecli": "ECLI:CZ:NS:2026:22.CDO.2006.2026.1",
+   "druh": "usnesení",
+   "senat": 22,
+   "rejstrik": "Cdo",
+   "datum": "2026-10-21",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/B7F2AD56C0B70FB2C1258EC30052D779?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/237393208639DDB9C1258EC4002107AC/$file/22%20Cdo%202006_2026.pdf?openElement",
+   "heslo": "Nezbytná cesta k nemovitosti bez spojení",
+   "shrnuti": "Žalobkyně se domáhala povolení nezbytné cesty přes pozemek žalované, aby zajistila příjezd motorovým vozidlem ke svému rodinnému domu. Nejvyšší soud řešil otázky přípustnosti dovolání ve věci nezbytné cesty a dospěl k závěru, že napadené rozhodnutí odvolacího soudu je v souladu s hmotným i procesním právem, a proto dovolání odmítl.",
+   "oblasti": [
+    "vecna_prava",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:931BF70FEC3AD6B2C1258EC30052D718",
+   "spz": "3 Tdo 992/2026",
+   "ecli": "ECLI:CZ:NS:2026:3.TDO.992.2026.1",
+   "druh": "usnesení",
+   "senat": 3,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-12",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/931BF70FEC3AD6B2C1258EC30052D718?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/3C0A8C4B2C4BEF30C1258EC40021B76C/$file/3%20Tdo%20992_2026.pdf?openElement",
+   "heslo": "Vzetí zpět dovolání v trestním řízení",
+   "shrnuti": "V trestní věci obviněného podávajícího dovolání proti odsuzujícímu rozsudku řešil Nejvyšší soud procesní důsledek zpětvzetí tohoto opravného prostředku. Předseda senátu vzal výslovné zpětvzetí dovolání na vědomí, neboť bylo učiněno oprávněnou osobou před poradou soudu, čímž bylo dovolací řízení skončeno.",
+   "oblasti": [
+    "trestni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:8AF93923120FFDF7C1258EC30052D727",
+   "spz": "30 Cdo 2672/2026",
+   "ecli": "ECLI:CZ:NS:2026:30.CDO.2672.2026.1",
+   "druh": "rozsudek",
+   "senat": 30,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-04",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/8AF93923120FFDF7C1258EC30052D727?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/730BCF39938385EDC1258EC40021BE35/$file/30%20Cdo%202672_2026.pdf?openElement",
+   "heslo": "Promlčení náhrady škody za náklady obhajoby",
+   "shrnuti": "Žalobce se domáhal na České republice náhrady škody představované náklady obhajoby v trestním řízení, které bylo pravomocně skončeno. Soudy nižších stupňů žalobu zamítly pro promlčení s tím, že subjektivní promlčecí doba začala běžet dnem pravomocného skončení trestního řízení a vědomost obhájce o výsledku je přičitatelná žalobci. Nejvyšší soud rozhodnutí zrušil a konstatoval, že subjektivní promlčecí doba nemůže běžet před vznikem škody (tedy před skutečným vynaložením nákladů na obhajobu) a vědomost advokáta nelze bez dalšího ztotožňovat s vědomostí poškozeného.",
+   "oblasti": [
+    "skoda",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:86138385D014A12FC1258EC30052D758",
+   "spz": "28 Cdo 2247/2026",
+   "ecli": "ECLI:CZ:NS:2026:28.CDO.2247.2026.1",
+   "druh": "usnesení",
+   "senat": 28,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-09",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/86138385D014A12FC1258EC30052D758?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/91FB313363CB18A0C1258EC400215FCE/$file/28%20Cdo%202247_2026.pdf?openElement",
+   "heslo": "Zánik restitučního nároku vzdáním se práva",
+   "shrnuti": "Žalobkyně se domáhala po České republice – Státním pozemkovém úřadu nahrazení projevu vůle ohledně bezúplatného převodu pozemku v rámci restitučního řízení. Nejvyšší soud řešil otázku přípustnosti dovolání a posouzení zániku restitučního nároku v důsledku vzdání se práva a částečného uspokojení. Dovolání odmítl s tím, že nárok zanikl na základě projevu vůle žalobkyně a závěry soudu ohledně promlčení nebyly napadeny.",
+   "oblasti": [
+    "zavazky",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:798F3A7F6E4B5987C1258EC30052D781",
+   "spz": "24 Cdo 2774/2026",
+   "ecli": "ECLI:CZ:NS:2026:24.CDO.2774.2026.1",
+   "druh": "usnesení",
+   "senat": 24,
+   "rejstrik": "Cdo",
+   "datum": "2026-10-26",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/798F3A7F6E4B5987C1258EC30052D781?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/80CBC9953ABB30D1C1258EC400214295/$file/24%20Cdo%202774_2026.pdf?openElement",
+   "heslo": "Zastavení řízení o detenci při propuštění",
+   "shrnuti": "Psychiatrická nemocnice XY se soudila s umístěným o vyslovení přípustnosti převzetí do zdravotnického zařízení. Nejvyšší soud řešil otázku, zda je odvolací soud povinen zastavit detenční řízení, pokud byl umístěný propuštěn ze zařízení ještě před vydáním rozhodnutí odvolacího soudu. Dospěl k závěru, že propuštěním umístěného odpadá důvod pro vedení řízení, a proto musí soud řízení zastavit, ledaže umístěný následně projeví vůli na projednání věci trvat.",
+   "oblasti": [
+    "civilni_proces",
+    "spravni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:791454DF533F429DC1258EC30052D734",
+   "spz": "24 Cdo 2364/2026",
+   "ecli": "ECLI:CZ:NS:2026:24.CDO.2364.2026.1",
+   "druh": "usnesení",
+   "senat": 24,
+   "rejstrik": "Cdo",
+   "datum": "2026-10-22",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/791454DF533F429DC1258EC30052D734?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/B11922CA9217367EC1258EC400213FA1/$file/24%20Cdo%202364_2026.pdf?openElement",
+   "heslo": "Zpochybnění skutkových zjištění nezakládá přípustnost dovolání",
+   "shrnuti": "Navrhovatelka L. L. se domáhala omezení svéprávnosti posuzované A. L., přičemž se v dovolání bránila proti odmítnutí jejího mimořádného opravného prostředku. Nejvyšší soud řešil otázku přípustnosti dovolání a konstatoval, že dovolatelka uplatnila nezpůsobilé dovolací důvody směřující výhradně proti skutkovým zjištěním soudů nižších stupňů. Proto Nejvyšší soud řízení o dovolání proti rozhodnutí soudu prvního stupně zastavil a dovolání proti usnesení odvolacího soudu odmítl.",
+   "oblasti": [
+    "civilni_proces",
+    "rodina_dedictvi"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:6F1EAF0E392B8E45C1258EC30052D76F",
+   "spz": "23 Cdo 2223/2026",
+   "ecli": "ECLI:CZ:NS:2026:23.CDO.2223.2026.1",
+   "druh": "rozsudek",
+   "senat": 23,
+   "rejstrik": "Cdo",
+   "datum": "2026-10-27",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/6F1EAF0E392B8E45C1258EC30052D76F?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/6ABDA2B04516F9D0C1258EC4002121E0/$file/23%20Cdo%202223_2026.pdf?openElement",
+   "heslo": "Výklad smluvního závazku a povinnost převzít vozidlo",
+   "shrnuti": "Žalobkyně AUTO JEREMIÁŠOVA se domáhala po žalovaném zaplacení poplatku za uskladnění vozidla z důvodu jeho nepřevzetí po provedení objednané demontáže hlavy válců. Nejvyšší soud řešil otázku, zda je zhotovitel povinen předat vozidlo v pojízdném stavu i bez objednání navazující opravy, a dospěl k závěru, že odvolací soud pochybil, když obsah smluvního závazku řádně nevyložil.",
+   "oblasti": [
+    "zavazky",
+    "civilni_proces",
+    "spotrebitel"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:6E787079DDE10972C1258EC30052D73A",
+   "spz": "29 ICdo 58/2025",
+   "ecli": "ECLI:CZ:NS:2026:29.ICDO.58.2025.1",
+   "druh": "usnesení",
+   "senat": 29,
+   "rejstrik": "ICdo",
+   "datum": "2026-11-24",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/6E787079DDE10972C1258EC30052D73A?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/9B006AACB8F5D6BBC1258EC40021B40C/$file/29%20ICdo%2058_2025.pdf?openElement",
+   "heslo": "Přihláška směnečné pohledávky v insolvenčním řízení",
+   "shrnuti": "Žalobci se domáhali určení pravosti a výše pohledávek přihlášených do insolvenčního řízení dlužníka Arca Investments na základě směnek vystavených ve prospěch již zemřelé osoby. Nejvyšší soud řešil otázku posouzení důvodu vzniku pohledávky v přihlášce a dospěl k závěru, že přihláška identifikující směnečné nároky je určitá a nezakládá povinnost vyzývat věřitele k doplnění dalších tvrzení či listin.",
+   "oblasti": [
+    "insolvence",
+    "zavazky",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:6B248AADC601CB33C1258EC30052D769",
+   "spz": "23 Cdo 766/2026",
+   "ecli": "ECLI:CZ:NS:2026:23.CDO.766.2026.1",
+   "druh": "rozsudek",
+   "senat": 23,
+   "rejstrik": "Cdo",
+   "datum": "2026-10-30",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/6B248AADC601CB33C1258EC30052D769?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/FBC3B7BA360A2E67C1258EC4002130D8/$file/23%20Cdo%20766_2026.pdf?openElement",
+   "heslo": "Objektivní roční lhůta k odvolání daru dědicem dárce",
+   "shrnuti": "Žalobkyně jako dědička dárce se domáhala vrácení daru pro nevděk obdarované. Nejvyšší soud řešil otázku, zda pro dědice dárce platí vedle roční objektivní lhůty také subjektivní lhůta k odvolání daru, a dospěl k závěru, že dědic může dar odvolat nejpozději do jednoho roku od smrti dárce bez ohledu na to, kdy se o důvodu pro odvolání dozvěděl.",
+   "oblasti": [
+    "zavazky"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:5AFEC8782306E267C1258EC30052D753",
+   "spz": "23 Cdo 2474/2026",
+   "ecli": "ECLI:CZ:NS:2026:23.CDO.2474.2026.1",
+   "druh": "usnesení",
+   "senat": 23,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-18",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/5AFEC8782306E267C1258EC30052D753?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/E684086DD43B583FC1258EC400212E2D/$file/23%20Cdo%202474_2026.pdf?openElement",
+   "heslo": "Prominutí zmeškání lhůty k odporu při nemoci jednatele",
+   "shrnuti": "Žalobce Ing. Libor Antoš se domáhal po žalované Důl Svatoňovice zaplacení peněžité pohledávky. Nejvyšší soud řešil otázku přípustnosti dovolání ohledně posouzení omluvitelnosti zmeškání lhůty k podání odporu proti platebnímu rozkazu z důvodu nemoci jednatele právnické osoby a dospěl k závěru, že dovolání je nepřípustné, neboť odvolací soud posoudil skutkový stav v souladu s ustálenou judikaturou a námitky směřovaly do skutkových zjištění.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:34E85728AC5208F1C1258EC30052D721",
+   "spz": "22 Cdo 2431/2026",
+   "ecli": "ECLI:CZ:NS:2026:22.CDO.2431.2026.1",
+   "druh": "usnesení",
+   "senat": 22,
+   "rejstrik": "Cdo",
+   "datum": "2026-10-26",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/34E85728AC5208F1C1258EC30052D721?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/6D27AD6D55FC3D4AC1258EC400211B60/$file/22%20Cdo%202431_2026.pdf?openElement",
+   "heslo": "Zpětvzetí žaloby před jednáním nepředstavuje zneužití práva",
+   "shrnuti": "Žalobce se žalobou domáhal určení vlastnického práva k nemovité věci proti žalované. Po nepřipuštění změny žaloby a přistoupení dalšího účastníka vzal žalobce žalobu zcela zpět ještě před zahájením prvního jednání a podal novou žalobu. Nejvyšší soud rozhodl, že zpětvzetí žaloby před zahájením jednání není zneužitím procesního práva jen proto, že reaguje na nepřipuštění změny žaloby.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:24E36A9156589C2EC1258EC30052D72F",
+   "spz": "27 ICdo 126/2025",
+   "ecli": "ECLI:CZ:NS:2026:27.ICDO.126.2025.1",
+   "druh": "rozsudek",
+   "senat": 27,
+   "rejstrik": "ICdo",
+   "datum": "2026-11-05",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/24E36A9156589C2EC1258EC30052D72F?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/D876C45B3914D585C1258EC40021460E/$file/27%20ICdo%20126_2025.pdf?openElement",
+   "heslo": "Časová působnost žaloby na doplnění pasiv",
+   "shrnuti": "Insolvenční správce dlužnice se žalobou domáhal po bývalých jednatelích dlužnice plnění do majetkové podstaty podle § 66 odst. 1 písm. b) zákona o obchodních korporacích ve znění účinném od 1. 1. 2021. Soud řešil otázku, zda lze tuto právní úpravu aplikovat i na jednání členů statutárního orgánu učiněná před tímto datem, bylo-li insolvenční řízení zahájeno po 1. 1. 2021. Nejvyšší soud dospěl k závěru, že použití nové právní úpravy v takovém případě představuje nepravou retroaktivitu, která je přípustná a neporušuje princip ochrany důvěry ve stabilitu právního řádu.",
+   "oblasti": [
+    "korporace",
+    "insolvence"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:214D4B2056A61712C1258EC30052D740",
+   "spz": "28 Cdo 1719/2026",
+   "ecli": "ECLI:CZ:NS:2026:28.CDO.1719.2026.1",
+   "druh": "rozsudek",
+   "senat": 28,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-03",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/214D4B2056A61712C1258EC30052D740?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/AEB8973CA3A2D0B3C1258EC400215663/$file/28%20Cdo%201719_2026.pdf?openElement",
+   "heslo": "Autobusové obratiště jako překážka vydání pozemku v restituci",
+   "shrnuti": "Žalobkyně se domáhala určení vlastnictví k pozemku v restitučním řízení, přičemž hlavní město Praha namítalo existenci překážky vydání podle zákona o půdě kvůli zastavění pozemku autobusovým obratištěm. Nejvyšší soud řešil otázku posouzení povahy takové stavby a veřejného užívání ve vztahu k restitučnímu nároku a dospěl k závěru, že odvolací soud pochybil, pokud vycházel z hypotetického či budoucího stavu namísto posouzení reálné provozní a veřejnoprávní situace v rozhodné době.",
+   "oblasti": [
+    "zavazky",
+    "vecna_prava",
+    "spravni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:02F1E760354E07B1C1258EC3001B8AD4",
+   "spz": "29 ICdo 192/2024",
+   "ecli": "ECLI:CZ:NS:2026:29.ICDO.192.2024.1",
+   "druh": "rozsudek",
+   "senat": 29,
+   "rejstrik": "ICdo",
+   "datum": "2026-10-29",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/02F1E760354E07B1C1258EC3001B8AD4?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/86B03C1415B9B2B5C1258EC300210989/$file/29%20ICdo%20192_2024.pdf?openElement",
+   "heslo": "Pohledávka z účetnictví banky a incidenční spor",
+   "shrnuti": "Movesa Invest se soudila s insolvenční správkyní Sberbank CZ v likvidaci o určení pohledávky. Soud řešil otázku, zda lze v řízení zahájeném podle § 373 odst. 6 insolvenčního zákona rozhodnout o určení pravosti pohledávky, či pouze o tom, že pohledávka vyplývá z účetnictví dlužníka. Nejvyšší soud dospěl k závěru, že soudy musí vyjasnit rozpor mezi vylíčením rozhodných skutečností a žalobním petitem, neboť zjištění pohledávky z účetnictví nenahrazuje standardní přezkumné řízení.",
+   "oblasti": [
+    "insolvence",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:FD1E89536CFA1EECC1258EC30052D74F",
+   "spz": "29 ICdo 110/2026",
+   "ecli": "ECLI:CZ:NS:2026:29.ICDO.110.2026.1",
+   "druh": "rozsudek",
+   "senat": 29,
+   "rejstrik": "ICdo",
+   "datum": "2026-10-29",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-11-22T07:03:42Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/FD1E89536CFA1EECC1258EC30052D74F?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/4ECFA3FE32BE6DBDC1258EC400218024/$file/29%20ICdo%20110_2026.pdf?openElement",
+   "heslo": "Plnění z účtu ovládané společnosti jako právní jednání dlužníka",
+   "shrnuti": "Insolvenční správce podal odpůrčí žalobu proti věřiteli dlužníka ohledně plateb provedených z účtu společnosti, jejímž jediným společníkem a jednatelem byl dlužník. Nejvyšší soud řešil otázku, zda takové platby představují právní jednání dlužníka pro účely odpůrčí žaloby, a dospěl k závěru, že odvolací soud pochybil, pokud bez zjištění povahy právního vztahu mezi dlužníkem a jím ovládanou společností předem vyloučil přičitatelnost takového jednání dlužníku.",
+   "oblasti": [
+    "insolvence",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:43276D9157C34AB9C1258EC30052D70B",
+   "spz": "29 ICdo 103/2026",
+   "ecli": "ECLI:CZ:NS:2026:29.ICDO.103.2026.1",
+   "druh": "rozsudek",
+   "senat": 29,
+   "rejstrik": "ICdo",
+   "datum": "2026-10-29",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-11-22T07:03:42Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/43276D9157C34AB9C1258EC30052D70B?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/454D2B92D696A7CFC1258EC400216DCF/$file/29%20ICdo%20103_2026.pdf?openElement",
+   "heslo": "Platba z účtu ovládané společnosti může být jednáním dlužníka",
+   "shrnuti": "Insolvenční správce se odpůrčí žalobou domáhal určení neúčinnosti platby uskutečněné z účtu společnosti ovládané dlužníkem ve prospěch věřitelky. Odvolací soud žalobu zamítl s tím, že nešlo o právní jednání dlužníka. Nejvyšší soud rozhodnutí odvolacího soudu zrušil a uvedl, že je nutno zkoumat povahu vztahu mezi dlužníkem a jím ovládanou společností, neboť taková platba může představovat plnění dlužníka prostřednictvím jiné osoby.",
+   "oblasti": [
+    "insolvence",
+    "korporace",
+    "zavazky"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:2524C23BEC2E0F6EC1258EC30052D704",
+   "spz": "29 ICdo 34/2026",
+   "ecli": "ECLI:CZ:NS:2026:29.ICDO.34.2026.1",
+   "druh": "rozsudek",
+   "senat": 29,
+   "rejstrik": "ICdo",
+   "datum": "2026-10-29",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-11-22T07:03:42Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/2524C23BEC2E0F6EC1258EC30052D704?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/73E011D2502E1FC5C1258EC40021A3D4/$file/29%20ICdo%2034_2026.pdf?openElement",
+   "heslo": "Platba z účtu ovládané společnosti jako právní jednání dlužníka",
+   "shrnuti": "Insolvenční správce Insolvency Project se domáhal odpůrčí žalobou vůči Miroslavě Opavové určení neúčinnosti plateb provedených z účtu společnosti H, jejímž jediným společníkem a jednatelem byl dlužník. Nejvyšší soud řešil otázku, zda plnění z účtu obchodní společnosti ovládané dlužníkem lze považovat za právní jednání dlužníka pro účely odpůrčí žaloby. Dospěl k závěru, že odvolací soud pochybil, pokud nezohlednil povahu vztahu mezi dlužníkem a jím ovládanou společností, jejímž prostřednictvím dlužník mohl plnit svůj dluh.",
+   "oblasti": [
+    "insolvence",
+    "zavazky",
+    "korporace"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:8001AADC52A4B296C1258EC30052D763",
+   "spz": "28 Cdo 1624/2026",
+   "ecli": "ECLI:CZ:NS:2026:28.CDO.1624.2026.1",
+   "druh": "rozsudek",
+   "senat": 28,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-03",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-11-21T07:23:10Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/8001AADC52A4B296C1258EC30052D763?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/E84E020600A3E3CAC1258EC400214F03/$file/28%20Cdo%201624_2026.pdf?openElement",
+   "heslo": "Užívání společného bytu manžely a bezdůvodné obohacení",
+   "shrnuti": "Žalobce se domáhal po žalované vydání bezdůvodného obohacení za užívání bytu v jejich spoluvlastnictví nad rámec podílu. Nejvyšší soud řešil otázku, zda mezi manžely vzniká bezdůvodné obohacení z užívání společného bytu tvořícího obydlí manželů. Dospěl k závěru, že právo bydlení manžela vylučuje vznik bezdůvodného obohacení z užívání takového bytu nad rámec spoluvlastnického podílu.",
+   "oblasti": [
+    "vecna_prava",
+    "rodina_dedictvi",
+    "zavazky"
+   ],
+   "procesni": false
+  },
   {
    "id": "ns:E333E9CF89F77764C1258EC20052D6DE",
    "spz": "3 Tdo 948/2026",
@@ -14,6 +479,7 @@
    "zverejneno": "2026-12-03",
    "first_seen": "2026-12-04T01:12:31Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/E333E9CF89F77764C1258EC20052D6DE?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/E139863B689D2EAAC1258EC300212063/$file/3%20Tdo%20948_2026.pdf?openElement",
    "heslo": "Spolupachatelství nevylučuje absenci předchozí dohody",
    "shrnuti": "Obviněný podal dovolání proti odsuzujícímu rozsudku za spolupachatelství na ublížení na zdraví a výtržnictví, namítaje nesprávné hodnocení důkazů a absenci společného úmyslu. Nejvyšší soud konstatoval, že pro naplnění spolupachatelství se nevyžaduje předchozí dohoda, postačí i konkludentní připojení se k útoku v jeho průběhu, a dovolání odmítl jako zjevně neopodstatněné.",
    "oblasti": [
@@ -33,6 +499,7 @@
    "zverejneno": "2026-12-03",
    "first_seen": "2026-12-04T01:12:31Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/D0F72ABFB4FCB942C1258EC20052D6E9?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/FA4B2BC93AD380F2C1258EC30021074F/$file/26%20Cdo%202520_2026.pdf?openElement",
    "heslo": "Přistoupení účastníka k odstranění nedostatku legitimace",
    "shrnuti": "Stavební bytové družstvo Svatopluk se žalobou domáhalo po žalovaném zaplacení peněžité sumy a v průběhu řízení navrhlo, aby do řízení na straně žalovaného přistoupila další osoba. Nejvyšší soud řešil otázku přípustnosti přistoupení dalšího účastníka podle občanského soudního řádu a dospěl k závěru, že tento institut slouží k odstranění nedostatku věcné legitimace tušího již při zahájení řízení, nikoliv k rozšiřování okruhu žalovaných pro část nároku.",
    "oblasti": [
@@ -52,6 +519,7 @@
    "zverejneno": "2026-12-03",
    "first_seen": "2026-12-04T01:12:31Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/4CCA522A86071E0BC1258EC20052D6D0?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/0E004526E5A4730FC1258EC30021290B/$file/3%20Tdo%20964_2026.pdf?openElement",
    "heslo": "Předpoklady pro uložení nepodmíněného trestu odnětí svobody",
    "shrnuti": "Obviněná podala dovolání proti usnesení Krajského soudu v Brně, kterým bylo zamítnuto její odvolání proti rozsudku o uložení nepodmíněného trestu odnětí svobody za ohrožení pod vlivem návykové látky a maření výkonu úředního rozhodnutí. Nejvyšší soud řešil otázku, zda byly splněny zákonné podmínky pro uložení nepodmíněného trestu a zda takový trest není nepřiměřený. Dovolání odmítl, neboť shledal, že soudy nižších stupňů řádně zohlednily závažnost skutku a recidivu.",
    "oblasti": [
@@ -71,6 +539,7 @@
    "zverejneno": "2026-12-03",
    "first_seen": "2026-12-04T01:12:31Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/26BA8EAEC6545E86C1258EC20052D6D8?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/7990182846BF559EC1258EC300211B0A/$file/3%20Tdo%20904_2026.pdf?openElement",
    "heslo": "Zásah v obavě o partnerku jako výtržnictví",
    "shrnuti": "Obviněný podal dovolání proti odsuzujícímu rozsudku za přečiny ublížení na zdraví z omluvitelné pohnutky a výtržnictví, kterých se dopustil, když fyzicky napadl agresivního návštěvníka lékárny. Nejvyšší soud řešil, zda jeho jednání naplňovalo znaky nutné obrany a výtržnictví, a dospěl k závěru, že dovolání je zjevně neopodstatněné.",
    "oblasti": [
@@ -5266,65 +5735,6 @@
    "procesni": true
   },
   {
-   "id": "ns:deska:29icdo34/2026",
-   "spz": "29 ICdo 34/2026",
-   "druh": "rozsudek",
-   "senat": 29,
-   "rejstrik": "ICdo",
-   "datum": "2026-11-12",
-   "zverejneno": "2026-11-12",
-   "first_seen": "2026-11-22T07:03:42Z",
-   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_ICdo_34_2026.pdf",
-   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_ICdo_34_2026.pdf",
-   "heslo": "Platba z účtu ovládané společnosti jako právní jednání dlužníka",
-   "shrnuti": "Insolvenční správce Insolvency Project se domáhal odpůrčí žalobou vůči Miroslavě Opavové určení neúčinnosti plateb provedených z účtu společnosti H, jejímž jediným společníkem a jednatelem byl dlužník. Nejvyšší soud řešil otázku, zda plnění z účtu obchodní společnosti ovládané dlužníkem lze považovat za právní jednání dlužníka pro účely odpůrčí žaloby. Dospěl k závěru, že odvolací soud pochybil, pokud nezohlednil povahu vztahu mezi dlužníkem a jím ovládanou společností, jejímž prostřednictvím dlužník mohl plnit svůj dluh.",
-   "oblasti": [
-    "insolvence",
-    "zavazky",
-    "korporace"
-   ],
-   "procesni": false
-  },
-  {
-   "id": "ns:deska:29icdo110/2026",
-   "spz": "29 ICdo 110/2026",
-   "druh": "rozsudek",
-   "senat": 29,
-   "rejstrik": "ICdo",
-   "datum": "2026-11-12",
-   "zverejneno": "2026-11-12",
-   "first_seen": "2026-11-22T07:03:42Z",
-   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_ICdo_110_2026.pdf",
-   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_ICdo_110_2026.pdf",
-   "heslo": "Plnění z účtu ovládané společnosti jako právní jednání dlužníka",
-   "shrnuti": "Insolvenční správce podal odpůrčí žalobu proti věřiteli dlužníka ohledně plateb provedených z účtu společnosti, jejímž jediným společníkem a jednatelem byl dlužník. Nejvyšší soud řešil otázku, zda takové platby představují právní jednání dlužníka pro účely odpůrčí žaloby, a dospěl k závěru, že odvolací soud pochybil, pokud bez zjištění povahy právního vztahu mezi dlužníkem a jím ovládanou společností předem vyloučil přičitatelnost takového jednání dlužníku.",
-   "oblasti": [
-    "insolvence",
-    "civilni_proces"
-   ],
-   "procesni": false
-  },
-  {
-   "id": "ns:deska:29icdo103/2026",
-   "spz": "29 ICdo 103/2026",
-   "druh": "rozsudek",
-   "senat": 29,
-   "rejstrik": "ICdo",
-   "datum": "2026-11-12",
-   "zverejneno": "2026-11-12",
-   "first_seen": "2026-11-22T07:03:42Z",
-   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_ICdo_103_2026.pdf",
-   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_ICdo_103_2026.pdf",
-   "heslo": "Platba z účtu ovládané společnosti může být jednáním dlužníka",
-   "shrnuti": "Insolvenční správce se odpůrčí žalobou domáhal určení neúčinnosti platby uskutečněné z účtu společnosti ovládané dlužníkem ve prospěch věřitelky. Odvolací soud žalobu zamítl s tím, že nešlo o právní jednání dlužníka. Nejvyšší soud rozhodnutí odvolacího soudu zrušil a uvedl, že je nutno zkoumat povahu vztahu mezi dlužníkem a jím ovládanou společností, neboť taková platba může představovat plnění dlužníka prostřednictvím jiné osoby.",
-   "oblasti": [
-    "insolvence",
-    "korporace",
-    "zavazky"
-   ],
-   "procesni": false
-  },
-  {
    "id": "ns:F4542B18DEFFF9CBC1258EAD005299F5",
    "spz": "7 Tdo 905/2026",
    "ecli": "ECLI:CZ:NS:2026:7.TDO.905.2026.1",
@@ -5778,26 +6188,6 @@
     "civilni_proces"
    ],
    "procesni": true
-  },
-  {
-   "id": "ns:deska:28cdo1624/2026",
-   "spz": "28 Cdo 1624/2026",
-   "druh": "rozsudek",
-   "senat": 28,
-   "rejstrik": "Cdo",
-   "datum": "2026-11-11",
-   "zverejneno": "2026-11-11",
-   "first_seen": "2026-11-21T07:23:10Z",
-   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_28_Cdo_1624_2026.pdf",
-   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_28_Cdo_1624_2026.pdf",
-   "heslo": "Užívání společného bytu manžely a bezdůvodné obohacení",
-   "shrnuti": "Žalobce se domáhal po žalované vydání bezdůvodného obohacení za užívání bytu v jejich spoluvlastnictví nad rámec podílu. Nejvyšší soud řešil otázku, zda mezi manžely vzniká bezdůvodné obohacení z užívání společného bytu tvořícího obydlí manželů. Dospěl k závěru, že právo bydlení manžela vylučuje vznik bezdůvodného obohacení z užívání takového bytu nad rámec spoluvlastnického podílu.",
-   "oblasti": [
-    "vecna_prava",
-    "rodina_dedictvi",
-    "zavazky"
-   ],
-   "procesni": false
   },
   {
    "id": "ns:deska:23cdo331/2026",

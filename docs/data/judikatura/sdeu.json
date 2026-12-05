@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T01:12:31Z",
+ "generated": "2026-12-05T07:59:44Z",
  "soud": "sdeu",
  "okno_od": "2026-11-01",
  "polozky": [
@@ -462,6 +462,25 @@
    "procesni": false
   },
   {
+   "id": "sdeu:62025TO0858",
+   "spz": "T-858/25",
+   "ecli": "ECLI:EU:T:2026:801",
+   "druh": "usnesení",
+   "rejstrik": "T",
+   "datum": "2026-12-01",
+   "zverejneno": "2026-12-01",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "nazev": "Yachtic v. EUIPO - Yachtico (Yachtico)",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025TO0858",
+   "heslo": "Nedostatečné odůvodnění přípustnosti důkazů před odvolacím orgánem",
+   "shrnuti": "Tribunál řešil otázku, zda napadené rozhodnutí odvolacího orgánu Úřadu Evropské unie pro duševní vlastnictví (EUIPO) obsahovalo řádné odůvodnění ohledně splnění podmínek pro připuštění důkazů předložených poprvé v odvolacím řízení podle čl. 27 odst. 4 delegovaného nařízení 2018/625. Dospěl k závěru, že rozhodnutí neobsahuje dostatečné odůvodnění ohledně relevance těchto důkazů, a proto jej v napadeném rozsahu zrušil.",
+   "oblasti": [
+    "prumyslova_prava",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
    "id": "sdeu:62026CN1050",
    "spz": "C-1050/26",
    "druh": "předběžná otázka",
@@ -564,6 +583,44 @@
    "oblasti": [
     "spravni",
     "ustavni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "sdeu:62026TO0293",
+   "spz": "T-293/26",
+   "ecli": "ECLI:EU:T:2026:796",
+   "druh": "usnesení",
+   "rejstrik": "T",
+   "datum": "2026-11-27",
+   "zverejneno": "2026-11-27",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "nazev": "SM a další v. Parlament",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62026TO0293",
+   "heslo": "Změna plánu směn bezpečnostních agentů kvůli absencím",
+   "shrnuti": "Tribunál řešil žalobu agentů smluvních zaměstnanců Parlamentu na zrušení rozhodnutí o jejich vyřazení ze systému směn a pohotovostí kvůli absencím a na náhradu škody. Rozhodl, že žaloba je vůči jednomu ze stěžovatelů nepřípustná pro opožděnost a vůči ostatním zjevně neopodstatněná, neboť Parlament může v zájmu služby plánování přizpůsobit.",
+   "oblasti": [
+    "pracovni",
+    "spravni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62026CO0802",
+   "spz": "C-802/26",
+   "ecli": "ECLI:EU:C:2026:1039",
+   "druh": "usnesení",
+   "rejstrik": "C",
+   "datum": "2026-11-27",
+   "zverejneno": "2026-11-27",
+   "first_seen": "2026-12-05T07:59:44Z",
+   "nazev": "Minolbi",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62026CO0802",
+   "heslo": "Výklad unijního práva a vazba na spor",
+   "shrnuti": "Soudní dvůr EU řešil přípustnost žádosti o rozhodnutí o předběžné otázce týkající se výkladu unijního práva v oblasti elektronických komunikací a práva na účinný prostředek nápravy. Rozhodl, že předkládající soud neprokázal existenci spojitosti mezi namítanými ustanoveními unijního práva a vnitrostátními procesními pravidly o místní příslušnosti soudu v dispuzním sporu o vrácení přeplatku za telekomunikační služby. Žádost proto prohlásil za zjevně nepřípustnou.",
+   "oblasti": [
+    "civilni_proces",
+    "it"
    ],
    "procesni": true
   },
