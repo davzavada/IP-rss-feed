@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-04T01:04:48+00:00",
+  "generated": "2026-12-05T07:39:27+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
       "zkratka": "ČAK",
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
-      "pocet": 9,
-      "stazeno": "2026-12-04T01:03:33+00:00",
+      "pocet": 8,
+      "stazeno": "2026-12-05T07:38:51+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -17,11 +17,11 @@
       "zkratka": "PF UK",
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
-      "pocet": 4,
-      "stazeno": "2026-12-02T21:37:57+00:00",
+      "pocet": 6,
+      "stazeno": "2026-12-05T07:38:55+00:00",
       "cesta": "ai",
-      "chyba": "AI výpis nepřečetla (bez odpovědi nebo prázdná stránka)",
-      "otisk": "0aabad987998ecfc"
+      "chyba": null,
+      "otisk": "15ae59c9bc922892"
     },
     "EPRAVO": {
       "nazev": "epravo.cz",
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 6,
-      "stazeno": "2026-12-04T01:04:24+00:00",
+      "stazeno": "2026-12-05T07:39:01+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "8fda14ebf6c97a20"
+      "otisk": "eca225e4fc69a34f"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 1,
-      "stazeno": "2026-12-04T01:04:28+00:00",
+      "stazeno": "2026-12-05T07:39:02+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "00d634d98cdd402a"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-04T01:04:36+00:00",
+      "stazeno": "2026-12-05T07:39:02+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "58c253f7ae265174"
@@ -102,63 +102,6 @@
       "detail_pokusy": 1,
       "oblasti": [],
       "oblasti_klic": "0081288c8db5"
-    },
-    {
-      "id": "c44aed0be13b44d1b20f",
-      "poradatel": "PFUK",
-      "datum": "2026-10-20",
-      "zacatek": "",
-      "konec": "",
-      "nazev": "Pozvánka na přednášku: Pohnuté osudy osobního tajemníka Jana Masaryka JUDr. Antonína Suma",
-      "misto": "",
-      "forma": "prezencne",
-      "lektori": [],
-      "cena": "",
-      "anotace": "",
-      "url": "https://www.prf.cuni.cz/aktuality/pozvanka-na-prednasku-pohnute-osudy-osobni-tajemnika-jana-masaryka-judr-antonina-suma",
-      "detail_pokusy": 2,
-      "oblasti": [],
-      "oblasti_klic": "7f01411a872d"
-    },
-    {
-      "id": "15ddae46d4dfe45a3ecf",
-      "poradatel": "CAK",
-      "datum": "2026-10-20",
-      "zacatek": "09:00",
-      "konec": "16:00",
-      "nazev": "Veřejné zakázky",
-      "misto": "Brno, hybridní forma (prezenčně v Kleinově paláci / online v aplikaci Cisco Webex)",
-      "forma": "hybridne",
-      "lektori": [
-        "JUDr. Michal Krenk, Ph.D."
-      ],
-      "cena": "1.050,- Kč včetně DPH",
-      "anotace": "Cílem semináře je seznámení s nejvíce frekventovanými a pro praxi aktuálními instituty právní úpravy veřejných zakázek obsaženými v zákoně o zadávání veřejných zakázek.",
-      "url": "https://www.cak.cz/akce/1299",
-      "oblasti": [
-        "verejne_zakazky"
-      ],
-      "oblasti_klic": "f847060d41e9",
-      "detail_pokusy": 1
-    },
-    {
-      "id": "dfd85bf383100cdfedd6",
-      "poradatel": "UPV",
-      "datum": "2026-10-20",
-      "zacatek": "09:00",
-      "konec": "10:00",
-      "nazev": "Databáze TMView",
-      "misto": "online",
-      "forma": "online",
-      "lektori": [],
-      "cena": "zdarma",
-      "anotace": "Vzdělávací akce zaměřená na práci s databází TMView.",
-      "url": "https://upv.gov.cz/files/uploads/seminare2026/2010_dtb_tmview.pdf",
-      "detail_pokusy": 2,
-      "oblasti": [
-        "prumyslova_prava"
-      ],
-      "oblasti_klic": "e3890266b80a"
     },
     {
       "id": "7b39a990296e7af75e72",
@@ -1780,7 +1723,33 @@
       "oblasti_klic": "49b42453ead7"
     },
     {
-      "id": "db050ddb00beeb120dab",
+      "id": "0690b0559f7e6295c56a",
+      "poradatel": "PFUK",
+      "datum": "2026-12-07",
+      "zacatek": "10:00",
+      "konec": "11:30",
+      "nazev": "Instrumentalizovaná migrace z pohledu ESLP: Prolomil velký senát absolutní zásadu non-refoulement?",
+      "misto": "místnost č. 38",
+      "forma": "prezencne",
+      "lektori": [
+        "Kateřina Radová",
+        "Veronika Víchová"
+      ],
+      "cena": "",
+      "anotace": "Odborná diskuse organizovaná Centrem migračního a uprchlického práva (CeMiReLa) na téma instrumentalizované migrace z pohledu ESLP.",
+      "url": "https://www.prf.cuni.cz/aktuality/centrum-migracniho-a-uprchlickeho-prava-cemirela-vas-zve-na-diskusi-instrumentalizovana",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [
+        "socialni_cizinci",
+        "ustavni"
+      ],
+      "oblasti_klic": "ebaf8a1a89c6"
+    },
+    {
+      "id": "91aa2d82aacf11458dd2",
       "poradatel": "EPRAVO",
       "datum": "2026-12-08",
       "zacatek": "09:00",
@@ -1792,16 +1761,17 @@
         "Mgr. Ladislav Kozel"
       ],
       "cena": "3 975 Kč",
-      "anotace": "Odborný online seminář věnovaný zjišťování názoru nezletilého dítěte v opatrovnickém řízení před soudem.",
-      "url": "https://www.epravo.cz/eshop/nazor-nezletileho-ditete-v-opatrovnickem-rizeni-pred-soudem-online-zive-vysilani-8-12-2026-1595.html",
+      "anotace": "Online kurz zaměřený na zjišťování a uplatňování názoru nezletilého dítěte v opatrovnickém řízení před soudem.",
+      "url": "https://www.epravo.cz/eshop/nazor-nezletile-ditete-v-opatrovnickem-rizeni-pred-soudem-online-zive-vysilani-8-12-2026-1595.html",
       "detail_pokusy": 2,
       "z_detailu": [
         "misto"
       ],
       "oblasti": [
-        "rodina_dedictvi"
+        "rodina_dedictvi",
+        "civilni_proces"
       ],
-      "oblasti_klic": "7988f2d8ae84"
+      "oblasti_klic": "d82b8cad3e46"
     },
     {
       "id": "dab792773f90dc6edd6b",
@@ -1852,6 +1822,30 @@
         "trestni"
       ],
       "oblasti_klic": "0dd644bd40be"
+    },
+    {
+      "id": "5994fe3d485f9d160487",
+      "poradatel": "PFUK",
+      "datum": "2026-12-08",
+      "zacatek": "16:00",
+      "konec": "",
+      "nazev": "UNHCR v měnícím se mezinárodním prostředí: nenaznačují střípky z terénu, že je čas na spojení s IOM?",
+      "misto": "místnost č. 38, Právnická fakulta UK",
+      "forma": "prezencne",
+      "lektori": [
+        "Ota Hlinomaz"
+      ],
+      "cena": "zdarma",
+      "anotace": "Přednáška Centra migračního a uprchlického práva (CeMiReLa) zaměřená na působení UNHCR v měnícím se mezinárodním prostředí.",
+      "url": "https://www.prf.cuni.cz/aktuality/centrum-migracniho-a-uprchlickeho-prava-cemirela-vas-zve-na-prednasku-s-nazvem-unhcr-v",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [
+        "socialni_cizinci"
+      ],
+      "oblasti_klic": "1cf537c84e72"
     },
     {
       "id": "f98c379c0020df0ab6c1",
@@ -1921,6 +1915,28 @@
       ],
       "oblasti": [],
       "oblasti_klic": "03cfb7739c52"
+    },
+    {
+      "id": "4d357ff2098676861578",
+      "poradatel": "PFUK",
+      "datum": "2026-12-09",
+      "zacatek": "18:30",
+      "konec": "",
+      "nazev": "Data Protection Reading Club se vrací i v zimním semestru.",
+      "misto": "Božská lahvice",
+      "forma": "prezencne",
+      "lektori": [],
+      "cena": "zdarma",
+      "anotace": "Setkání Data Protection Reading Clubu v zimním semestru.",
+      "url": "https://www.prf.cuni.cz/aktuality/data-protection-reading-club-se-vraci-i-v-zimnim-semestru",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [
+        "gdpr"
+      ],
+      "oblasti_klic": "37d1dd1d37a9"
     },
     {
       "id": "b5bd3ab762c24dba84ff",
@@ -2041,6 +2057,34 @@
         "korporace"
       ],
       "oblasti_klic": "95b25caf561b"
+    },
+    {
+      "id": "ad077fd53bb3806d7a96",
+      "poradatel": "PFUK",
+      "datum": "2026-12-10",
+      "zacatek": "17:30",
+      "konec": "20:00",
+      "nazev": "Lidská práva: univerzální princip, nebo politický nástroj?",
+      "misto": "FF UK, Nám. J. Palacha 1/2, místnost P131",
+      "forma": "prezencne",
+      "lektori": [
+        "Veronika Bílková",
+        "Michal Kopeček",
+        "Jiří Přibáň",
+        "Anna Šabatová",
+        "Matěj Spurný"
+      ],
+      "cena": "vstup je volný",
+      "anotace": "Diskuse na téma, zda jsou lidská práva univerzálním principem, nebo politickým nástrojem.",
+      "url": "https://www.prf.cuni.cz/aktuality/lidska-prava-univerzalni-princip-nebo-politicky-nastroj",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [
+        "ustavni"
+      ],
+      "oblasti_klic": "4e70503f8423"
     },
     {
       "id": "6c0cb9e845731b7ab848",
