@@ -157,6 +157,94 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .nadpis-ai { color: var(--sun-bottom); }
 .ai-poznamka svg { color: var(--sun-bottom); }
 
+/* ===== Úvod pro nepřihlášeného (nad Novinkami) =====
+   Jako první obrazovka Dawmainu: nadpis se slovem nad tahem slunce, pár
+   vět autora s podpisem, dvě tlačítka a vedle ukázka měsíčního přehledu. */
+.uvod {
+  position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px 48px; align-items: center;
+  padding: 24px 0 40px; border-bottom: 1px solid var(--border);
+}
+.uvod[hidden], .uvod-btn[hidden] { display: none; }
+@media (min-width: 900px) {
+  .uvod { grid-template-columns: minmax(0, 1fr) minmax(0, 24rem); padding: 40px 0 56px; }
+}
+/* Pod úvodem je vždy aspoň obrazovka, ať „Dnešní novinky" dojedou nadpisem
+   pod hlavičku, i když je seznam krátký (jako .home-tail v Dawmainu). */
+#prehled:has(> .uvod:not([hidden])) > .feed { min-height: calc(100svh - var(--head-h) - 150px); }
+.uvod-zavrit {
+  position: absolute; top: 0; right: 0; width: 32px; height: 32px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 0; border-radius: var(--radius-md); background: none; color: var(--faint); cursor: pointer;
+}
+.uvod-zavrit:hover { background: var(--accent); color: var(--foreground); }
+.uvod-text { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; min-width: 0; }
+.uvod-titul {
+  margin: 0; padding-right: 32px; font-size: 32px; line-height: 1.12; font-weight: 600;
+  letter-spacing: -0.025em; text-wrap: balance;
+}
+@media (min-width: 640px) { .uvod-titul { font-size: 40px; } }
+.uvod-zvyrazneni {
+  background: linear-gradient(to right, var(--sun-top), var(--sun-bottom)) no-repeat 0 92% / 100% 0.28em;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+@media (prefers-color-scheme: dark) {
+  .uvod-zvyrazneni {
+    background-image: linear-gradient(to right, rgb(255 215 94 / 0.45), rgb(255 143 60 / 0.55));
+  }
+}
+.uvod-slovo { display: flex; flex-direction: column; gap: 14px; margin: 0; max-width: 36rem; }
+.uvod-slovo blockquote {
+  display: flex; flex-direction: column; gap: 12px; margin: 0;
+  font-size: 16px; line-height: 1.625; text-wrap: pretty;
+  color: color-mix(in oklab, var(--foreground) 75%, transparent);
+}
+.uvod-slovo p { margin: 0; }
+.uvod-slovo figcaption { align-self: flex-end; font-size: 14px; font-weight: 600; }
+.uvod-akce { display: flex; flex-wrap: wrap; gap: 10px; }
+.uvod-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 44px; padding: 0 24px;
+  border: 1px solid var(--border); border-radius: 999px; background: var(--background); color: var(--foreground);
+  font-size: 15px; font-weight: 500; cursor: pointer; box-shadow: var(--shadow-xs);
+}
+.uvod-btn:hover { background: var(--accent); }
+.uvod-btn-hlavni { border-color: var(--primary); background: var(--primary); color: var(--primary-fg); box-shadow: var(--shadow-sm); }
+.uvod-btn-hlavni:hover { background: var(--primary); opacity: 0.9; }
+
+/* Ukázka měsíčního přehledu: karta, která vede na jeho stránku. První téma
+   je ostré, další se rozmazávají a ztrácejí v barvě karty. Uvnitř odkazu
+   jsou jen <span>, proto display u každého. */
+.uvod-nahled {
+  position: relative; display: flex; flex-direction: column; max-height: 440px; overflow: hidden;
+  border: 1px solid var(--border); border-radius: var(--radius-xl);
+  background: var(--card); box-shadow: var(--shadow-sm); text-decoration: none;
+}
+.uvod-nahled[hidden] { display: none; }
+.uvod-nahled:hover { text-decoration: none; border-color: var(--faint); }
+.uvod-nahled-hlava {
+  flex: none; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px 16px; border-bottom: 1px solid var(--border);
+  font-size: 13px; font-weight: 500; color: var(--muted-foreground);
+}
+.uvod-nahled-nazev { display: inline-flex; align-items: center; gap: 6px; color: var(--foreground); }
+.uvod-nahled-nazev svg { width: 13px; height: 13px; color: var(--sun-bottom); }
+.uvod-nahled-telo { display: flex; flex-direction: column; gap: 18px; padding: 16px 20px 0; }
+.uvod-nahled-blok { display: flex; flex-direction: column; gap: 6px; }
+.uvod-nahled-titul { font-size: 15px; font-weight: 600; line-height: 1.35; letter-spacing: -0.01em; }
+.uvod-nahled-text { font-size: 13.5px; line-height: 1.55; color: var(--fg-2); text-wrap: pretty; }
+.uvod-nahled-mlha { filter: blur(3px); user-select: none; -webkit-user-select: none; }
+.uvod-nahled-mlha + .uvod-nahled-mlha { filter: blur(5px); }
+.uvod-nahled::after {
+  content: ""; position: absolute; inset: auto 0 0 0; height: 42%; pointer-events: none;
+  background: linear-gradient(to bottom, transparent, var(--card) 88%);
+}
+.uvod-nahled-vic {
+  position: absolute; left: 50%; bottom: 16px; z-index: 1; transform: translateX(-50%);
+  display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 16px; white-space: nowrap;
+  border: 1px solid var(--border); border-radius: 999px; background: var(--background);
+  font-size: 14px; font-weight: 500; box-shadow: var(--shadow-sm);
+}
+.uvod-nahled:hover .uvod-nahled-vic { background: var(--accent); }
+
 /* Přepínač (Tabs): vybraný je zdvižený nad dráhu. */
 .segment { gap: 0; padding: 3px; border-radius: var(--radius); }
 .segment button {
@@ -259,6 +347,11 @@ a.digest-source:hover { border-color: var(--border); background: var(--accent); 
 
 @media (max-width: 640px) {
   .znacka-podtitul { display: none; }
+  .uvod { padding: 8px 0 28px; }
+  .uvod-slovo blockquote { font-size: 15px; }
+  .uvod-akce { width: 100%; }
+  .uvod-btn { flex: 1; padding: 0 16px; }
+  .uvod-nahled { max-height: 430px; }
   .zdroj-hlava { padding: 10px 16px; }
   .zdroj > .polozka, .zdroj > .mesic-prazdny { padding: 14px 16px; }
   .digest-block { padding: 16px; }
