@@ -159,7 +159,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 
 /* ===== Úvod pro nepřihlášeného (nad Novinkami) =====
    Jako první obrazovka Dawmainu: nadpis se slovem nad tahem slunce, pár
-   vět autora s podpisem, dvě tlačítka a vedle ukázka měsíčního přehledu. */
+   vět autora s podpisem, dvě tlačítka a vedle ukázka jedné položky. */
 .uvod {
   position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px 48px; align-items: center;
   padding: 24px 0 40px; border-bottom: 1px solid var(--border);
@@ -210,11 +210,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .uvod-btn-hlavni { border-color: var(--primary); background: var(--primary); color: var(--primary-fg); box-shadow: var(--shadow-sm); }
 .uvod-btn-hlavni:hover { background: var(--primary); opacity: 0.9; }
 
-/* Ukázka měsíčního přehledu: karta, která vede na jeho stránku. První téma
-   je ostré, další se rozmazávají a ztrácejí v barvě karty. Uvnitř odkazu
-   jsou jen <span>, proto display u každého. */
+/* Ukázka jedné položky: karta, která vede na stránku svého soudu. Značka
+   a titulek jsou ostré, shrnutí se dolů rozmazává (dvě vrstvy
+   backdrop-filter s maskou) a ztrácí v barvě karty. Uvnitř odkazu jsou jen
+   <span>, proto display u každého. */
 .uvod-nahled {
-  position: relative; display: flex; flex-direction: column; max-height: 440px; overflow: hidden;
+  position: relative; display: flex; flex-direction: column; overflow: hidden;
   border: 1px solid var(--border); border-radius: var(--radius-xl);
   background: var(--card); box-shadow: var(--shadow-sm); text-decoration: none;
 }
@@ -223,19 +224,36 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .uvod-nahled-hlava {
   flex: none; display: flex; align-items: center; justify-content: space-between; gap: 12px;
   padding: 10px 16px; border-bottom: 1px solid var(--border);
-  font-size: 13px; font-weight: 500; color: var(--muted-foreground);
+  font-size: 13px; color: var(--muted-foreground); font-variant-numeric: tabular-nums;
 }
-.uvod-nahled-nazev { display: inline-flex; align-items: center; gap: 6px; color: var(--foreground); }
-.uvod-nahled-nazev svg { width: 13px; height: 13px; color: var(--sun-bottom); }
-.uvod-nahled-telo { display: flex; flex-direction: column; gap: 18px; padding: 16px 20px 0; }
-.uvod-nahled-blok { display: flex; flex-direction: column; gap: 6px; }
-.uvod-nahled-titul { font-size: 15px; font-weight: 600; line-height: 1.35; letter-spacing: -0.01em; }
-.uvod-nahled-text { font-size: 13.5px; line-height: 1.55; color: var(--fg-2); text-wrap: pretty; }
-.uvod-nahled-mlha { filter: blur(3px); user-select: none; -webkit-user-select: none; }
-.uvod-nahled-mlha + .uvod-nahled-mlha { filter: blur(5px); }
+.uvod-nahled-nazev { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; color: var(--foreground); }
+.uvod-nahled-telo { display: flex; flex-direction: column; gap: 6px; padding: 16px 20px 0; }
+.uvod-nahled-meta {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  font-size: 13px; color: var(--muted-foreground);
+}
+.uvod-nahled-titul {
+  font-size: 16px; font-weight: 600; line-height: 1.35; letter-spacing: -0.01em;
+  text-wrap: pretty; overflow-wrap: anywhere;
+}
+/* Nejvýš devět řádků – delší shrnutí se usekne pod mlhou. */
+.uvod-nahled-text {
+  display: block; max-height: calc(1.55em * 9); margin-top: 2px; overflow: hidden;
+  font-size: 14px; line-height: 1.55; color: var(--fg-2); text-wrap: pretty;
+}
+.uvod-nahled::before, .uvod-nahled::after {
+  content: ""; position: absolute; inset: auto 0 0 0; pointer-events: none;
+}
+.uvod-nahled::before {
+  height: 150px; -webkit-backdrop-filter: blur(1.5px); backdrop-filter: blur(1.5px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 50%);
+  mask-image: linear-gradient(to bottom, transparent, #000 50%);
+}
 .uvod-nahled::after {
-  content: ""; position: absolute; inset: auto 0 0 0; height: 42%; pointer-events: none;
-  background: linear-gradient(to bottom, transparent, var(--card) 88%);
+  height: 110px; -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 45%);
+  mask-image: linear-gradient(to bottom, transparent, #000 45%);
+  background: linear-gradient(to bottom, transparent, var(--card) 92%);
 }
 .uvod-nahled-vic {
   position: absolute; left: 50%; bottom: 16px; z-index: 1; transform: translateX(-50%);
@@ -351,7 +369,6 @@ a.digest-source:hover { border-color: var(--border); background: var(--accent); 
   .uvod-slovo blockquote { font-size: 15px; }
   .uvod-akce { width: 100%; }
   .uvod-btn { flex: 1; padding: 0 16px; }
-  .uvod-nahled { max-height: 430px; }
   .zdroj-hlava { padding: 10px 16px; }
   .zdroj > .polozka, .zdroj > .mesic-prazdny { padding: 14px 16px; }
   .digest-block { padding: 16px; }

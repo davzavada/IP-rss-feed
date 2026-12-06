@@ -931,9 +931,6 @@ function digestSource(s) {
 }
 
 function renderDigest(data) {
-  // Ukázka přehledu v úvodu pro nepřihlášeného.
-  digestData = data && Array.isArray(data.blocks) && data.blocks.length ? data : null;
-  vykresliUvod();
   const container = document.getElementById("feed-digest");
   if (!data || !Array.isArray(data.blocks) || data.blocks.length === 0) {
     container.innerHTML = '<p class="feed-empty">Přehled zatím není k dispozici.</p>';
@@ -2477,14 +2474,12 @@ function prihlasit(registrace) {
 }
 
 // Úvod nad Novinkami pro nepřihlášeného: pár vět, co Owl je, a vedle
-// ukázka měsíčního přehledu (digest.json) – první téma se dá číst, další
-// se rozmazávají do ztracena; celá ukázka vede na stránku přehledu. Kdo tu
-// byl minule přihlášený, tomu se úvod neukáže, dokud Clerk nepotvrdí, že
-// přihlášený není – jinak by problikl. Křížek ho schová natrvalo.
+// ukázka jedné položky – čerstvé rozhodnutí se shrnutím, které se dolů
+// rozmazává; ukázka vede na stránku svého soudu. Kdo tu byl minule
+// přihlášený, tomu se úvod neukáže, dokud Clerk nepotvrdí, že přihlášený
+// není – jinak by problikl. Křížek ho schová natrvalo.
 const UVOD_SKRYT = "owl:uvod-skryt";
-const UVOD_TEMAT = 3;             // kolik témat přehledu se do ukázky vejde
 let uvodChceRegistraci = false;   // klik na registraci dřív, než se načetl Clerk
-let digestData = null;            // měsíční přehled, je-li (plní renderDigest)
 
 function uvodViditelny() {
   if (prihlaseny) return false;
@@ -2493,17 +2488,42 @@ function uvodViditelny() {
   return true;
 }
 
+// Položka do ukázky: nejnovější rozhodnutí s heslem a shrnutím z výchozího
+// výběru (IP a IT) – nejdřív u Nejvyššího soudu, pak u dalších soudů podle
+// pořadí FEEDS. Když ve výběru žádné není, nejnovější bez ohledu na výběr.
+function uvodPolozka() {
+  if (!zdrojeVysledky) return null;
+  const najdi = jenVyber => {
+    for (let idx = 0; idx < FEEDS.length; idx++) {
+      const f = FEEDS[idx], r = zdrojeVysledky[idx];
+      if (f.key === "journals" || r.status !== "fulfilled") continue;
+      const p = r.value.filter(i => i.heslo && i.shrnuti && (!jenVyber || f.filtr(i)))
+        .sort((x, y) => String(y.datum).localeCompare(String(x.datum)))[0];
+      if (p) return { f, p };
+    }
+    return null;
+  };
+  return najdi(true) || najdi(false);
+}
+
 function uvodNahledHtml() {
-  if (!digestData) return "";
-  const od = /^(\d{4})-(\d{2})/.exec(digestData.from || ""), po = /^(\d{4})-(\d{2})/.exec(digestData.to || "");
-  const obdobi = od && po && od[0] === po[0] ? MESICE_NAZVY[+od[2] - 1] + " " + od[1] : "";
-  return '<span class="uvod-nahled-hlava"><span class="uvod-nahled-nazev">Měsíc v IP a IT ' + IKONA_AI + "</span>" +
-    (obdobi ? "<span>" + esc(obdobi) + "</span>" : "") + "</span>" +
-    '<span class="uvod-nahled-telo">' + digestData.blocks.slice(0, UVOD_TEMAT).map((b, i) =>
-      '<span class="uvod-nahled-blok' + (i ? " uvod-nahled-mlha" : "") + '"' + (i ? ' aria-hidden="true"' : "") + ">" +
-      '<span class="uvod-nahled-titul">' + esc(b.title || "") + "</span>" +
-      '<span class="uvod-nahled-text">' + esc(b.text || "") + "</span></span>").join("") + "</span>" +
-    '<span class="uvod-nahled-vic">Celý přehled<svg class="nav-ico" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></span>';
+  const u = uvodPolozka();
+  if (!u) return "";
+  const { f, p } = u;
+  const meta = [];
+  if (p.ident) meta.push('<span class="polozka-ident">' + esc(p.ident) + "</span>");
+  if (p.druhText) {
+    const trida = druhTrida(p.druhText);
+    meta.push("<span" + (trida ? ' class="' + trida + '"' : "") + ">" + esc(p.druhText) + "</span>");
+  }
+  return '<span class="uvod-nahled-hlava"><span class="uvod-nahled-nazev"><svg class="nav-ico ico-' + f.key +
+    '" aria-hidden="true"><use href="#' + f.ikona + '"></use></svg>' + esc(f.nazev) + "</span>" +
+    "<span>" + esc(czDate(p.datum)) + "</span></span>" +
+    '<span class="uvod-nahled-telo">' +
+    (meta.length ? '<span class="uvod-nahled-meta">' + meta.join(TECKA) + "</span>" : "") +
+    '<span class="uvod-nahled-titul">' + esc(p.titul) + "</span>" +
+    '<span class="uvod-nahled-text">' + esc(p.shrnuti) + "</span></span>" +
+    '<span class="uvod-nahled-vic">Další rozhodnutí<svg class="nav-ico" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></span>';
 }
 
 function vykresliUvod() {
@@ -2512,9 +2532,11 @@ function vykresliUvod() {
   el.hidden = !uvodViditelny();
   if (el.hidden) return;
   const nahled = document.getElementById("uvod-nahled");
+  const u = uvodPolozka();
   const html = uvodNahledHtml();
   nahled.innerHTML = html;
   nahled.hidden = !html;
+  if (u) nahled.setAttribute("href", "#" + (STRANKA_ZDROJE[u.f.key] || u.f.key));
   // Bez Clerku se zaregistrovat nedá.
   document.getElementById("uvod-registrace").hidden = clerkStav === "nedostupny";
   if (uvodChceRegistraci && clerkStav === "pripraven") {
