@@ -108,6 +108,9 @@
   <symbol id="icon-panel" viewBox="0 0 24 24">
     <rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M9 3v18"></path>
   </symbol>
+  <symbol id="icon-arrow-down" viewBox="0 0 24 24">
+    <path d="M12 5v14M19 12l-7 7-7-7"></path>
+  </symbol>
   <symbol id="icon-info" viewBox="0 0 24 24">
     <circle cx="12" cy="12" r="9"></circle><path d="M12 11v5M12 8h.01"></path>
   </symbol>
@@ -152,6 +155,29 @@
 <div class="obsah">
 
 <section class="page" id="prehled">
+  <!-- Úvod pro nepřihlášeného: co Owl je a vedle ukázka jedné položky
+       (čerstvé rozhodnutí) s pruhy místo titulku a shrnutí – jen na
+       ozdobu. Ukazuje a schovává ho vykresliUvod() v app.js, která plní
+       i ukázku. -->
+  <div class="uvod" id="uvod" hidden>
+    <button type="button" class="uvod-zavrit" id="uvod-zavrit" title="Skrýt úvod" aria-label="Skrýt úvod"><svg class="nav-ico" aria-hidden="true"><use href="#icon-x"></use></svg></button>
+    <div class="uvod-text">
+      <h1 class="uvod-titul">Nová judikatura z&nbsp;<span class="uvod-zvyrazneni">vašich</span> oblastí</h1>
+      <figure class="uvod-slovo">
+        <blockquote>
+          <p>Soudy zveřejňují desítky rozhodnutí denně a těžko se v&nbsp;tom orientuje. Proto vznikl Owl.</p>
+          <p>Každé ráno projde nová rozhodnutí Nejvyššího soudu, Nejvyššího správního soudu, Ústavního soudu a Soudního dvora EU a nové články v&nbsp;právních časopisech. AI každou položku krátce shrne a zařadí do oblasti práva.</p>
+          <p>Po registraci si vyberete oblasti, senáty a časopisy, které vás zajímají, a&nbsp;v&nbsp;Novinkách uvidíte jen je.</p>
+        </blockquote>
+        <figcaption>David Závada</figcaption>
+      </figure>
+      <div class="uvod-akce">
+        <button type="button" class="uvod-btn" id="uvod-novinky">Dnešní novinky<svg class="nav-ico" aria-hidden="true"><use href="#icon-arrow-down"></use></svg></button>
+        <button type="button" class="uvod-btn uvod-btn-hlavni" id="uvod-registrace">Zaregistrovat se</button>
+      </div>
+    </div>
+    <div class="uvod-nahled" id="uvod-nahled" aria-hidden="true" hidden></div>
+  </div>
   <div class="page-head" id="dnesni">
     <h2 class="page-title">Novinky&nbsp;<span class="nadpis-ai" role="img" aria-label="Píše AI" title="Shrnutí na této stránce píše automaticky AI (model Gemini). Před zveřejněním je nekontroluji."><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0l1.6 4.4L14 6 9.6 7.6 8 12 6.4 7.6 2 6l4.4-1.6zM13 10l.8 2.2L16 13l-2.2.8L13 16l-.8-2.2L10 13l2.2-.8z"/></svg></span></h2>
     <p class="page-desc"><span class="jen-d">Co přinesl poslední noční sběr u soudů a v časopisech – podle vašeho výběru. Sběr běží denně brzy ráno a hotový bývá před devátou.</span><span class="jen-m">Z posledního nočního sběru, podle vašeho výběru.<span id="updated-m"></span></span></p>

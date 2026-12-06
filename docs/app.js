@@ -793,6 +793,7 @@ function vykresliZdroje() {
     pripojVychozi(document.getElementById(f.containerId), f.key);
   });
   prekresliNovinky();
+  vykresliUvod();
   // „Moje oblasti" v Kalendáři akcí se řídí týmž výběrem.
   akPrekresli();
 }
@@ -2472,9 +2473,97 @@ function prihlasit(registrace) {
   else clerk.openSignIn(zpet);
 }
 
+// Úvod nad Novinkami pro nepřihlášeného: pár vět, co Owl je, a vedle
+// ukázka jedné položky – soud, datum a značka čerstvého rozhodnutí, místo
+// titulku a shrnutí šedé pruhy (kostra bez animace; jen ozdoba, nikam
+// nevede). Kdo tu byl minule
+// přihlášený, tomu se úvod neukáže, dokud Clerk nepotvrdí, že přihlášený
+// není – jinak by problikl. Křížek ho schová natrvalo.
+const UVOD_SKRYT = "owl:uvod-skryt";
+let uvodChceRegistraci = false;   // klik na registraci dřív, než se načetl Clerk
+
+function uvodViditelny() {
+  if (prihlaseny) return false;
+  if (clerkStav === "nacitam" && priznakUctu() !== null) return false;
+  try { if (localStorage.getItem(UVOD_SKRYT)) return false; } catch (e) { /* bez úložiště se ukazuje vždy */ }
+  return true;
+}
+
+// Položka do ukázky: nejnovější rozhodnutí s heslem a shrnutím z výchozího
+// výběru (IP a IT) – nejdřív u Nejvyššího soudu, pak u dalších soudů podle
+// pořadí FEEDS. Když ve výběru žádné není, nejnovější bez ohledu na výběr.
+function uvodPolozka() {
+  if (!zdrojeVysledky) return null;
+  const najdi = jenVyber => {
+    for (let idx = 0; idx < FEEDS.length; idx++) {
+      const f = FEEDS[idx], r = zdrojeVysledky[idx];
+      if (f.key === "journals" || r.status !== "fulfilled") continue;
+      const p = r.value.filter(i => i.heslo && i.shrnuti && (!jenVyber || f.filtr(i)))
+        .sort((x, y) => String(y.datum).localeCompare(String(x.datum)))[0];
+      if (p) return { f, p };
+    }
+    return null;
+  };
+  return najdi(true) || najdi(false);
+}
+
+function uvodNahledHtml() {
+  const u = uvodPolozka();
+  if (!u) return "";
+  const { f, p } = u;
+  const meta = [];
+  if (p.ident) meta.push('<span class="polozka-ident">' + esc(p.ident) + "</span>");
+  if (p.druhText) {
+    const trida = druhTrida(p.druhText);
+    meta.push("<span" + (trida ? ' class="' + trida + '"' : "") + ">" + esc(p.druhText) + "</span>");
+  }
+  return '<span class="uvod-nahled-hlava"><span class="uvod-nahled-nazev"><svg class="nav-ico ico-' + f.key +
+    '" aria-hidden="true"><use href="#' + f.ikona + '"></use></svg>' + esc(f.nazev) + "</span>" +
+    "<span>" + esc(czDate(p.datum)) + "</span></span>" +
+    '<span class="uvod-nahled-telo">' +
+    (meta.length ? '<span class="uvod-nahled-meta">' + meta.join(TECKA) + "</span>" : "") +
+    '<span class="uvod-nahled-titul">' + "<i></i>".repeat(2) + "</span>" +
+    '<span class="uvod-nahled-text">' + "<i></i>".repeat(6) + "</span></span>";
+}
+
+function vykresliUvod() {
+  const el = document.getElementById("uvod");
+  if (!el) return;
+  el.hidden = !uvodViditelny();
+  if (el.hidden) return;
+  const nahled = document.getElementById("uvod-nahled");
+  const html = uvodNahledHtml();
+  nahled.innerHTML = html;
+  nahled.hidden = !html;
+  // Bez Clerku se zaregistrovat nedá.
+  document.getElementById("uvod-registrace").hidden = clerkStav === "nedostupny";
+  if (uvodChceRegistraci && clerkStav === "pripraven") {
+    uvodChceRegistraci = false;
+    prihlasit(true);
+  }
+}
+
+function initUvod() {
+  const el = document.getElementById("uvod");
+  if (!el) return;
+  el.addEventListener("click", e => {
+    if (e.target.closest("#uvod-zavrit")) {
+      try { localStorage.setItem(UVOD_SKRYT, "1"); } catch (err) { /* schová se jen pro tuhle návštěvu */ }
+      el.hidden = true;
+    } else if (e.target.closest("#uvod-registrace")) {
+      if (clerkStav === "pripraven") prihlasit(true);
+      else uvodChceRegistraci = clerkStav === "nacitam";
+    } else if (e.target.closest("#uvod-novinky")) {
+      const cil = document.getElementById("dnesni");
+      if (cil) cil.scrollIntoView({ block: "start" });
+    }
+  });
+}
+
 // Hlavička: nepřihlášený má „Přihlásit se" a „Registrace", přihlášený
 // odkaz na svůj výběr a tlačítko účtu od Clerku.
 function vykresliUcet() {
+  vykresliUvod();
   const el = document.getElementById("ucet");
   if (!el) return;
   if (clerkStav !== "pripraven") {
@@ -3130,6 +3219,7 @@ function initApp() {
   if (priznak && priznak.indexOf("kalendar") >= 0) nactiKalendar();
   initNav();
   initNovinkyFiltr();
+  initUvod();
   initArchivPrepinac();
   initFiltrOblasti();
   initNastaveni();
