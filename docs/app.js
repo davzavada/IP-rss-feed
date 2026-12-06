@@ -3094,6 +3094,27 @@ function initSkryvaniListy() {
   };
 }
 
+// Tlačítko v hlavičce (shadcn SidebarTrigger): na širokém okně navigaci
+// sbalí na ikony a zase rozbalí (pamatuje si to prohlížeč), na úzkém ji
+// vysune jako list přes stránku – ten zavře odkaz, závěs nebo Esc.
+function initPrepinacNavigace(links) {
+  const root = document.documentElement;
+  const btn = document.getElementById("nav-prepinac");
+  if (!btn) return;
+  const uzke = window.matchMedia("(max-width: 1023px)");
+  const zavri = () => root.classList.remove("nav-otevrena");
+  btn.addEventListener("click", () => {
+    if (uzke.matches) { root.classList.toggle("nav-otevrena"); return; }
+    const sbalena = root.classList.toggle("nav-sbalena");
+    try { localStorage.setItem("owl-nav", sbalena ? "sbalena" : "otevrena"); } catch (e) { /* bez úložiště */ }
+  });
+  links.forEach(a => a.addEventListener("click", zavri));
+  const zaves = document.getElementById("nav-zaves");
+  if (zaves) zaves.addEventListener("click", zavri);
+  document.addEventListener("keydown", e => { if (e.key === "Escape") zavri(); });
+  uzke.addEventListener("change", zavri);
+}
+
 function initNav() {
   const links = Array.from(document.querySelectorAll("#sidenav a, .pagetabs a"));
 
@@ -3122,6 +3143,7 @@ function initNav() {
   });
   window.addEventListener("popstate", () => navigate(location.hash, false));
   updateNav = update;
+  initPrepinacNavigace(links);
   initPagetabs();
   initSkryvaniListy();
 }
