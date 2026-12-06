@@ -2474,8 +2474,8 @@ function prihlasit(registrace) {
 }
 
 // Úvod nad Novinkami pro nepřihlášeného: pár vět, co Owl je, a vedle
-// ukázka jedné položky – čerstvé rozhodnutí se shrnutím, které se dolů
-// rozmazává; ukázka vede na stránku svého soudu. Kdo tu byl minule
+// ukázka jedné položky – čerstvé rozhodnutí, u kterého jsou titulek
+// a shrnutí rozmazané (jen ozdoba, nikam nevede). Kdo tu byl minule
 // přihlášený, tomu se úvod neukáže, dokud Clerk nepotvrdí, že přihlášený
 // není – jinak by problikl. Křížek ho schová natrvalo.
 const UVOD_SKRYT = "owl:uvod-skryt";
@@ -2522,8 +2522,7 @@ function uvodNahledHtml() {
     '<span class="uvod-nahled-telo">' +
     (meta.length ? '<span class="uvod-nahled-meta">' + meta.join(TECKA) + "</span>" : "") +
     '<span class="uvod-nahled-titul">' + esc(p.titul) + "</span>" +
-    '<span class="uvod-nahled-text">' + esc(p.shrnuti) + "</span></span>" +
-    '<span class="uvod-nahled-vic">Další rozhodnutí<svg class="nav-ico" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></span>';
+    '<span class="uvod-nahled-text">' + esc(p.shrnuti) + "</span></span>";
 }
 
 function vykresliUvod() {
@@ -2532,11 +2531,9 @@ function vykresliUvod() {
   el.hidden = !uvodViditelny();
   if (el.hidden) return;
   const nahled = document.getElementById("uvod-nahled");
-  const u = uvodPolozka();
   const html = uvodNahledHtml();
   nahled.innerHTML = html;
   nahled.hidden = !html;
-  if (u) nahled.setAttribute("href", "#" + (STRANKA_ZDROJE[u.f.key] || u.f.key));
   // Bez Clerku se zaregistrovat nedá.
   document.getElementById("uvod-registrace").hidden = clerkStav === "nedostupny";
   if (uvodChceRegistraci && clerkStav === "pripraven") {
@@ -2558,11 +2555,6 @@ function initUvod() {
     } else if (e.target.closest("#uvod-novinky")) {
       const cil = document.getElementById("dnesni");
       if (cil) cil.scrollIntoView({ block: "start" });
-    } else {
-      const nahled = e.target.closest("a.uvod-nahled");
-      if (!nahled) return;
-      e.preventDefault();
-      navigate(nahled.getAttribute("href"), true);
     }
   });
 }

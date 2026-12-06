@@ -210,58 +210,40 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .uvod-btn-hlavni { border-color: var(--primary); background: var(--primary); color: var(--primary-fg); box-shadow: var(--shadow-sm); }
 .uvod-btn-hlavni:hover { background: var(--primary); opacity: 0.9; }
 
-/* Ukázka jedné položky: karta, která vede na stránku svého soudu. Značka
-   a titulek jsou ostré, shrnutí se dolů rozmazává (dvě vrstvy
-   backdrop-filter s maskou) a ztrácí v barvě karty. Uvnitř odkazu jsou jen
-   <span>, proto display u každého. */
+/* Ukázka jedné položky: karta jen na ozdobu. Soud, datum a značka jsou
+   ostré, titulek a shrnutí rozmazané a dole se ztrácejí v barvě karty.
+   Uvnitř jsou jen <span>, proto display u každého. */
 .uvod-nahled {
   position: relative; display: flex; flex-direction: column; overflow: hidden;
   border: 1px solid var(--border); border-radius: var(--radius-xl);
-  background: var(--card); box-shadow: var(--shadow-sm); text-decoration: none;
+  background: var(--card); box-shadow: var(--shadow-sm);
+  user-select: none; -webkit-user-select: none;
 }
 .uvod-nahled[hidden] { display: none; }
-.uvod-nahled:hover { text-decoration: none; border-color: var(--faint); }
 .uvod-nahled-hlava {
   flex: none; display: flex; align-items: center; justify-content: space-between; gap: 12px;
   padding: 10px 16px; border-bottom: 1px solid var(--border);
   font-size: 13px; color: var(--muted-foreground); font-variant-numeric: tabular-nums;
 }
 .uvod-nahled-nazev { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; color: var(--foreground); }
-.uvod-nahled-telo { display: flex; flex-direction: column; gap: 6px; padding: 16px 20px 0; }
+.uvod-nahled-telo { display: flex; flex-direction: column; gap: 8px; padding: 16px 20px 20px; }
 .uvod-nahled-meta {
   display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
   font-size: 13px; color: var(--muted-foreground);
 }
 .uvod-nahled-titul {
   font-size: 16px; font-weight: 600; line-height: 1.35; letter-spacing: -0.01em;
-  text-wrap: pretty; overflow-wrap: anywhere;
+  text-wrap: pretty; overflow-wrap: anywhere; filter: blur(5px);
 }
-/* Nejvýš devět řádků – delší shrnutí se usekne pod mlhou. */
+/* Nejvýš devět řádků – delší shrnutí se usekne. */
 .uvod-nahled-text {
-  display: block; max-height: calc(1.55em * 9); margin-top: 2px; overflow: hidden;
-  font-size: 14px; line-height: 1.55; color: var(--fg-2); text-wrap: pretty;
-}
-.uvod-nahled::before, .uvod-nahled::after {
-  content: ""; position: absolute; inset: auto 0 0 0; pointer-events: none;
-}
-.uvod-nahled::before {
-  height: 150px; -webkit-backdrop-filter: blur(1.5px); backdrop-filter: blur(1.5px);
-  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 50%);
-  mask-image: linear-gradient(to bottom, transparent, #000 50%);
+  display: block; max-height: calc(1.55em * 9); overflow: hidden;
+  font-size: 14px; line-height: 1.55; color: var(--fg-2); text-wrap: pretty; filter: blur(4.5px);
 }
 .uvod-nahled::after {
-  height: 110px; -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
-  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 45%);
-  mask-image: linear-gradient(to bottom, transparent, #000 45%);
-  background: linear-gradient(to bottom, transparent, var(--card) 92%);
+  content: ""; position: absolute; inset: auto 0 0 0; height: 72px; pointer-events: none;
+  background: linear-gradient(to bottom, transparent, var(--card));
 }
-.uvod-nahled-vic {
-  position: absolute; left: 50%; bottom: 16px; z-index: 1; transform: translateX(-50%);
-  display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 16px; white-space: nowrap;
-  border: 1px solid var(--border); border-radius: 999px; background: var(--background);
-  font-size: 14px; font-weight: 500; box-shadow: var(--shadow-sm);
-}
-.uvod-nahled:hover .uvod-nahled-vic { background: var(--accent); }
 
 /* Přepínač (Tabs): vybraný je zdvižený nad dráhu. */
 .segment { gap: 0; padding: 3px; border-radius: var(--radius); }
