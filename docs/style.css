@@ -131,7 +131,6 @@ main { min-width: 0; padding: 32px 48px 48px; }
     height: calc(100vh - var(--head-h)); overflow-y: auto;
     padding: 20px 12px; border-right: 1px solid var(--border); font-size: 14px;
   }
-  .pagetabs-lista { display: none; }
 }
 @media (min-width: 1600px) {
   .rozvrh { grid-template-columns: 260px minmax(0, 1fr); }
@@ -173,36 +172,6 @@ main { min-width: 0; padding: 32px 48px 48px; }
 #sidenav a.active .nav-pocet { color: inherit; font-weight: 500; }
 .nav-okno { color: var(--faint); }
 
-/* Přepínač stránek (úzká okna) drží pod hlavičkou. Zůstává v jednom
-   řádku; co se nevejde, posune se do strany a okraj vybledne. */
-.pagetabs-lista {
-  position: sticky; top: var(--head-h); z-index: 30;
-  margin: -32px -48px 24px; padding: 8px 12px;
-  background: var(--background); border-bottom: 1px solid var(--border);
-  transition: transform .25s ease, opacity .25s ease;
-}
-/* Při posouvání dolů lišta zajede pod hlavičku, při posunu nahoru se vrátí
-   (initSkryvaniLisy v app.js). Hlavička je poloprůhledná, proto i opacity. */
-.pagetabs-lista.skryta { transform: translateY(-100%); opacity: 0; pointer-events: none; }
-.pagetabs {
-  display: flex; gap: 4px; align-items: center;
-  overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain;
-}
-.pagetabs::-webkit-scrollbar { display: none; }
-.pagetabs a {
-  flex: none; white-space: nowrap; padding: 6px 11px; border-radius: 8px;
-  font-size: 14px; color: var(--muted-foreground); text-decoration: none;
-}
-.pagetabs a:hover { color: var(--foreground); background: var(--accent); }
-.pagetabs a.active { background: var(--active-bg); color: var(--active-fg); font-weight: 500; }
-.pagetabs a:focus-visible { outline-offset: -2px; }
-.pagetabs-sep { flex: none; width: 1px; height: 18px; margin-inline: 4px; background: var(--border); }
-.pagetabs.dalsi-vpravo { mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent); }
-.pagetabs.dalsi-vlevo { mask-image: linear-gradient(to left, #000 calc(100% - 32px), transparent); }
-.pagetabs.dalsi-vlevo.dalsi-vpravo {
-  mask-image: linear-gradient(to right, transparent, #000 32px, #000 calc(100% - 32px), transparent);
-}
-
 /* Stránky jen pro vybrané účty (JEN_PRO v app.js): bez třídy smi-… na <html>
    nejsou vidět ani v navigaci. */
 html:not(.smi-kalendar) [data-jen="kalendar"] { display: none !important; }
@@ -213,8 +182,7 @@ html:not(.smi-kalendar) [data-jen="kalendar"] { display: none !important; }
 .page[hidden] { display: none; }
 [id] { scroll-margin-top: calc(var(--head-h) + 24px); }
 /* Kotva stránky (#nsoud, #akce…) v adrese: prohlížeč na ni po odkrytí sám
-   posune, jenže o hlavičku bez lišty záložek – nadpis by na telefonu zajel
-   pod lištu. Stránka začíná nahoře (navigate), takže se posun ořízne na 0.
+   posune. Stránka začíná nahoře (navigate), takže se posun ořízne na 0.
    Musí stát až za [id] (nebo mít vyšší specifičnost). */
 .page[id] { scroll-margin-top: 100000px; }
 /* Popis stránky je vidět hned pod nadpisem, ne schovaný pod otazníkem. */
@@ -855,13 +823,11 @@ html:has(.dialog[open]) { overflow: hidden; }
 html.is-loading body { visibility: hidden; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .pagetabs-lista { transition: none; }
 }
 
 /* ===== Střední šířky (tablet): bez boční navigace ===== */
 @media (max-width: 1023px) {
   main { padding: 24px 24px 48px; }
-  .pagetabs-lista { margin: -24px -24px 24px; }
 }
 
 /* ===== Telefon ===== */
@@ -872,7 +838,6 @@ html.is-loading body { visibility: hidden; }
   #updated { display: none; }
   .head-right .ucet-registrace { display: none; }
   main { padding: 20px 16px 32px; }
-  .pagetabs-lista { margin: -20px -16px 20px; }
   .page { gap: 18px; }
   .page-head { gap: 4px; }
   .page-title { font-size: 24px; }

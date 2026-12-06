@@ -3021,7 +3021,6 @@ function navigate(hash, push) {
   const section = page.sections.indexOf(id) >= 0 ? document.getElementById(id) : null;
   if (section) section.scrollIntoView({ block: "start", behavior: "instant" });
   else window.scrollTo({ top: 0, behavior: "instant" });
-  zobrazListu();
 
   if (push) {
     history.pushState(null, "", "#" + (id || page.id));
@@ -3032,66 +3031,6 @@ function navigate(hash, push) {
     }
   }
   updateNav();
-  odhalZalozku();
-}
-
-// V úzkém okně se přepínač stránek posouvá do strany: aktivní záložka
-// musí být vidět a u okraje, za kterým jsou další záložky, text vybledne.
-function odhalZalozku() {
-  const tabs = document.querySelector(".pagetabs");
-  const a = tabs && tabs.querySelector("a.active");
-  if (!a || tabs.scrollWidth <= tabs.clientWidth) return;
-  const t = tabs.getBoundingClientRect();
-  const r = a.getBoundingClientRect();
-  if (r.left < t.left + 28) tabs.scrollLeft -= t.left + 28 - r.left;
-  else if (r.right > t.right - 28) tabs.scrollLeft += r.right - (t.right - 28);
-}
-
-function initPagetabs() {
-  const tabs = document.querySelector(".pagetabs");
-  if (!tabs) return;
-  const okraje = () => {
-    const max = tabs.scrollWidth - tabs.clientWidth;
-    tabs.classList.toggle("dalsi-vlevo", tabs.scrollLeft > 2);
-    tabs.classList.toggle("dalsi-vpravo", tabs.scrollLeft < max - 2);
-  };
-  tabs.addEventListener("scroll", okraje, { passive: true });
-  window.addEventListener("resize", okraje);
-  okraje();
-}
-
-let zobrazListu = () => {};
-
-// Lišta se záložkami (úzká okna) při posouvání dolů zajede pod hlavičku
-// a při posunu nahoru se vrátí – obsah má na telefonu víc místa. Aby lišta
-// neposkakovala při drobném pohybu prstu, počítá se posun jedním směrem
-// (LIMIT px); nahoře na stránce je vždycky vidět.
-function initSkryvaniListy() {
-  const lista = document.querySelector(".pagetabs-lista");
-  if (!lista) return;
-  const LIMIT = 40;
-  let posledni = window.scrollY, soucet = 0, skryta = false, klidDo = 0;
-  const nastav = hodnota => {
-    skryta = hodnota;
-    soucet = 0;
-    lista.classList.toggle("skryta", hodnota);
-  };
-  window.addEventListener("scroll", () => {
-    const y = window.scrollY, d = y - posledni;
-    posledni = y;
-    // Posun, který udělala stránka sama (skok na sekci), lištu neschová.
-    if (performance.now() < klidDo) return;
-    // Na desktopu je lišta schovaná (display: none) – nic nepočítat.
-    if (!lista.offsetParent) { if (skryta) nastav(false); return; }
-    soucet = (Math.sign(soucet) === Math.sign(d) ? soucet : 0) + d;
-    if (!skryta && soucet > LIMIT && y > lista.offsetHeight + 20) nastav(true);
-    else if (skryta && (soucet < -LIMIT || y <= 0)) nastav(false);
-  }, { passive: true });
-  // Po přepnutí stránky musí být záložky vidět (volá navigate).
-  zobrazListu = () => {
-    klidDo = performance.now() + 800;
-    if (skryta) nastav(false);
-  };
 }
 
 // Tlačítko v hlavičce (shadcn SidebarTrigger): na širokém okně navigaci
@@ -3116,7 +3055,7 @@ function initPrepinacNavigace(links) {
 }
 
 function initNav() {
-  const links = Array.from(document.querySelectorAll("#sidenav a, .pagetabs a"));
+  const links = Array.from(document.querySelectorAll("#sidenav a"));
 
   // Zvýrazněná je aktuální stránka (volá navigate). Na sekce uvnitř stránky
   // navigace neodkazuje, takže na posunu nezáleží.
@@ -3144,8 +3083,6 @@ function initNav() {
   window.addEventListener("popstate", () => navigate(location.hash, false));
   updateNav = update;
   initPrepinacNavigace(links);
-  initPagetabs();
-  initSkryvaniListy();
 }
 
 // Datum poslední aktualizace = nejnovější aktualizace ze všech zdrojů

@@ -149,14 +149,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .rozvrh, #sidenav, .nav-zaves { transition: none !important; }
 }
 
-/* Lišta stránek na úzkém okně: záložky s linkou (Tabs, varianta line) –
-   aktivní podtrhne slunce, jako u ukázky na úvodní stránce Dawmainu. */
-.pagetabs-lista { padding: 0 8px; }
-.pagetabs { gap: 2px; }
-.pagetabs a { padding: 11px 10px; border-radius: 0; font-weight: 500; }
-.pagetabs a:hover { background: none; }
-.pagetabs a.active { background: none; color: var(--foreground); box-shadow: inset 0 -2px 0 var(--sun-bottom); }
-
 /* ===== Stránka (Page, PageHeader) ===== */
 .obsah { max-width: 1024px; }
 .page { gap: 24px; }
