@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T07:39:27+00:00",
+  "generated": "2026-12-06T07:26:50+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
@@ -7,7 +7,7 @@
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
       "pocet": 8,
-      "stazeno": "2026-12-05T07:38:51+00:00",
+      "stazeno": "2026-12-06T07:26:43+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -18,7 +18,7 @@
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
       "pocet": 6,
-      "stazeno": "2026-12-05T07:38:55+00:00",
+      "stazeno": "2026-12-06T07:26:45+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "15ae59c9bc922892"
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 6,
-      "stazeno": "2026-12-05T07:39:01+00:00",
+      "stazeno": "2026-12-06T07:26:49+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "eca225e4fc69a34f"
+      "otisk": "a9fb9b05d7bf3082"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 1,
-      "stazeno": "2026-12-05T07:39:02+00:00",
+      "stazeno": "2026-12-06T07:26:50+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "00d634d98cdd402a"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-05T07:39:02+00:00",
+      "stazeno": "2026-12-06T07:26:50+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "58c253f7ae265174"
@@ -102,56 +102,6 @@
       "detail_pokusy": 1,
       "oblasti": [],
       "oblasti_klic": "0081288c8db5"
-    },
-    {
-      "id": "7b39a990296e7af75e72",
-      "poradatel": "PFUK",
-      "datum": "2026-10-21",
-      "zacatek": "09:00",
-      "konec": "16:00",
-      "nazev": "Podzimní knižní trh právnické literatury",
-      "misto": "vstupní hala Právnické fakulty UK, tzv. „bazénu“",
-      "forma": "hybridne",
-      "lektori": [],
-      "cena": "",
-      "anotace": "Trh zaměřený na prezentaci a prodej právnické literatury.",
-      "url": "https://www.prf.cuni.cz/aktuality/podzimni-knizni-trh-pravnicke-literatury-1",
-      "detail_pokusy": 2,
-      "z_detailu": [
-        "forma",
-        "misto"
-      ],
-      "oblasti": [],
-      "oblasti_klic": "d791639fd8c3"
-    },
-    {
-      "id": "72b652d7544689dd0901",
-      "poradatel": "PFUK",
-      "datum": "2026-10-21",
-      "zacatek": "16:00",
-      "konec": "",
-      "nazev": "Přednášky a jejich budoucnost",
-      "misto": "místnosti 100",
-      "forma": "prezencne",
-      "lektori": [
-        "prof. JUDr. Radim Boháč, Ph.D.",
-        "doc. JUDr. Miroslav Sedláček, LL.M., Ph.D.",
-        "JUDr. Klára Hurychová, Ph.D.",
-        "JUDr. Mgr. Marek Dvořák, Ph.D.",
-        "prof. JUDr. Michal Skřejpek, DrSc.",
-        "JUDr. Mgr. Michal Urban, Ph.D.",
-        "Aneta Smetanová"
-      ],
-      "cena": "zdarma",
-      "anotace": "Setkání je otevřeným prostorem pro akademickou obec k diskusi o podobě přednášek, jejich roli ve výuce a o tom, jak by se měly do budoucna proměňovat.",
-      "url": "https://www.prf.cuni.cz/aktuality/prednasky-a-jejich-budoucnost",
-      "detail_pokusy": 2,
-      "z_detailu": [
-        "forma",
-        "misto"
-      ],
-      "oblasti": [],
-      "oblasti_klic": "8c59300a9387"
     },
     {
       "id": "e5d0e97370d4e542e83b",
@@ -1762,7 +1712,7 @@
       ],
       "cena": "3 975 Kč",
       "anotace": "Online kurz zaměřený na zjišťování a uplatňování názoru nezletilého dítěte v opatrovnickém řízení před soudem.",
-      "url": "https://www.epravo.cz/eshop/nazor-nezletile-ditete-v-opatrovnickem-rizeni-pred-soudem-online-zive-vysilani-8-12-2026-1595.html",
+      "url": "https://www.epravo.cz/eshop/nazor-nezletileho-ditete-v-opatrovnickem-rizeni-pred-soudem-online-zive-vysilani-8-12-2026-1595.html",
       "detail_pokusy": 2,
       "z_detailu": [
         "misto"
