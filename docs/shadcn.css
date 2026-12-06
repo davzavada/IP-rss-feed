@@ -211,13 +211,18 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .uvod-btn-hlavni:hover { background: var(--primary); opacity: 0.9; }
 
 /* Ukázka jedné položky: karta jen na ozdobu. Soud, datum a značka jsou
-   ostré, titulek a shrnutí rozmazané a dole se ztrácejí v barvě karty.
-   Uvnitř jsou jen <span>, proto display u každého. */
+   skutečné, místo titulku a shrnutí jsou pruhy (shadcn Skeleton) se
+   zastaveným leskem – bez animace. Uvnitř jsou jen <span> a <i>, proto
+   display u každého. */
 .uvod-nahled {
-  position: relative; display: flex; flex-direction: column; overflow: hidden;
+  --kostra: #e8e8eb; --kostra-lesk: #f5f5f6;
+  display: flex; flex-direction: column;
   border: 1px solid var(--border); border-radius: var(--radius-xl);
   background: var(--card); box-shadow: var(--shadow-sm);
   user-select: none; -webkit-user-select: none;
+}
+@media (prefers-color-scheme: dark) {
+  .uvod-nahled { --kostra: #232327; --kostra-lesk: #2e2e34; }
 }
 .uvod-nahled[hidden] { display: none; }
 .uvod-nahled-hlava {
@@ -226,24 +231,27 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   font-size: 13px; color: var(--muted-foreground); font-variant-numeric: tabular-nums;
 }
 .uvod-nahled-nazev { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; color: var(--foreground); }
-.uvod-nahled-telo { display: flex; flex-direction: column; gap: 8px; padding: 16px 20px 20px; }
+.uvod-nahled-telo { display: flex; flex-direction: column; padding: 16px 20px 22px; }
 .uvod-nahled-meta {
   display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
   font-size: 13px; color: var(--muted-foreground);
 }
-.uvod-nahled-titul {
-  font-size: 16px; font-weight: 600; line-height: 1.35; letter-spacing: -0.01em;
-  text-wrap: pretty; overflow-wrap: anywhere; filter: blur(5px);
+.uvod-nahled-titul, .uvod-nahled-text { display: flex; flex-direction: column; }
+.uvod-nahled-titul { gap: 8px; margin-top: 14px; }
+.uvod-nahled-text { gap: 10px; margin-top: 18px; }
+.uvod-nahled i {
+  display: block; border-radius: 999px;
+  background: linear-gradient(100deg, var(--kostra) 30%, var(--kostra-lesk) 50%, var(--kostra) 70%);
 }
-/* Nejvýš devět řádků – delší shrnutí se usekne. */
-.uvod-nahled-text {
-  display: block; max-height: calc(1.55em * 9); overflow: hidden;
-  font-size: 14px; line-height: 1.55; color: var(--fg-2); text-wrap: pretty; filter: blur(4.5px);
-}
-.uvod-nahled::after {
-  content: ""; position: absolute; inset: auto 0 0 0; height: 72px; pointer-events: none;
-  background: linear-gradient(to bottom, transparent, var(--card));
-}
+.uvod-nahled-titul i { height: 16px; }
+.uvod-nahled-titul i:nth-child(1) { width: 88%; }
+.uvod-nahled-titul i:nth-child(2) { width: 52%; }
+.uvod-nahled-text i { height: 10px; }
+.uvod-nahled-text i:nth-child(2) { width: 94%; }
+.uvod-nahled-text i:nth-child(3) { width: 98%; }
+.uvod-nahled-text i:nth-child(4) { width: 90%; }
+.uvod-nahled-text i:nth-child(5) { width: 96%; }
+.uvod-nahled-text i:nth-child(6) { width: 58%; }
 
 /* Přepínač (Tabs): vybraný je zdvižený nad dráhu. */
 .segment { gap: 0; padding: 3px; border-radius: var(--radius); }

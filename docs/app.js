@@ -2474,8 +2474,9 @@ function prihlasit(registrace) {
 }
 
 // Úvod nad Novinkami pro nepřihlášeného: pár vět, co Owl je, a vedle
-// ukázka jedné položky – čerstvé rozhodnutí, u kterého jsou titulek
-// a shrnutí rozmazané (jen ozdoba, nikam nevede). Kdo tu byl minule
+// ukázka jedné položky – soud, datum a značka čerstvého rozhodnutí, místo
+// titulku a shrnutí šedé pruhy (kostra bez animace; jen ozdoba, nikam
+// nevede). Kdo tu byl minule
 // přihlášený, tomu se úvod neukáže, dokud Clerk nepotvrdí, že přihlášený
 // není – jinak by problikl. Křížek ho schová natrvalo.
 const UVOD_SKRYT = "owl:uvod-skryt";
@@ -2521,8 +2522,8 @@ function uvodNahledHtml() {
     "<span>" + esc(czDate(p.datum)) + "</span></span>" +
     '<span class="uvod-nahled-telo">' +
     (meta.length ? '<span class="uvod-nahled-meta">' + meta.join(TECKA) + "</span>" : "") +
-    '<span class="uvod-nahled-titul">' + esc(p.titul) + "</span>" +
-    '<span class="uvod-nahled-text">' + esc(p.shrnuti) + "</span></span>";
+    '<span class="uvod-nahled-titul">' + "<i></i>".repeat(2) + "</span>" +
+    '<span class="uvod-nahled-text">' + "<i></i>".repeat(6) + "</span></span>";
 }
 
 function vykresliUvod() {
