@@ -1,0 +1,279 @@
+/* Owl ve stejném shadcn/ui tématu jako Dawmain (app/(shadcn)/shadcn.css tam).
+
+   Načítá se až po style.css a přepisuje to, v čem se téma liší: barvy
+   (noční obloha loga jako primární barva, slunce jako akcent a fokus),
+   zaoblení, hlavičku, boční navigaci (shadcn Sidebar: jde sbalit na ikony,
+   na úzkém okně je to vysouvací list) a podobu seznamů (karty). */
+
+:root {
+  --radius: 0.625rem;
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-xl: calc(var(--radius) + 4px);
+  --head-h: 56px;
+
+  --muted-foreground: #6b6b74;
+  --input: #e4e4e7;
+  /* Vršek oblohy v logu Dawmainu a krémová jeho písmene. */
+  --primary: #17163a;
+  --primary-fg: #fff8ee;
+  --ring: #f59e42;
+  /* Slunce: akcent toho, co je vybrané, spočítané nebo dnešní. */
+  --sun-top: #ffd75e;
+  --sun-bottom: #ff8f3c;
+  --sun-ink: #4a2205;
+  --sun-fg: #b4530a;
+  --sun-bg: rgb(255 143 60 / 0.14);
+
+  /* Odkaz je barvou textu nad linkou slunce; aktivní položka má neutrální
+     podklad jako v shadcn Sidebaru – modrá z webu mizí. */
+  --link: var(--foreground);
+  --active-bg: rgb(24 24 27 / 0.06);
+  --active-fg: var(--foreground);
+  --sidebar-foreground: #3f3f46;
+  --sidebar-border: rgb(24 24 27 / 0.1);
+  --switch-off: #e4e4e7;
+
+  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --shadow-raised: var(--shadow-sm);
+  --shadow-pop: 0 0 0 1px var(--border), 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-dialog: 0 0 0 1px var(--border), 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --card: #111113;
+    --muted: #1c1c20;
+    --accent: #232327;
+    --input: #303036;
+    --primary: #fff8ee;
+    --primary-fg: #17163a;
+    --ring: #ff8f3c;
+    --sun-fg: #ffb86b;
+    --sun-bg: rgb(255 143 60 / 0.16);
+    --active-bg: rgb(250 250 250 / 0.08);
+    --sidebar-foreground: #d4d4d8;
+    --sidebar-border: rgb(250 250 250 / 0.1);
+    --raised: #2a2a30;
+    --switch-off: #303036;
+    --shadow-pop: 0 0 0 1px var(--border), 0 8px 20px -6px rgb(0 0 0 / 0.7);
+    --shadow-dialog: 0 0 0 1px var(--border), 0 24px 64px rgb(0 0 0 / 0.7);
+  }
+}
+
+a { color: var(--foreground); }
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--ring); outline-offset: 2px; border-radius: var(--radius-md);
+}
+/* Odkazy v textu a tlačítka, která vypadají jako odkaz. */
+.vychozi-pozn a, .feed-empty a, .odkaz-tlacitko, .vyber-vse, .sled-vic button {
+  color: var(--foreground); font-weight: 500;
+  text-decoration: underline; text-decoration-color: var(--sun-bottom); text-underline-offset: 3px;
+}
+
+/* ===== Hlavička (SiteHeader) ===== */
+.site-head {
+  gap: 12px; padding: 0 16px;
+  background: var(--background); backdrop-filter: none;
+}
+.nav-prepinac {
+  width: 28px; height: 28px; flex: none; display: inline-flex; align-items: center; justify-content: center;
+  border: 0; border-radius: var(--radius-md); background: none; color: var(--muted-foreground); cursor: pointer;
+}
+.nav-prepinac:hover { background: var(--accent); color: var(--foreground); }
+.znacka { gap: 10px; min-width: 0; letter-spacing: -0.025em; }
+.logo { width: 26px; height: 26px; }
+.znacka-nazev { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.znacka-podtitul { font-weight: 400; color: var(--muted-foreground); }
+.head-right { gap: 16px; }
+.ucet-btn {
+  height: 32px; padding: 0 14px; border-radius: 999px;
+  font-size: 14px; line-height: 1; box-shadow: var(--shadow-xs);
+}
+.ucet-btn-hlavni:hover { opacity: 0.9; }
+.ucet-user .cl-userButtonAvatarBox { width: 32px; height: 32px; }
+
+/* ===== Boční navigace (shadcn Sidebar) ===== */
+.nav-group { gap: 4px; padding: 8px; }
+.nav-group:last-child { border-top: 0; padding-top: 8px; }
+.nav-label {
+  display: flex; align-items: center; height: 32px; padding: 0 8px;
+  color: color-mix(in oklab, var(--sidebar-foreground) 70%, transparent); white-space: nowrap;
+}
+#sidenav a {
+  gap: 8px; height: 32px; padding: 8px; border-radius: var(--radius-md);
+  color: var(--sidebar-foreground);
+}
+#sidenav a:hover, #sidenav a.active { background: var(--active-bg); color: var(--foreground); }
+#sidenav a:not(.active) .nav-ico { color: inherit; }
+#sidenav a .nav-ico.ico-nsoud { color: var(--badge-indigo-fg); }
+#sidenav a .nav-ico.ico-nss { color: var(--badge-teal-fg); }
+#sidenav a .nav-ico.ico-us { color: var(--badge-rose-fg); }
+#sidenav a .nav-ico.ico-sdeu { color: var(--badge-blue-fg); }
+#sidenav a .nav-ico.ico-journals { color: var(--badge-amber-fg); }
+.nav-pocet { font-weight: 500; color: var(--sidebar-foreground); }
+.nav-zaves { display: none; }
+
+@media (min-width: 1024px) {
+  .rozvrh { grid-template-columns: 16rem minmax(0, 1fr); transition: grid-template-columns 0.2s linear; }
+  #sidenav {
+    gap: 0; padding: 0; overflow-x: hidden;
+    border-right: 1px solid var(--sidebar-border);
+  }
+  main { padding: 32px 32px 48px; }
+  /* Sbalená na ikony: tlačítko v hlavičce, stav si pamatuje prohlížeč. */
+  html.nav-sbalena .rozvrh { grid-template-columns: 3rem minmax(0, 1fr); }
+  html.nav-sbalena .nav-label,
+  html.nav-sbalena #sidenav a > span { display: none; }
+  html.nav-sbalena #sidenav a { width: 32px; }
+}
+/* Úzké okno: navigace je vysouvací list (Sheet) za tlačítkem v hlavičce. */
+@media (max-width: 1023px) {
+  #sidenav {
+    display: flex; flex-direction: column; position: fixed; inset: 0 auto 0 0; z-index: 60;
+    width: 18rem; max-width: calc(100vw - 48px); overflow-y: auto;
+    background: var(--background); font-size: 14px;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    transform: translateX(-100%); visibility: hidden;
+    transition: transform 0.3s ease, visibility 0s 0.3s;
+  }
+  html.nav-otevrena #sidenav { transform: none; visibility: visible; transition: transform 0.3s ease; }
+  .nav-zaves {
+    display: block; position: fixed; inset: 0; z-index: 55; background: rgb(0 0 0 / 0.5);
+    opacity: 0; pointer-events: none; transition: opacity 0.3s ease;
+  }
+  html.nav-otevrena .nav-zaves { opacity: 1; pointer-events: auto; }
+  html.nav-otevrena { overflow: hidden; }
+  .site-head { padding: 0 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rozvrh, #sidenav, .nav-zaves { transition: none !important; }
+}
+
+/* Lišta stránek na úzkém okně: záložky s linkou (Tabs, varianta line) –
+   aktivní podtrhne slunce, jako u ukázky na úvodní stránce Dawmainu. */
+.pagetabs-lista { padding: 0 8px; }
+.pagetabs { gap: 2px; }
+.pagetabs a { padding: 11px 10px; border-radius: 0; font-weight: 500; }
+.pagetabs a:hover { background: none; }
+.pagetabs a.active { background: none; color: var(--foreground); box-shadow: inset 0 -2px 0 var(--sun-bottom); }
+
+/* ===== Stránka (Page, PageHeader) ===== */
+.obsah { max-width: 1024px; }
+.page { gap: 24px; }
+.page-head { gap: 4px; }
+.page-title { font-size: 24px; letter-spacing: -0.025em; }
+.nadpis-ai { color: var(--sun-bottom); }
+.ai-poznamka svg { color: var(--sun-bottom); }
+
+/* Přepínač (Tabs): vybraný je zdvižený nad dráhu. */
+.segment { gap: 0; padding: 3px; border-radius: var(--radius); }
+.segment button {
+  align-items: center; height: 30px; padding: 0 10px; border: 1px solid transparent; border-radius: var(--radius-md);
+  font-size: 14px; color: color-mix(in oklab, var(--foreground) 60%, transparent);
+}
+@media (prefers-color-scheme: dark) {
+  .segment button { color: var(--muted-foreground); }
+  .segment button[aria-pressed="true"] { border-color: var(--input); }
+}
+/* Tlačítka (Button): obrysové se stínem, hlavní v barvě noční oblohy. */
+.ikona-tlacitko {
+  width: 36px; height: 36px; border: 1px solid var(--border); border-radius: var(--radius-md);
+  background: var(--background); color: var(--foreground); box-shadow: var(--shadow-xs);
+}
+.filtr-oblasti-btn.aktivni { color: var(--sun-fg); }
+.filtr-oblasti-pocet { background: var(--primary); color: var(--primary-fg); }
+.btn {
+  height: 32px; padding: 0 12px; border-radius: var(--radius-md); font-size: 14px; box-shadow: var(--shadow-xs);
+}
+.btn-hlavni { box-shadow: none; }
+.btn-hlavni:hover { opacity: 0.9; }
+.odkaz { height: 24px; padding: 0 8px; border-radius: var(--radius-md); box-shadow: var(--shadow-xs); }
+.cal-nav button { min-width: 32px; height: 32px; border-radius: var(--radius-md); box-shadow: var(--shadow-xs); }
+
+/* ===== Seznamy jako karty (Card) =====
+   Měsíc (nebo zdroj v Novinkách) je karta: záhlaví s počtem ve štítku,
+   pod ním položky oddělené linkou. */
+.feed { gap: 24px; }
+.zdroj {
+  border: 1px solid var(--border); border-radius: var(--radius-xl);
+  background: var(--card); box-shadow: var(--shadow-sm);
+}
+.zdroj-hlava { padding: 12px 20px; }
+.zdroj-pocet {
+  margin-left: auto; padding: 2px 8px; border-radius: 999px; background: var(--muted);
+  font-size: 12px; font-weight: 500; color: var(--fg-2); font-variant-numeric: tabular-nums;
+}
+.zdroj > .polozka { padding: 16px 20px; border-bottom-color: var(--border); }
+.zdroj > .mesic-prazdny { padding: 16px 20px; }
+.titul-odkaz:hover { text-decoration-color: var(--sun-bottom); }
+.ikona-odkaz:hover { color: var(--foreground); background: var(--accent); }
+
+/* Poznámky pod seznamem (Alert). */
+.vychozi-pozn, .ai-poznamka, .feed-empty-box, .cal-pozn {
+  padding: 12px 16px; border: 1px solid var(--border); border-radius: var(--radius);
+  background: var(--card); color: var(--muted-foreground);
+}
+
+/* Měsíc v IP a IT: každé téma je karta. */
+.digest-bloky { gap: 16px; }
+.digest-block {
+  padding: 20px 24px; border: 1px solid var(--border); border-radius: var(--radius-xl);
+  background: var(--card); box-shadow: var(--shadow-sm);
+}
+.digest-source { border-radius: var(--radius-md); box-shadow: var(--shadow-xs); }
+a.digest-source:hover { border-color: var(--border); background: var(--accent); }
+
+/* ===== Kalendáře ===== */
+.cal-grid { border-radius: var(--radius-xl); background: var(--card); box-shadow: var(--shadow-sm); }
+.cal-day.today .cal-daynum span {
+  background: linear-gradient(to bottom, var(--sun-top), var(--sun-bottom)); color: var(--sun-ink);
+}
+.cal-chip { border-radius: 6px; }
+/* Seznam po dnech: den je karta jako měsíc v seznamu rozhodnutí. */
+.cal-seznam { gap: 16px; }
+.cal-den {
+  border: 1px solid var(--border); border-radius: var(--radius-xl);
+  background: var(--card); box-shadow: var(--shadow-sm);
+}
+.cal-den-hlava { padding: 12px 20px; }
+.cal-den > .cal-radek { padding: 14px 20px; border-bottom-color: var(--border); }
+.cal-den > .cal-radek:last-child { border-bottom: 0; }
+.cal-pop, .filtr-pop { border-radius: var(--radius); }
+.cal-pop-close { border-radius: var(--radius-md); }
+.sled { border-radius: var(--radius-xl); box-shadow: var(--shadow-sm); }
+.sled-karta { border-radius: var(--radius); }
+.sled-pridat-radek input, .sled-pridat-radek select { border-color: var(--input); box-shadow: var(--shadow-xs); }
+.sled-pridat-radek input:focus-visible, .sled-pridat-radek select:focus-visible, .sled-jmeno-pole:focus-visible {
+  outline: 3px solid color-mix(in oklab, var(--ring) 50%, transparent); outline-offset: 0; border-color: var(--ring);
+}
+
+/* ===== Můj výběr (Dialog, Checkbox, Switch) ===== */
+.dialog { border: 0; border-radius: var(--radius); box-shadow: var(--shadow-dialog); }
+.dialog::backdrop { background: rgb(0 0 0 / 0.5); }
+.vyber-tab { border-radius: var(--radius-md); }
+.nastaveni-uvitani { border-radius: var(--radius); background: var(--sun-bg); color: var(--sun-fg); }
+.volba, .volba-prepinac { border-radius: var(--radius-md); }
+.volba-box { border: 1px solid var(--input); border-radius: 4px; box-shadow: var(--shadow-xs); }
+@media (prefers-color-scheme: light) { .volba-box { border-color: #d4d4d8; } }
+.volba[aria-checked="true"] .volba-box, .volba[aria-checked="mixed"] .volba-box {
+  background: var(--primary); border-color: var(--primary);
+}
+.volba-box svg { stroke: var(--primary-fg); }
+.volba[aria-checked="mixed"] .volba-box::after { background: var(--primary-fg); }
+[aria-checked="true"] > .switch { background: var(--primary); }
+@media (prefers-color-scheme: dark) {
+  [aria-checked="true"] > .switch::after { background: var(--primary-fg); }
+}
+
+@media (max-width: 640px) {
+  .znacka-podtitul { display: none; }
+  .zdroj-hlava { padding: 10px 16px; }
+  .zdroj > .polozka, .zdroj > .mesic-prazdny { padding: 14px 16px; }
+  .digest-block { padding: 16px; }
+  .cal-seznam { gap: 12px; }
+  .cal-den-hlava { padding: 10px 16px; }
+  .cal-den > .cal-radek { padding: 12px 16px; }
+  .archiv-lista .ikona-tlacitko { border-radius: var(--radius-md); }
+  .archiv-prepinac button { height: auto; }
+  .dialog { border-radius: 0; box-shadow: none; }
+}
