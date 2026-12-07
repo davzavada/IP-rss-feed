@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T07:26:50+00:00",
+  "generated": "2026-12-07T08:00:46+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
@@ -7,7 +7,7 @@
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
       "pocet": 8,
-      "stazeno": "2026-12-06T07:26:43+00:00",
+      "stazeno": "2026-12-07T08:00:37+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -18,7 +18,7 @@
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
       "pocet": 6,
-      "stazeno": "2026-12-06T07:26:45+00:00",
+      "stazeno": "2026-12-07T08:00:38+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "15ae59c9bc922892"
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 6,
-      "stazeno": "2026-12-06T07:26:49+00:00",
+      "stazeno": "2026-12-07T08:00:43+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "a9fb9b05d7bf3082"
+      "otisk": "480fd86cd465d989"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 1,
-      "stazeno": "2026-12-06T07:26:50+00:00",
+      "stazeno": "2026-12-07T08:00:45+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "00d634d98cdd402a"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-06T07:26:50+00:00",
+      "stazeno": "2026-12-07T08:00:46+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "58c253f7ae265174"
@@ -102,67 +102,6 @@
       "detail_pokusy": 1,
       "oblasti": [],
       "oblasti_klic": "0081288c8db5"
-    },
-    {
-      "id": "e5d0e97370d4e542e83b",
-      "poradatel": "CAK",
-      "datum": "2026-10-22",
-      "zacatek": "09:00",
-      "konec": "13:00",
-      "nazev": "Povinnosti advokátů podle AML předpisů",
-      "misto": "Praha 1, Národní 10, palác Dunaj",
-      "forma": "prezencne",
-      "lektori": [
-        "Mgr. Illia Antonov"
-      ],
-      "cena": "zdarma",
-      "anotace": "Seminář pro advokáty zaměřený na povinnosti podle AML předpisů, vedení AML spisů v praxi a aktuální tématiku.",
-      "url": "https://www.cak.cz/akce/1193",
-      "oblasti": [
-        "finance"
-      ],
-      "oblasti_klic": "996033cec175",
-      "detail_pokusy": 1
-    },
-    {
-      "id": "6b98be9406816af4b1c3",
-      "poradatel": "CAK",
-      "datum": "2026-10-22",
-      "zacatek": "09:00",
-      "konec": "15:00",
-      "nazev": "Rozvodová novela",
-      "misto": "Kladno, Středočeská vědecká knihovna",
-      "forma": "prezencne",
-      "lektori": [
-        "JUDr. Jaromír Jirsa"
-      ],
-      "cena": "500,- Kč včetně DPH",
-      "anotace": "Seminář pro advokáty zaměřený na změny v řízení o rozvod manželství, novou koncepci péče soudu o nezletilé a další legislativní novinky.",
-      "url": "https://www.cak.cz/akce/1336",
-      "oblasti": [
-        "rodina_dedictvi"
-      ],
-      "oblasti_klic": "cc8a8b64140f",
-      "detail_pokusy": 1
-    },
-    {
-      "id": "7517079112779456df38",
-      "poradatel": "UPV",
-      "datum": "2026-10-22",
-      "zacatek": "09:00",
-      "konec": "10:00",
-      "nazev": "Databáze Patentscope",
-      "misto": "online",
-      "forma": "online",
-      "lektori": [],
-      "cena": "zdarma",
-      "anotace": "Vzdělávací akce zaměřená na práci s databází Patentscope.",
-      "url": "https://upv.gov.cz/files/uploads/seminare2026/2210_dtb_patentscope.pdf",
-      "detail_pokusy": 2,
-      "oblasti": [
-        "prumyslova_prava"
-      ],
-      "oblasti_klic": "572798c73375"
     },
     {
       "id": "ba4a938f156055d29e30",
