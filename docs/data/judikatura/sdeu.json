@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T07:59:44Z",
+ "generated": "2026-12-07T08:31:17Z",
  "soud": "sdeu",
  "okno_od": "2026-11-01",
  "polozky": [
@@ -585,6 +585,26 @@
     "ustavni"
    ],
    "procesni": true
+  },
+  {
+   "id": "sdeu:62026CO0511",
+   "spz": "C-511/26",
+   "ecli": "ECLI:EU:C:2026:1040",
+   "druh": "usnesení",
+   "rejstrik": "C",
+   "datum": "2026-11-27",
+   "zverejneno": "2026-11-27",
+   "first_seen": "2026-12-07T08:31:17Z",
+   "nazev": "Dratuska",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62026CO0511",
+   "heslo": "Nárok na vrácení kapitálu po neplatnosti smlouvy",
+   "shrnuti": "Soudní dvůr EU rozhodl, že unijní právo nebrání tomu, aby soud vyhověl žalobě banky na vrácení vyplacené jistiny po zrušení spotřebitelského úvěru kvůli nekalým clauses, a to i za použití vnitrostátních pravidel o prominutí promlčení, pokud je dodržen princip proporcionality a účinnosti.",
+   "oblasti": [
+    "spotrebitel",
+    "zavazky",
+    "civilni_proces"
+   ],
+   "procesni": false
   },
   {
    "id": "sdeu:62026TO0293",
