@@ -3191,14 +3191,12 @@ function showUpdated(behy) {
     : posledni.getDate() + ". " + (posledni.getMonth() + 1) + ". " + cas;
   const text = (hotovo ? "Dnešní sběr doběhl" : "Dnešní sběr ještě nedoběhl") + ", naposledy " + kdy;
   const stav = hotovo ? "hotovo" : "ceka";
+  // Indikátor je v popisu Novinek (za větou o výběru).
   const el = document.getElementById("updated");
-  el.textContent = text;
+  el.textContent = text + ".";
   el.dataset.stav = stav;
   el.title = hotovo ? "Judikatura i časopisy se dnes aktualizovaly."
     : "Sběr běží brzy ráno, GitHub ho ale někdy pustí o pár hodin později.";
-  // Na telefonu hlavička indikátor nemá – je v popisu Novinek.
-  const m = document.getElementById("updated-m");
-  if (m) { m.textContent = text + "."; m.dataset.stav = stav; }
 }
 
 function initApp() {
