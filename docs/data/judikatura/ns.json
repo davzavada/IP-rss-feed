@@ -1,8 +1,561 @@
 {
- "generated": "2026-12-05T07:59:44Z",
+ "generated": "2026-12-08T11:00:15Z",
  "soud": "ns",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "ns:FDA183D6BD36162EC1258EC60052BCEB",
+   "spz": "30 Cdo 2860/2026",
+   "ecli": "ECLI:CZ:NS:2026:30.CDO.2860.2026.1",
+   "druh": "usnesení",
+   "senat": 30,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-30",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/FDA183D6BD36162EC1258EC60052BCEB?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/871B0FA15738701BC1258EC7002157BA/$file/30%20Cdo%202860_2026.pdf?openElement",
+   "heslo": "Odmítnutí pro vady vyžaduje vymezení předpokladů přípustnosti",
+   "shrnuti": "Žalobce se domáhal náhrady újmy po České republice – Ministerstvu spravedlnosti podáním, které soudy obou stupňů odmítly pro neprojednatelnost a vady. Nejvyšší soud rozhodoval o dovolání žalobce a řešil otázku náležitostí dovolání a přípustnosti. Dovolání odmítl pro nepřípustnost v nákladové části a pro absenci řádného vymezení předpokladů přípustnosti u zbývajících námitek.",
+   "oblasti": [
+    "civilni_proces",
+    "skoda"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:F684F4336D3C8ED1C1258EC60052BCCD",
+   "spz": "29 ICdo 33/2026",
+   "ecli": "ECLI:CZ:NS:2026:29.ICDO.33.2026.1",
+   "druh": "rozsudek",
+   "senat": 29,
+   "rejstrik": "ICdo",
+   "datum": "2026-10-29",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/F684F4336D3C8ED1C1258EC60052BCCD?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/506227A4921C1741C1258EC7002126BF/$file/29%20ICdo%2033_2026.pdf?openElement",
+   "heslo": "Platba z účtu ovládané společnosti jako právní jednání dlužníka",
+   "shrnuti": "Insolvenční správce podal odpůrčí žalobu proti věřiteli dlužníka ohledně plateb provedených z bankovního účtu společnosti, jejímž byl dlužník jediným společníkem a jednatelem. Nejvyšší soud řešil otázku, zda lze takové platby považovat za právní jednání dlužníka ve smyslu insolvenčního zákona, a dospěl k závěru, že pokud dlužník společnost ovládal, šlo o plnění jeho dluhu prostřednictvím jiné osoby, které je přičitatelné dlužníkovi.",
+   "oblasti": [
+    "insolvence",
+    "zavazky",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:F4C8C336806F63F4C1258EC60052BCDD",
+   "spz": "33 Cdo 1906/2025",
+   "ecli": "ECLI:CZ:NS:2026:33.CDO.1906.2025.1",
+   "druh": "usnesení",
+   "senat": 33,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-26",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/F4C8C336806F63F4C1258EC60052BCDD?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/71E0D3776ABD68BDC1258EC700215D32/$file/33%20Cdo%201906_2025.pdf?openElement",
+   "heslo": "Zpochybnění skutkových zjištění nezakládá přípustnost dovolání",
+   "shrnuti": "Žalobce se domáhal po žalované zaplacení smluvní pokuty z rezervační smlouvy. Nejvyšší soud řešil přípustnost dovolání a dospěl k závěru, že námitky směřující proti hodnocení důkazů a skutkovým zjištěním soudu o obsahu smlouvy nezakládají přípustnost dovolání podle § 237 o. s. ř.",
+   "oblasti": [
+    "civilni_proces",
+    "zavazky"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:EE76131E840A7D4CC1258EC60052BD3F",
+   "spz": "30 Cdo 2787/2026",
+   "ecli": "ECLI:CZ:NS:2026:30.CDO.2787.2026.1",
+   "druh": "usnesení",
+   "senat": 30,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-20",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/EE76131E840A7D4CC1258EC60052BD3F?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/012DF3B338D43937C1258EC7002153C4/$file/30%20Cdo%202787_2026.pdf?openElement",
+   "heslo": "Odmítnutí neprojednatelné žaloby pro nesrozumitelnost",
+   "shrnuti": "Žalobce se domáhal po České republice - Ministerstvu spravedlnosti zaplacení peněžité sumy. Nejvyšší soud řešil přípustnost dovolání proti usnesení odvolacího soudu, kterým bylo potvrzeno odmítnutí žaloby pro nesrozumitelnost a absenci základních náležitostí. Dovolání odmítnuté jako nepřípustné shledalo závěry soudů v souladu s ustálenou judikaturou.",
+   "oblasti": [
+    "civilni_proces",
+    "skoda"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:CD5C1F4441979F31C1258EC60052BCD5",
+   "spz": "5 Tdo 939/2026",
+   "ecli": "ECLI:CZ:NS:2026:5.TDO.939.2026.1",
+   "druh": "usnesení",
+   "senat": 5,
+   "rejstrik": "Tdo",
+   "datum": "2026-10-14",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/CD5C1F4441979F31C1258EC60052BCD5?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/3B9F770D7A9BCD20C1258EC700216C86/$file/5%20Tdo%20939_2026.pdf?openElement",
+   "heslo": "Dovolací důvod nelze stavět na vlastní skutkové verzi",
+   "shrnuti": "Obviněný podal dovolání proti odsuzujícímu rozsudku za ublížení na zdraví a výtržnictví, v němž namítal zjevný rozpor mezi důkazy a skutkovými zjištěními. Nejvyšší soud konstatoval, že obviněný uplatnil pouze procesní námitky směřující proti hodnocení důkazů, a proto dovolání odmítl.",
+   "oblasti": [
+    "trestni",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:CD06A632B7E8CE57C1258EC60052BD10",
+   "spz": "28 Nd 581/2026",
+   "ecli": "ECLI:CZ:NS:2026:28.ND.581.2026.1",
+   "druh": "usnesení",
+   "senat": 28,
+   "rejstrik": "Nd",
+   "datum": "2026-11-24",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/CD06A632B7E8CE57C1258EC60052BD10?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/EB7C8CFE7C090E02C1258EC700211A7C/$file/28%20Nd%20581_2026.pdf?openElement",
+   "heslo": "Určení místní příslušnosti exekučního soudu",
+   "shrnuti": "Československá obchodní banka navrhla nařízení exekuce na majetek povinného, jehož místo trvalého pobytu se nacházelo v obci, která nebyla uvedena v obvodu žádného okresního soudu. Nejvyšší soud rozhodl podle § 11 odst. 3 o. s. ř., že věc projedná a rozhodne Okresní soud v Mladé Boleslavi, u něhož bylo řízení zahájeno.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:B6998EE71E2CD5B4C1258EC60052BCFB",
+   "spz": "33 Cdo 2202/2026",
+   "ecli": "ECLI:CZ:NS:2026:33.CDO.2202.2026.1",
+   "druh": "usnesení",
+   "senat": 33,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-26",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/B6998EE71E2CD5B4C1258EC60052BCFB?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/3205E0DB9A9F8D31C1258EC700215FC7/$file/33%20Cdo%202202_2026.pdf?openElement",
+   "heslo": "Přípustnost dovolání proti usnesení o odmítnutí odvolání",
+   "shrnuti": "Společnost MND Energie žalovala fyzickou osobu o zaplacení 8 280 Kč s příslušenstvím. Nejvyšší soud řešil přípustnost dovolání proti usnesení odvolacího soudu, kterým bylo odmítnuto odvolání proti rozsudku v bagatelní věci. Dospěl k závěru, že takové dovolání je podle § 238 odst. 1 písm. e) o. s. ř. nepřípustné.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:AEF011DAF493064CC1258EC60052BCF7",
+   "spz": "29 Nd 375/2026",
+   "ecli": "ECLI:CZ:NS:2026:29.ND.375.2026.1",
+   "druh": "usnesení",
+   "senat": 29,
+   "rejstrik": "Nd",
+   "datum": "2026-11-24",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/AEF011DAF493064CC1258EC60052BCF7?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/486908550C88EC8CC1258EC700214D78/$file/29%20Nd%20375_2026.pdf?openElement",
+   "heslo": "Určení místní příslušnosti Nejvyšším soudem",
+   "shrnuti": "Žalobce CSCP Invest SIX se domáhal po žalované zaplacení peněžité pohledávky z úvěrové smlouvy. Nejvyšší soud řešil určení místně příslušného soudu podle § 11 odst. 3 o. s. ř. v situaci, kdy žalovaná neměla známy podmínky místní příslušnosti. Rozhodl, že věc projedná a rozhodne Okresní soud v Olomouci s ohledem na hospodárnost řízení.",
+   "oblasti": [
+    "civilni_proces",
+    "spotrebitel"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:AEEF2D2023F27C93C1258EC60052BCFF",
+   "spz": "33 Cdo 3199/2025",
+   "ecli": "ECLI:CZ:NS:2026:33.CDO.3199.2025.1",
+   "druh": "usnesení",
+   "senat": 33,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-26",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/AEEF2D2023F27C93C1258EC60052BCFF?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/3FAD3205E43BA80EC1258EC70021689C/$file/33%20Cdo%203199_2025.pdf?openElement",
+   "heslo": "Zastavení řízení při zániku právnické osoby",
+   "shrnuti": "MULTICREDIT se s V. B. soudila o vyklizení a určení vlastnického práva k nemovitostem. Nejvyšší soud řešil otázku procesních důsledků zániku žalobkyně v průběhu dovolacího řízení bez právního nástupce. Jelikož žalobkyně ztratila způsobilost být účastníkem řízení, soud dovolací řízení zastavil.",
+   "oblasti": [
+    "civilni_proces",
+    "vecna_prava"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:9CD18A42A73949FFC1258EC60052BD25",
+   "spz": "33 Nd 550/2026",
+   "ecli": "ECLI:CZ:NS:2026:33.ND.550.2026.1",
+   "druh": "usnesení",
+   "senat": 33,
+   "rejstrik": "Nd",
+   "datum": "2026-11-26",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/9CD18A42A73949FFC1258EC60052BD25?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/75CCBC66508A1381C1258EC700216A8F/$file/33%20Nd%20550_2026.pdf?openElement",
+   "heslo": "Určení místní příslušnosti exekučního soudu",
+   "shrnuti": "IFIS investiční fond se domáhal pověření a nařízení exekuce na majetek povinného, přičemž Okresní soud v Kladně vyslovil svou místní nepříslušnost pro nedostatek údajů o pobytu povinného. Nejvyšší soud řešil určení místně příslušného soudu podle § 11 odst. 3 o. s. ř. a rozhodl, že věc projedná a rozhodne Okresní soud v Kladně.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:98150504D94A87F0C1258EC60052BD0C",
+   "spz": "33 Cdo 2832/2026",
+   "ecli": "ECLI:CZ:NS:2026:33.CDO.2832.2026.1",
+   "druh": "usnesení",
+   "senat": 33,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-25",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/98150504D94A87F0C1258EC60052BD0C?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/861AD06C92439EB0C1258EC700216615/$file/33%20Cdo%202832_2026.pdf?openElement",
+   "heslo": "Změna poměrů u opakované žádosti o osvobození",
+   "shrnuti": "Žalobkyně se domáhala určení neplatnosti darovací smlouvy a napadla dovoláním usnesení o zastavení řízení pro nezaplacení soudních poplatků, přičemž namítala nesprávné posouzení své opakované žádosti o osvobození od soudních poplatků a absenci změny v poměrech. Nejvyšší soud dovolání odmítl s tím, že závěry odvolacího soudu o přetrvávajícím důvodu pro neosvobození spočívajícím ve zřejmě bezúspěšném uplatňování práva jsou v souladu s ustálenou judikaturou.",
+   "oblasti": [
+    "civilni_proces",
+    "vecna_prava"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:97EF22D49D725EACC1258EC60052BCE6",
+   "spz": "30 Cdo 1834/2026",
+   "ecli": "ECLI:CZ:NS:2026:30.CDO.1834.2026.1",
+   "druh": "usnesení",
+   "senat": 30,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-30",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/97EF22D49D725EACC1258EC60052BCE6?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/AEDBBEA713DEAA0CC1258EC700214F68/$file/30%20Cdo%201834_2026.pdf?openElement",
+   "heslo": "Náhrada nákladů obhajoby jako škoda představuje i platný závazek",
+   "shrnuti": "Žalobce se domáhal po České republice náhrady škody spočívající v nákladech na obhajobu v trestním řízení, v němž byl zproštěn obžaloby. Nejvyšší soud řešil otázku prokázání vzniku škody a posouzení účelnosti nákladů podle zákona o odpovědnosti za škodu způsobenou při výkonu veřejné moci. Dovolání žalované odmítl s tím, že škodou může být i platný závazek k úhradě nákladů právního zastoupení.",
+   "oblasti": [
+    "skoda",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:833D741B8CA44493C1258EC60052BD20",
+   "spz": "20 Cdo 2953/2026",
+   "ecli": "ECLI:CZ:NS:2026:20.CDO.2953.2026.1",
+   "druh": "usnesení",
+   "senat": 20,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-25",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/833D741B8CA44493C1258EC60052BD20?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/06DF7506132CFA56C1258EC700210926/$file/20%20Cdo%202953_2026.pdf?openElement",
+   "heslo": "Odvolání proti rozhodnutí odvolacího soudu",
+   "shrnuti": "Oprávněný a povinný vedli exekuční řízení, v němž povinný podal odvolání proti usnesení krajského soudu, kterým bylo potvrzeno zamítnutí jeho návrhu na zastavení exekuce. Nejvyšší soud řešil otázku přípustnosti odvolání a funkční příslušnosti k jeho projednání. Rozhodl, že proti rozhodnutí odvolacího soudu není odvolání přípustné, a proto řízení o něm zastavil.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:78CF0DF965F90DDBC1258EC60052BCC2",
+   "spz": "29 ICdo 63/2026",
+   "ecli": "ECLI:CZ:NS:2026:29.ICDO.63.2026.1",
+   "druh": "rozsudek",
+   "senat": 29,
+   "rejstrik": "ICdo",
+   "datum": "2026-10-29",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/78CF0DF965F90DDBC1258EC60052BCC2?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/B1BA2119E6161DE0C1258EC7002137D4/$file/29%20ICdo%2063_2026.pdf?openElement",
+   "heslo": "Platba z účtu ovládané společnosti jako právní jednání dlužníka",
+   "shrnuti": "Insolvenční správce se žalobou domáhal určení neúčinnosti plateb, které dlužník v úpadku učinil ve prospěch žalovaného z účtu jím ovládané společnosti. Nejvyšší soud řešil otázku, zda takové platby představují právní jednání dlužníka pro účely odpůrčí žaloby, a dospěl k závěru, že odvolací soud pochybil, pokud věc uzavřel bez zkoumání právního vztahu mezi dlužníkem a společností ohledně prostředků na účtu.",
+   "oblasti": [
+    "civilni_proces",
+    "insolvence",
+    "zavazky"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:77AE63B4A8CA48E7C1258EC60052BD1B",
+   "spz": "30 Cdo 2804/2026",
+   "ecli": "ECLI:CZ:NS:2026:30.CDO.2804.2026.1",
+   "druh": "usnesení",
+   "senat": 30,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-25",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/77AE63B4A8CA48E7C1258EC60052BD1B?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/5EEE7B4AA2CC4E80C1258EC7002155B6/$file/30%20Cdo%202804_2026.pdf?openElement",
+   "heslo": "Žaloba na náhradu škody vyžaduje specifikaci újmy",
+   "shrnuti": "Žalobce žaloval Ministerstvo spravedlnosti o zaplacení částky 103 miliard Kč z důvodu nesprávného úředního postupu. Soud řešil, zda žaloba vyhověla zákonným náležitostem, zejména pokud jde o specifikaci újmy a jejího vzniku. Nejvyšší soud potvrdil, že žaloba bez srozumitelného vyčíslení škody a popisu konkrétního nesprávného postupu je způsobilá k odmítnutí.",
+   "oblasti": [
+    "skoda",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:6F0C27B7D92D9AB6C1258EC60052BD17",
+   "spz": "30 Cdo 2784/2026",
+   "ecli": "ECLI:CZ:NS:2026:30.CDO.2784.2026.1",
+   "druh": "usnesení",
+   "senat": 30,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-25",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/6F0C27B7D92D9AB6C1258EC60052BD17?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/B4FD54E73B104478C1258EC700215198/$file/30%20Cdo%202784_2026.pdf?openElement",
+   "heslo": "Opakovaná výzva k odstranění vad zjevně neprojednatelné žaloby",
+   "shrnuti": "Žalobce se domáhal po České republice – Ministerstvu spravedlnosti zaplacení finanční částky titulem náhrady škody. Nejvyšší soud řešil otázku, zda soudy pochybily, když odmítly žalobu bez nové výzvy k odstranění vad s poukazem na předchozí poučení žalobce v jiných řízeních, a dospěl k závěru, že za situace, kdy žalobce opakovaně podával totožně vadné žaloby, nebyla další výzva nutná a dovolání bylo odmítnuto.",
+   "oblasti": [
+    "civilni_proces",
+    "skoda"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:66414B6566B3C2A1C1258EC60052BD2E",
+   "spz": "27 Nd 443/2026",
+   "ecli": "ECLI:CZ:NS:2026:27.ND.443.2026.1",
+   "druh": "rozsudek",
+   "senat": 27,
+   "rejstrik": "Nd",
+   "datum": "2026-11-24",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/66414B6566B3C2A1C1258EC60052BD2E?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/CEDE967385D0129AC1258EC70021186C/$file/27%20Nd%20443_2026.pdf?openElement",
+   "heslo": "Určení místní příslušnosti při exekuci",
+   "shrnuti": "Česká kancelář pojistitelů se domáhala exekuce na základě elektronického platebního rozkazu vydaného Okresním soudem v Mladé Boleslavi proti povinnému. Nejvyšší soud řešil otázku určení místně příslušného soudu podle § 11 odst. 3 občanského soudního řádu, když chyběly podmínky místní příslušnosti. Rozhodl, že věc projedná a rozhodne Okresní soud v Mladé Boleslavi s ohledem na hospodárnost řízení a jelikož tento soud vydal exekuční titul.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:5B6C49D4421BB17DC1258EC60052BD29",
+   "spz": "33 Cdo 2290/2026",
+   "ecli": "ECLI:CZ:NS:2026:33.CDO.2290.2026.1",
+   "druh": "usnesení",
+   "senat": 33,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-26",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/5B6C49D4421BB17DC1258EC60052BD29?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/BA1F16577F0CB0AFC1258EC7002161AA/$file/33%20Cdo%202290_2026.pdf?openElement",
+   "heslo": "Vytýkání vad řízení nezakládá přípustnost dovolání",
+   "shrnuti": "Žalobce se domáhal určení práva na podporu elektřiny z obnovitelných zdrojů a úhrady zelených bonusů proti žalovanému OTE. Nejvyšší soud řešil přípustnost dovolání směřujícího proti závěrům o nedostatku naléhavého právního zájmu a odmítl je s tím, že namítané vady řízení a neúplné přerušení řízení nezakládají přípustnost dovolání podle § 237 o. s. ř.",
+   "oblasti": [
+    "civilni_proces",
+    "zavazky"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:4720C1EE49DEF4BDC1258EC60052BCE2",
+   "spz": "33 Cdo 2609/2026",
+   "ecli": "ECLI:CZ:NS:2026:33.CDO.2609.2026.1",
+   "druh": "usnesení",
+   "senat": 33,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-26",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/4720C1EE49DEF4BDC1258EC60052BCE2?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/7339A34E49D1DC4FC1258EC700216409/$file/33%20Cdo%202609_2026.pdf?openElement",
+   "heslo": "Nepřípustnost dovolání proti rozhodnutí o osvobození od soudních poplatků",
+   "shrnuti": "Účastník se domáhal dovoláním přezkoumání rozhodnutí o nepřiznání osvobození od soudních poplatků. Nejvyšší soud rozhodl, že dovolání proti usnesení odvolacího soudu o soudním poplatku je objektivně nepřípustné podle občanského soudního řádu a dovolání proti rozhodnutí soudu prvního stupně trpí nedostatkem funkční příslušnosti, a proto řízení zastavil a dovolání odmítl.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:3370C23EA0E2F0D4C1258EC60052BD14",
+   "spz": "20 Cdo 2575/2026",
+   "ecli": "ECLI:CZ:NS:2026:20.CDO.2575.2026.1",
+   "druh": "usnesení",
+   "senat": 20,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-12",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/3370C23EA0E2F0D4C1258EC60052BD14?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/FAA4DA7FA1E4D864C1258EC700210743/$file/20%20Cdo%202575_2026.pdf?openElement",
+   "heslo": "Zastavení dovolacího řízení pro nezaplacení soudního poplatku",
+   "shrnuti": "V exekuční věci vedené mezi oprávněným a povinným podal oprávněný dovolání proti usnesení o zastavení exekuce. Soud řešil otázku nesplnění poplatkové povinnosti v dovolacím řízení a rozhodl tak, že dovolací řízení zastavil, protože oprávněný soudní poplatek ve stanovené lhůtě neuhradil.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:2E3F3AE886C1F1BDC1258EC60052BD02",
+   "spz": "26 Nd 575/2026",
+   "ecli": "ECLI:CZ:NS:2026:26.ND.575.2026.1",
+   "druh": "usnesení",
+   "senat": 26,
+   "rejstrik": "Nd",
+   "datum": "2026-11-26",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/2E3F3AE886C1F1BDC1258EC60052BD02?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/480F3AD4E88A9D2EC1258EC700211681/$file/26%20Nd%20575_2026.pdf?openElement",
+   "heslo": "Určení místní příslušnosti při absenci pobytu povinného",
+   "shrnuti": "Společnost Vodafone Czech Republic vedla exekuční řízení proti povinnému, u něhož nebylo možné zjistit podmínky místní příslušnosti. Nejvyšší soud řešil, který soud věc projedná a rozhodne, když chybějí podmínky místní příslušnosti. S ohledem na zásadu hospodárnosti určil, že věc projedná Okresní soud v Mladé Boleslavi, u něhož bylo řízení zahájeno.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:2A34710713365B61C1258EC60052BD31",
+   "spz": "29 Cdo 730/2026",
+   "ecli": "ECLI:CZ:NS:2026:29.CDO.730.2026.1",
+   "druh": "rozsudek",
+   "senat": 29,
+   "rejstrik": "Cdo",
+   "datum": "2026-10-29",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/2A34710713365B61C1258EC60052BD31?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/0DC010F3719662ECC1258EC700211C64/$file/29%20Cdo%20730_2026.pdf?openElement",
+   "heslo": "Žaloba z lepšího práva k výtěžku zpeněžení",
+   "shrnuti": "Žalobkyně se domáhala po žalovaném zaplacení části výtěžku zpeněžení nemovitostí z konkursní podstaty formou žaloby z lepšího práva. Nejvyšší soud řešil otázku, zda je pro takovou žalobu nutné vést excindační spory a zda musí být žalobce věřitelem v konkursu. Rozhodl, že po vyplacení výtěžku již není oprávněnost soupisu podstaty rozhodná a žalobu může podat i třetí osoba, jejíž majetek byl zpeněžen.",
+   "oblasti": [
+    "insolvence",
+    "zavazky"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:1B6872F4945C4A1EC1258EC60052BCEE",
+   "spz": "22 Nd 515/2026",
+   "ecli": "ECLI:CZ:NS:2026:22.ND.515.2026.1",
+   "druh": "usnesení",
+   "senat": 22,
+   "rejstrik": "Nd",
+   "datum": "2026-10-26",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/1B6872F4945C4A1EC1258EC60052BCEE?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/51550D534A88C793C1258EC700210D4A/$file/22%20Nd%20515_2026.pdf?openElement",
+   "heslo": "Určení místní příslušnosti exekučního soudu",
+   "shrnuti": "Česká kancelář pojistitelů podala exekuční návrh proti povinnému u Okresního soudu v Mladé Boleslavi, který však vyslovil svou nepříslušnost a předložil věc Nejvyššímu soudu. Nejvyšší soud řešil určení místně příslušného soudu podle § 11 odst. 3 o. s. ř., když podmínky místní příslušnosti povinného chyběly. Podle zásady hospodárnosti řízení určil k projednání věci Okresní soud v Mladé Boleslavi.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:1379D1123601B539C1258EC60052BD3B",
+   "spz": "33 Cdo 1455/2026",
+   "ecli": "ECLI:CZ:NS:2026:33.CDO.1455.2026.1",
+   "druh": "usnesení",
+   "senat": 33,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-25",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/1379D1123601B539C1258EC60052BD3B?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/67C5F6A3F065F1BAC1258EC700215A23/$file/33%20Cdo%201455_2026.pdf?openElement",
+   "heslo": "Neregistrovaný vnitřní předpis nemění platnost studia",
+   "shrnuti": "Ambis Univerzita se soudila se svou bývalou studentkou o zaplacení dlužného školného a souvisejících poplatků. Nejvyšší soud řešil otázku, zda absence registrace vnitřního předpisu soukromé vysoké školy upravujícího výši poplatků způsobuje absolutní neplatnost smlouvy o studiu, a dospěl k závěru, že takový nedostatek platnost smlouvy sama o sobě nezpůsobuje.",
+   "oblasti": [
+    "zavazky",
+    "spravni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:121CEFC88E6F7FB7C1258EC60052BD07",
+   "spz": "29 ICdo 109/2024",
+   "ecli": "ECLI:CZ:NS:2026:29.ICDO.109.2024.1",
+   "druh": "usnesení",
+   "senat": 29,
+   "rejstrik": "ICdo",
+   "datum": "2026-11-30",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/121CEFC88E6F7FB7C1258EC60052BD07?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/0D8B9FD03EB8C97BC1258EC700212396/$file/29%20ICdo%20109_2024.pdf?openElement",
+   "heslo": "Zkrácení věřitele vyžaduje úmysl obou stran",
+   "shrnuti": "Žalobce Pexanova se domáhal vyloučení práv z leasingové smlouvy z majetkové podstaty dlužníka Vedetspo proti insolvenčnímu správci. Nejvyšší soud řešil otázku posouzení platnosti postupní smlouvy z hlediska úmyslu zkrátit věřitele a dospěl k závěru, že k absolutní neplatnosti smlouvy pro rozpor se zákonem či dobrými mravy je nutný zkracující úmysl na straně obou smluvních stran.",
+   "oblasti": [
+    "insolvence",
+    "zavazky",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:1192A90EAC8D32BFC1258EC60052BD36",
+   "spz": "21 Nd 512/2026",
+   "ecli": "ECLI:CZ:NS:2026:21.ND.512.2026.1",
+   "druh": "usnesení",
+   "senat": 21,
+   "rejstrik": "Nd",
+   "datum": "2026-10-27",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/1192A90EAC8D32BFC1258EC60052BD36?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/49E2BD573C15333DC1258EC700210B42/$file/21%20Nd%20512_2026.pdf?openElement",
+   "heslo": "Určení místní příslušnosti exekučního soudu",
+   "shrnuti": "Společnost Bohemia Faktoring podala návrh na nařízení exekuce proti povinnému u Obvodního soudu pro Prahu 5, který věc předložil Nejvyššímu soudu k určení místní příslušnosti, protože povinný nemá v ČR hlášen pobyt. Nejvyšší soud řešil, který soud má exekuci projednat za situace, kdy nelze zjistit pobyt ani majetek povinného. Rozhodl, že věc projedná a rozhodne Obvodní soud pro Prahu 5, u něhož byl návrh podán.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:0D67F173424C887AC1258EC60047D2F6",
+   "spz": "25 Cdo 1701/2025",
+   "ecli": "ECLI:CZ:NS:2026:25.CDO.1701.2025.1",
+   "druh": "usnesení",
+   "senat": 25,
+   "rejstrik": "Cdo",
+   "datum": "2026-10-22",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-08T11:00:15Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/0D67F173424C887AC1258EC60047D2F6?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/BA48487EFC0C4861C1258EC60047DB60/$file/25%20cdo%201701_2025.pdf?openElement",
+   "heslo": "Pojem zvlášť závažné ublížení na zdraví u očkování",
+   "shrnuti": "Žalobce se domáhal po České republice – Ministerstvu zdravotnictví náhrady újmy na zdraví způsobené očkováním proti onemocnění COVID-19. Nejvyšší soud řešil výklad pojmu zvlášť závažné ublížení na zdraví podle zákona o náhradě újmy způsobené očkováním a dospěl k závěru, že jej nelze vykládat stejně přísně jako u nároků pozůstalých podle občanského zákoníku, neboť odškodnění náleží za jakékoliv závažné zdravotní následky přesahující běžné a přechodné vedlejší účinky.",
+   "oblasti": [
+    "skoda",
+    "spravni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:8520687075C3E5DEC1258EC60052BCF3",
+   "spz": "26 Cdo 2008/2026",
+   "ecli": "ECLI:CZ:NS:2026:26.CDO.2008.2026.1",
+   "druh": "rozsudek",
+   "senat": 26,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-10",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-11-28T08:00:20Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/8520687075C3E5DEC1258EC60052BCF3?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/296A9ADD86D7EBEEC1258EC700210F65/$file/26%20Cdo%202008_2026.pdf?openElement",
+   "heslo": "Sjednání maximální výše pokuty za vyúčtování služeb",
+   "shrnuti": "Žalobce se domáhal po žalovaném zaplacení pokuty za opožděné doručení vyúčtování nákladů a záloh na služby podle zákona č. 67/2013 Sb. Soud řešil otázku, zda lze v nájemní smlouvě platně sjednat omezení výše této pokuty stanovením jejího maximálního limitu. Nejvyšší soud dospěl k závěru, že takové ujednání je platné, pokud zachovává preventivní a sankční funkci pokuty.",
+   "oblasti": [
+    "zavazky",
+    "vecna_prava"
+   ],
+   "procesni": false
+  },
   {
    "id": "ns:F2D4171BA3F2F8C8C1258EC30052D747",
    "spz": "28 Cdo 2320/2026 - II.",
@@ -4582,25 +5135,6 @@
     "civilni_proces"
    ],
    "procesni": true
-  },
-  {
-   "id": "ns:deska:26cdo2008/2026",
-   "spz": "26 Cdo 2008/2026",
-   "druh": "rozsudek",
-   "senat": 26,
-   "rejstrik": "Cdo",
-   "datum": "2026-11-18",
-   "zverejneno": "2026-11-18",
-   "first_seen": "2026-11-28T08:00:20Z",
-   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_26_Cdo_2008_2026.pdf",
-   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_26_Cdo_2008_2026.pdf",
-   "heslo": "Sjednání maximální výše pokuty za vyúčtování služeb",
-   "shrnuti": "Žalobce se domáhal po žalovaném zaplacení pokuty za opožděné doručení vyúčtování nákladů a záloh na služby podle zákona č. 67/2013 Sb. Soud řešil otázku, zda lze v nájemní smlouvě platně sjednat omezení výše této pokuty stanovením jejího maximálního limitu. Nejvyšší soud dospěl k závěru, že takové ujednání je platné, pokud zachovává preventivní a sankční funkci pokuty.",
-   "oblasti": [
-    "zavazky",
-    "vecna_prava"
-   ],
-   "procesni": false
   },
   {
    "id": "ns:deska:21cdo1473/2026",
