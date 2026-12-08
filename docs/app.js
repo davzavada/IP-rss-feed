@@ -3174,20 +3174,38 @@ function initNav() {
   initPrepinacNavigace(links);
 }
 
-// Datum poslední aktualizace = nejnovější aktualizace ze všech zdrojů
-// (`generated` v JSONu).
-function showUpdated() {
+// Indikátor dnešního sběru: jestli dnes (podle hodin prohlížeče) doběhla
+// judikatura i časopisy. Workflow zapíše data/beh-*.json jen po úspěšném
+// sběru a commitne ho až na konci běhu, takže dnešní datum v něm = doběhlo.
+// Čas = nejnovější aktualizace ze všech zdrojů (`generated` v JSONu).
+function showUpdated(behy) {
   const latest = FEEDS.map(f => new Date(f.aktualizovano || ""))
     .filter(d => !isNaN(d)).sort((a, b) => b - a)[0];
-  if (!latest) return;
-  // „Aktualizováno dnes 2:14", jinak s datem.
-  const cas = latest.getHours() + ":" + String(latest.getMinutes()).padStart(2, "0");
-  const dnes = isoOf(latest) === isoOf(new Date());
-  const text = "Aktualizováno " + (dnes ? "dnes" : latest.getDate() + ". " + (latest.getMonth() + 1) + ".") + " " + cas;
-  document.getElementById("updated").textContent = text;
-  // Na telefonu hlavička čas nemá – je v popisu Novinek.
+  const dnes = isoOf(new Date());
+  const hotovo = (behy || []).map(t => t > 0 && isoOf(new Date(t)) === dnes);
+  const [jud, cas] = hotovo;
+  const kdy = d => (isoOf(d) === dnes ? "dnes" : d.getDate() + ". " + (d.getMonth() + 1) + ".") +
+    " " + d.getHours() + ":" + String(d.getMinutes()).padStart(2, "0");
+  let stav, text;
+  if (jud && cas) {
+    stav = "hotovo";
+    text = "Dnešní sběr doběhl" + (latest && isoOf(latest) === dnes ? " (" + kdy(latest).replace("dnes ", "") + ")" : "");
+  } else if (jud || cas) {
+    stav = "cast";
+    text = "Dnešní sběr: " + (jud ? "judikatura hotová, časopisy ještě ne" : "časopisy hotové, judikatura ještě ne");
+  } else {
+    stav = "ceka";
+    text = "Dnešní sběr ještě nedoběhl" + (latest ? " – naposledy " + kdy(latest) : "");
+  }
+  const el = document.getElementById("updated");
+  el.textContent = text;
+  el.dataset.stav = stav;
+  el.title = stav === "hotovo"
+    ? "Judikatura i časopisy se dnes aktualizovaly."
+    : "Sběr běží brzy ráno, GitHub ho ale někdy pustí o pár hodin později.";
+  // Na telefonu hlavička indikátor nemá – je v popisu Novinek.
   const m = document.getElementById("updated-m");
-  if (m) m.textContent = " " + text + ".";
+  if (m) { m.textContent = text + "."; m.dataset.stav = stav; }
 }
 
 function initApp() {
@@ -3262,7 +3280,8 @@ function initApp() {
       document.documentElement.classList.remove("is-loading");
     });
 
-  Promise.allSettled(feedPromises).then(showUpdated);
+  Promise.all([Promise.allSettled(feedPromises), behyPromise])
+    .then(([, behy]) => showUpdated(behy));
 }
 
 initApp();
