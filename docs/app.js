@@ -3188,7 +3188,7 @@ function showUpdated(behy) {
   const cas = posledni.getHours() + ":" + String(posledni.getMinutes()).padStart(2, "0");
   const kdy = isoOf(posledni) === dnes ? "dnes " + cas
     : posledni.getDate() + ". " + (posledni.getMonth() + 1) + ". " + cas;
-  const text = (hotovo ? "Dnešní sběr doběhl" : "Dnešní sběr ještě nedoběhl") + " · naposledy " + kdy;
+  const text = (hotovo ? "Dnešní sběr doběhl" : "Dnešní sběr ještě nedoběhl") + ", naposledy " + kdy;
   const stav = hotovo ? "hotovo" : "ceka";
   const el = document.getElementById("updated");
   el.textContent = text;
