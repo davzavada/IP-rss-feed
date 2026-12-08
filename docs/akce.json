@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T08:00:46+00:00",
+  "generated": "2026-12-08T10:55:13+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
@@ -7,7 +7,7 @@
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
       "pocet": 8,
-      "stazeno": "2026-12-07T08:00:37+00:00",
+      "stazeno": "2026-12-08T10:54:47+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -18,21 +18,21 @@
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
       "pocet": 6,
-      "stazeno": "2026-12-07T08:00:38+00:00",
+      "stazeno": "2026-12-08T10:54:50+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "15ae59c9bc922892"
+      "otisk": "d7662a7df618a619"
     },
     "EPRAVO": {
       "nazev": "epravo.cz",
       "zkratka": "epravo",
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
-      "pocet": 6,
-      "stazeno": "2026-12-07T08:00:43+00:00",
+      "pocet": 8,
+      "stazeno": "2026-12-08T10:54:55+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "480fd86cd465d989"
+      "otisk": "5ae343630d9bfc96"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 1,
-      "stazeno": "2026-12-07T08:00:45+00:00",
+      "stazeno": "2026-12-08T10:54:56+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "00d634d98cdd402a"
@@ -51,10 +51,10 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-07T08:00:46+00:00",
+      "stazeno": "2026-12-08T10:54:57+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "58c253f7ae265174"
+      "otisk": "d4f4289df3f215b9"
     }
   },
   "formy": {
@@ -102,105 +102,6 @@
       "detail_pokusy": 1,
       "oblasti": [],
       "oblasti_klic": "0081288c8db5"
-    },
-    {
-      "id": "ba4a938f156055d29e30",
-      "poradatel": "PFUK",
-      "datum": "2026-10-23",
-      "zacatek": "09:00",
-      "konec": "15:00",
-      "nazev": "Vulnerable persons in armed conflict",
-      "misto": "místnost 117",
-      "forma": "prezencne",
-      "lektori": [
-        "Veronika Bílková",
-        "Federica Cristani",
-        "Alla Tymofeyeva",
-        "Veronika D‘Evereux",
-        "Vera Piovesan",
-        "Liam Edwards",
-        "Giulia Gabrielli",
-        "Petra Ditrichová"
-      ],
-      "cena": "",
-      "anotace": "Workshop Univerzitního centra pro konfliktní a post-konfliktní studia zaměřený na zranitelné osoby v ozbrojených konfliktech.",
-      "url": "https://www.prf.cuni.cz/aktuality/vulnerable-persons-armed-conflict",
-      "detail_pokusy": 2,
-      "z_detailu": [
-        "misto"
-      ],
-      "oblasti": [],
-      "oblasti_klic": "0962e694c215"
-    },
-    {
-      "id": "4022e3cfe296f3b5e2f4",
-      "poradatel": "CAK",
-      "datum": "2026-10-23",
-      "zacatek": "09:30",
-      "konec": "12:30",
-      "nazev": "Praktické zkušenosti s rodinnou novelou účinnou od 1. 1. 2026",
-      "misto": "Justiční akademie Praha",
-      "forma": "prezencne",
-      "lektori": [
-        "JUDr. Kateřina Čuhelová",
-        "Mgr. Kryštof Janek",
-        "JUDr. Jaromír Jirsa",
-        "JUDr. Pavel Kotrady",
-        "Mgr. Kateřina Mayerová Bitterová",
-        "JUDr. Bc. Stanislav Bruncko, Ph.D."
-      ],
-      "cena": "1.200 Kč",
-      "anotace": "Diskutující proberou praktické zkušenosti s rodinnou novelou občanského zákoníku a dalších předpisů po devíti měsících účinnosti. Zejména se zaměří na rodičovskou odpovědnost, péči o dítě, výživné, prozatímní rozhodnutí a další související oblasti.",
-      "url": "https://www.cak.cz/akce/1332",
-      "oblasti": [
-        "rodina_dedictvi"
-      ],
-      "oblasti_klic": "308ce4ca5d45",
-      "detail_pokusy": 1
-    },
-    {
-      "id": "53093244b998e2669b84",
-      "poradatel": "PFUK",
-      "datum": "2026-10-23",
-      "zacatek": "10:30",
-      "konec": "",
-      "nazev": "Prague Constitutional Seminar Series: Marlene Anzenberger",
-      "misto": "místnost č. 407",
-      "forma": "prezencne",
-      "lektori": [
-        "Marlene Anzenberger"
-      ],
-      "cena": "zdarma",
-      "anotace": "Seminář se zabývá teorií principů Roberta Alexyho a představuje nový pohled na aplikaci principů prostřednictvím trojího způsobu posouzení okolností. Autorka zpochybňuje rigidní oddělení subsumpce a vážení a rozšiřuje možnosti hodnocení právních okolností.",
-      "url": "https://www.prf.cuni.cz/aktuality/prague-constitutional-seminar-series-marlene-anzenberger",
-      "detail_pokusy": 2,
-      "z_detailu": [
-        "misto"
-      ],
-      "oblasti": [
-        "ustavni"
-      ],
-      "oblasti_klic": "170b7ee57726"
-    },
-    {
-      "id": "5603bd46d6c4b416225d",
-      "poradatel": "ALAI",
-      "datum": "2026-10-23",
-      "zacatek": "13:00",
-      "konec": "",
-      "nazev": "Hudební plagiát",
-      "misto": "Jazz Dock, Praha",
-      "forma": "online",
-      "lektori": [],
-      "cena": "pro členy zdarma, pro nečleny 1000 Kč",
-      "anotace": "Seminář se zabývá problematikou hudebního plagiátu z hlediska muzikologického, autorskoprávního a procesního.",
-      "url": "https://www.alai.cz/index.php?uid=105",
-      "detail_pokusy": 2,
-      "oblasti": [
-        "autorske",
-        "civilni_proces"
-      ],
-      "oblasti_klic": "f12a8b5fcce2"
     },
     {
       "id": "d4857af12081075c4297",
@@ -1638,6 +1539,27 @@
       "oblasti_klic": "ebaf8a1a89c6"
     },
     {
+      "id": "0701522c9119e1784868",
+      "poradatel": "PFUK",
+      "datum": "2026-12-08",
+      "zacatek": "",
+      "konec": "",
+      "nazev": "Prague Constitutional Seminar Series: Maja Nastić",
+      "misto": "",
+      "forma": "prezencne",
+      "lektori": [
+        "Maja Nastić"
+      ],
+      "cena": "zdarma",
+      "anotace": "Seminář z cyklu Prague Constitutional Seminar Series s hostem Majou Nastić.",
+      "url": "https://www.prf.cuni.cz/aktuality/prague-constitutional-seminar-series-maja-nastic",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "ustavni"
+      ],
+      "oblasti_klic": "90eb1e8514a2"
+    },
+    {
       "id": "91aa2d82aacf11458dd2",
       "poradatel": "EPRAVO",
       "datum": "2026-12-08",
@@ -1742,7 +1664,7 @@
       "datum": "2026-12-09",
       "zacatek": "09:00",
       "konec": "12:00",
-      "nazev": "Dětský certifikát v praxi: povinnosti zaměstnavatelů, dopady na odsouzené a možnosti právní obrany (online - živé vysílání)",
+      "nazev": "Dětský certifikát v praxi: povinnosti zaměstnavatelů, dopady na odsouzené a možnosti právní obrany",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1759,7 +1681,7 @@
         "pracovni",
         "trestni"
       ],
-      "oblasti_klic": "3fc89b2d4f63"
+      "oblasti_klic": "f95bc2e4d715"
     },
     {
       "id": "a18cbd4e4cdd2c25cf57",
@@ -1789,7 +1711,7 @@
       "datum": "2026-12-09",
       "zacatek": "13:00",
       "konec": "16:00",
-      "nazev": "AI-bezpečné právní psaní 2.0 (online - živé vysílání)",
+      "nazev": "AI-bezpečné právní psaní 2.0",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1802,8 +1724,10 @@
       "z_detailu": [
         "misto"
       ],
-      "oblasti": [],
-      "oblasti_klic": "03cfb7739c52"
+      "oblasti": [
+        "it"
+      ],
+      "oblasti_klic": "99ca123fb5e0"
     },
     {
       "id": "4d357ff2098676861578",
@@ -1901,7 +1825,7 @@
       "datum": "2026-12-10",
       "zacatek": "13:00",
       "konec": "16:00",
-      "nazev": "AI v pracovním právu: agenda HR a právního oddělení rychleji (online - živé vysílání)",
+      "nazev": "AI v pracovním právu: agenda HR a právního oddělení rychleji",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1918,7 +1842,7 @@
         "it",
         "pracovni"
       ],
-      "oblasti_klic": "dbec8e6e3e50"
+      "oblasti_klic": "01a05d93e704"
     },
     {
       "id": "52fcda3455aa0f2a83f5",
@@ -1974,6 +1898,31 @@
         "ustavni"
       ],
       "oblasti_klic": "4e70503f8423"
+    },
+    {
+      "id": "b295920a54ca2c395e37",
+      "poradatel": "EPRAVO",
+      "datum": "2026-12-11",
+      "zacatek": "09:00",
+      "konec": "12:00",
+      "nazev": "Variace dle smluvních podmínek FIDIC",
+      "misto": "online",
+      "forma": "online",
+      "lektori": [
+        "JUDr. Tomáš Kalenský"
+      ],
+      "cena": "3 975 Kč",
+      "anotace": "Online živé vysílání věnované variacím dle mezinárodních smluvních podmínek FIDIC.",
+      "url": "https://www.epravo.cz/eshop/variace-dle-smluvnich-podminek-fidic-online-zive-vysilani-11-12-2026-1588.html",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [
+        "zavazky",
+        "stavebni_zp"
+      ],
+      "oblasti_klic": "26fae7d93fa0"
     },
     {
       "id": "6c0cb9e845731b7ab848",
@@ -2066,6 +2015,30 @@
         "mps"
       ],
       "oblasti_klic": "725cd0878d9b"
+    },
+    {
+      "id": "5adae3486ac1cd84248c",
+      "poradatel": "EPRAVO",
+      "datum": "2026-12-16",
+      "zacatek": "13:00",
+      "konec": "15:00",
+      "nazev": "Kontrola NÚKIB 2027: co musíte mít skutečně hotové po skončení implementační lhůty",
+      "misto": "online",
+      "forma": "online",
+      "lektori": [
+        "JUDr. Jakub Klodwig, Ph.D."
+      ],
+      "cena": "2 975 Kč",
+      "anotace": "Webinář připravující na kontroly NÚKIB a povinnosti po skončení implementační lhůty.",
+      "url": "https://www.epravo.cz/eshop/kontrola-nukib-2027-co-musite-mit-skutecne-hotove-po-skonceni-implementacni-lhuty-online-zive-vysilani-16-12-2026-1654.html",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [
+        "it"
+      ],
+      "oblasti_klic": "156059642433"
     },
     {
       "id": "09db632102d36da071d4",
