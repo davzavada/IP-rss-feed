@@ -92,6 +92,15 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   outline: 2px solid var(--link); outline-offset: 2px; border-radius: 6px;
 }
 .legend { font-size: 13px; color: var(--muted-foreground); white-space: nowrap; }
+/* Indikátor dnešního sběru: tečka před textem (zelená = doběhl, oranžová =
+   ještě ne). */
+#updated[data-stav], #updated-m[data-stav] { white-space: nowrap; }
+#updated[data-stav]::before, #updated-m[data-stav]::before {
+  content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+  margin: 0 6px 1px 0; vertical-align: middle; background: var(--badge-amber-fg);
+}
+#updated-m[data-stav]::before { margin-left: 6px; }
+#updated[data-stav="hotovo"]::before, #updated-m[data-stav="hotovo"]::before { background: var(--badge-green-fg); }
 
 /* ===== Hlavička ===== */
 .site-head {

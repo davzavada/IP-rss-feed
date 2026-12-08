@@ -3174,20 +3174,30 @@ function initNav() {
   initPrepinacNavigace(links);
 }
 
-// Datum poslední aktualizace = nejnovější aktualizace ze všech zdrojů
-// (`generated` v JSONu).
-function showUpdated() {
-  const latest = FEEDS.map(f => new Date(f.aktualizovano || ""))
-    .filter(d => !isNaN(d)).sort((a, b) => b - a)[0];
-  if (!latest) return;
-  // „Aktualizováno dnes 2:14", jinak s datem.
-  const cas = latest.getHours() + ":" + String(latest.getMinutes()).padStart(2, "0");
-  const dnes = isoOf(latest) === isoOf(new Date());
-  const text = "Aktualizováno " + (dnes ? "dnes" : latest.getDate() + ". " + (latest.getMonth() + 1) + ".") + " " + cas;
-  document.getElementById("updated").textContent = text;
-  // Na telefonu hlavička čas nemá – je v popisu Novinek.
+// Indikátor dnešního sběru: zelená = dnes (podle hodin prohlížeče) doběhla
+// judikatura i časopisy, jinak oranžová. Workflow zapíše data/beh-*.json jen
+// po úspěšném sběru a commitne ho až na konci běhu, takže dnešní datum v něm
+// = doběhlo. Čas = začátek posledního sběru (`generated` ve zdrojích se bez
+// novinek nemění, proto ne ten).
+function showUpdated(behy) {
+  const casy = (behy || []).filter(t => t > 0);
+  if (!casy.length) return;
+  const dnes = isoOf(new Date());
+  const hotovo = casy.length === BEHY.length && casy.every(t => isoOf(new Date(t)) === dnes);
+  const posledni = new Date(Math.max(...casy));
+  const cas = posledni.getHours() + ":" + String(posledni.getMinutes()).padStart(2, "0");
+  const kdy = isoOf(posledni) === dnes ? "dnes " + cas
+    : posledni.getDate() + ". " + (posledni.getMonth() + 1) + ". " + cas;
+  const text = (hotovo ? "Dnešní sběr doběhl" : "Dnešní sběr ještě nedoběhl") + ", naposledy " + kdy;
+  const stav = hotovo ? "hotovo" : "ceka";
+  const el = document.getElementById("updated");
+  el.textContent = text;
+  el.dataset.stav = stav;
+  el.title = hotovo ? "Judikatura i časopisy se dnes aktualizovaly."
+    : "Sběr běží brzy ráno, GitHub ho ale někdy pustí o pár hodin později.";
+  // Na telefonu hlavička indikátor nemá – je v popisu Novinek.
   const m = document.getElementById("updated-m");
-  if (m) m.textContent = " " + text + ".";
+  if (m) { m.textContent = text + "."; m.dataset.stav = stav; }
 }
 
 function initApp() {
@@ -3262,7 +3272,8 @@ function initApp() {
       document.documentElement.classList.remove("is-loading");
     });
 
-  Promise.allSettled(feedPromises).then(showUpdated);
+  Promise.all([Promise.allSettled(feedPromises), behyPromise])
+    .then(([, behy]) => showUpdated(behy));
 }
 
 initApp();
