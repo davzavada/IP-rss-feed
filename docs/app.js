@@ -251,7 +251,9 @@ function polozkaHtml(p) {
   if (p.vecText) html += '<div class="polozka-vec">' + esc(p.vecText) + "</div>";
   // Bez shrnutí ještě může být poznámka, proč žádné není – třeba že u žádosti
   // o předběžnou otázku zatím nejsou zveřejněné otázky.
-  if (p.shrnuti) html += '<p class="polozka-shrnuti">' + esc(p.shrnuti) + "</p>";
+  // ai-disclosure: strojově čitelné označení AI textu (čl. 50 AI Act), návrh
+  // atributu z W3C AI Content Disclosure CG; viditelně to říká ai-poznamka.
+  if (p.shrnuti) html += '<p class="polozka-shrnuti" ai-disclosure="ai-generated">' + esc(p.shrnuti) + "</p>";
   else if (p.poznamka) html += '<p class="polozka-shrnuti note">' + esc(p.poznamka) + "</p>";
   html += "</article>";
   return html;
@@ -956,7 +958,7 @@ function renderDigest(data) {
   // Přehled celý píše AI – řekne to hned nahoře, i na telefonu.
   let html = '<p class="ai-poznamka ai-poznamka-nahore">' + IKONA_AI + " Přehled napsal automaticky model " +
     "Gemini ze shrnutí rozhodnutí a článků. Před zveřejněním ho nekontroluji, takže může obsahovat chyby.</p>";
-  html += '<div class="digest-bloky">';
+  html += '<div class="digest-bloky" ai-disclosure="ai-generated">';
   data.blocks.forEach(b => {
     html += '<div class="digest-block">';
     html += '<h3 class="digest-title">' + esc(b.title || "") + "</h3>";
