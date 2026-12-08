@@ -222,8 +222,7 @@ function ikonyHtml(p) {
 // a na telefonu se na ni nedá najet.
 function aiPoznamkaHtml(items) {
   if (!items.some(i => i.shrnuti)) return "";
-  return '<p class="ai-poznamka">' + IKONA_AI + " Všechna shrnutí tu píše automaticky AI (model Gemini) – " +
-    "u článků z názvu a abstraktu, u rozhodnutí z jejich textu. Před zveřejněním je nekontroluji, " +
+  return '<p class="ai-poznamka">' + IKONA_AI + " Všechna shrnutí tu píše automaticky AI (model Gemini). Před zveřejněním je nekontroluji, " +
     "takže můžou obsahovat chyby. :)</p>";
 }
 
