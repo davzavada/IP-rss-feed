@@ -3174,34 +3174,26 @@ function initNav() {
   initPrepinacNavigace(links);
 }
 
-// Indikátor dnešního sběru: jestli dnes (podle hodin prohlížeče) doběhla
-// judikatura i časopisy. Workflow zapíše data/beh-*.json jen po úspěšném
-// sběru a commitne ho až na konci běhu, takže dnešní datum v něm = doběhlo.
-// Čas = nejnovější aktualizace ze všech zdrojů (`generated` v JSONu).
+// Indikátor dnešního sběru: zelená = dnes (podle hodin prohlížeče) doběhla
+// judikatura i časopisy, jinak oranžová. Workflow zapíše data/beh-*.json jen
+// po úspěšném sběru a commitne ho až na konci běhu, takže dnešní datum v něm
+// = doběhlo. Čas = začátek posledního sběru (`generated` ve zdrojích se bez
+// novinek nemění, proto ne ten).
 function showUpdated(behy) {
-  const latest = FEEDS.map(f => new Date(f.aktualizovano || ""))
-    .filter(d => !isNaN(d)).sort((a, b) => b - a)[0];
+  const casy = (behy || []).filter(t => t > 0);
+  if (!casy.length) return;
   const dnes = isoOf(new Date());
-  const hotovo = (behy || []).map(t => t > 0 && isoOf(new Date(t)) === dnes);
-  const [jud, cas] = hotovo;
-  const kdy = d => (isoOf(d) === dnes ? "dnes" : d.getDate() + ". " + (d.getMonth() + 1) + ".") +
-    " " + d.getHours() + ":" + String(d.getMinutes()).padStart(2, "0");
-  let stav, text;
-  if (jud && cas) {
-    stav = "hotovo";
-    text = "Dnešní sběr doběhl" + (latest && isoOf(latest) === dnes ? " (" + kdy(latest).replace("dnes ", "") + ")" : "");
-  } else if (jud || cas) {
-    stav = "cast";
-    text = "Dnešní sběr: " + (jud ? "judikatura hotová, časopisy ještě ne" : "časopisy hotové, judikatura ještě ne");
-  } else {
-    stav = "ceka";
-    text = "Dnešní sběr ještě nedoběhl" + (latest ? " – naposledy " + kdy(latest) : "");
-  }
+  const hotovo = casy.length === BEHY.length && casy.every(t => isoOf(new Date(t)) === dnes);
+  const posledni = new Date(Math.max(...casy));
+  const cas = posledni.getHours() + ":" + String(posledni.getMinutes()).padStart(2, "0");
+  const kdy = isoOf(posledni) === dnes ? "dnes " + cas
+    : posledni.getDate() + ". " + (posledni.getMonth() + 1) + ". " + cas;
+  const text = (hotovo ? "Dnešní sběr doběhl" : "Dnešní sběr ještě nedoběhl") + " · naposledy " + kdy;
+  const stav = hotovo ? "hotovo" : "ceka";
   const el = document.getElementById("updated");
   el.textContent = text;
   el.dataset.stav = stav;
-  el.title = stav === "hotovo"
-    ? "Judikatura i časopisy se dnes aktualizovaly."
+  el.title = hotovo ? "Judikatura i časopisy se dnes aktualizovaly."
     : "Sběr běží brzy ráno, GitHub ho ale někdy pustí o pár hodin později.";
   // Na telefonu hlavička indikátor nemá – je v popisu Novinek.
   const m = document.getElementById("updated-m");
