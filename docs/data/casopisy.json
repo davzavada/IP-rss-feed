@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:54:42Z",
+ "generated": "2026-12-09T11:14:01Z",
  "okno_od": "2026-11-01",
  "casopisy": [
   {
@@ -112,6 +112,38 @@
   }
  ],
  "polozky": [
+  {
+   "id": "IIC-10.1007/s40319-026-01806-6",
+   "casopis": "iic",
+   "nazev": "“Metall auf Metall VI” – Decision of the Federal Court of Justice (Bundesgerichtshof) 3 September 2026 – Case No. I ZR 74/22",
+   "url": "https://doi.org/10.1007/s40319-026-01806-6",
+   "heslo": "Autorské právo",
+   "shrnuti": "Německý Spolkový soudní dvůr rozhodl dne 3. září 2026 ve věci sp. zn. I ZR 74/22 o výjimce pro „pastiche“ podle autorského zákona a jejím vztahu k právu proti nekalé soutěži. Zabýval se otázkou, za jakých podmínek představuje použití chráněných prvků formou samplingů přípustný pastiche a jak to ovlivňuje nároky z nekalé soutěže. Dospěl k závěru, že pastiche vyžaduje rozeznatelný umělecký či tvůrčí dialog s původním dílem a že zákonné použití v souladu s autorským právem zásadně vylučuje souběžné uplatnění nároků na ochranu před napodobením podle práva proti nekalé soutěži.",
+   "datum": "2026-12-09",
+   "first_seen": "2026-12-09T11:13:28Z"
+  },
+  {
+   "id": "IIC-10.1007/s40319-026-01795-6",
+   "casopis": "iic",
+   "nazev": "Can We Depart from the “Significant Departure” Criterion? Revisiting the Inherent Distinctiveness of Non-traditional Trade Marks",
+   "url": "https://doi.org/10.1007/s40319-026-01795-6",
+   "autori": "Lavinia Brancusi",
+   "heslo": "Rozlišovací způsobilost ochranných známek",
+   "shrnuti": "Článek kritizuje nejednotné uplatňování kritéria „významné odchylky“ při posuzování rozlišovací způsobilosti netradičních ochranných známek v EU. Na základě analýzy judikatury a vizuálního vnímání spotřebitelů zpochybňuje nutnost tohoto přísného standardu pro všechny typy netradičních označení. Autor uzavírá, že standard vnímání spotřebitele by měl vést k omezení požadavku významné odchylky a k většímu zohlednění hospodářské potřeby v rámci posuzování inherentní rozlišovací způsobilosti.",
+   "datum": "2026-12-09",
+   "first_seen": "2026-12-09T11:13:28Z"
+  },
+  {
+   "id": "JWIP-10.1111/jwip.70043",
+   "casopis": "jwip",
+   "nazev": "Sui Generis right to databases containing IoT data and a problem of mixed databases under Article 43 of the Data Act",
+   "url": "https://doi.org/10.1111/jwip.70043",
+   "autori": "Radim Charvát",
+   "heslo": "Právo databází, Data Act",
+   "shrnuti": "Článek se zabývá vztahem mezi sui generis právem k databázím a novou regulací podle článku 43 aktu o datech (Data Act) se zaměřením na databáze obsahující data z internetu věcí (IoT). Analyzuje problematiku takzvaných smíšených databází a dopady evropské legislativy na jejich právní ochranu.",
+   "datum": "2026-12-07",
+   "first_seen": "2026-12-09T11:13:28Z"
+  },
   {
    "id": "IIC-10.1007/s40319-026-01801-x",
    "casopis": "iic",
@@ -820,6 +852,17 @@
    "first_seen": "2026-11-14T06:15:23Z"
   },
   {
+   "id": "JIPLP-10.1093/jiplp/jpag095",
+   "casopis": "jiplp",
+   "nazev": "A plea to slow down (AI) and think",
+   "url": "https://doi.org/10.1093/jiplp/jpag095",
+   "autori": "Estelle Derclaye",
+   "heslo": "Umělá inteligence a kognitivní schopnosti",
+   "shrnuti": "Článek se zabývá rozsáhlým rozšířením generativní umělé inteligence v každodenním životě, v podnikání, zdravotnictví i školství. Upozorňuje na nové vědecké výzkumy, které ukazují, že užívání AI vede ke ztrátě kognitivních schopností. Jako příklad uvádí zhoršení výkonu lékařů a softwarových inženýrů po odebrání přístupu k těmto nástrojům.",
+   "datum": "2026-11-12",
+   "first_seen": "2026-11-12T07:06:18Z"
+  },
+  {
    "id": "CMLRev-COLA2026089",
    "casopis": "cmlr",
    "nazev": "Teleological interpretation of EU sanctions against the Russian Federation: Restrictive measures in public procurement under Opera Laboratori Fiorentini",
@@ -1044,37 +1087,26 @@
    "url": "https://doi.org/10.1093/grurint/ikag105"
   },
   {
-   "autori": "Estelle Derclaye",
-   "casopis": "jiplp",
-   "datum": "2026-10-22",
-   "first_seen": "2026-11-12T07:06:18Z",
-   "id": "JIPLP-10.1093/jiplp/jpag095",
-   "nazev": "A plea to slow down (AI) and think",
-   "popis": "A plea to slow down (AI) and think\nAutor: Estelle Derclaye\nJournal of Intellectual Property Law & Practice",
-   "poznamka": "Shrnutí není k dispozici.",
-   "url": "https://doi.org/10.1093/jiplp/jpag095"
-  },
-  {
-   "autori": "Arden Yeh",
-   "casopis": "jiplp",
-   "datum": "2026-10-14",
-   "first_seen": "2026-11-12T07:06:18Z",
-   "heslo": "Generativní AI a autorské právo",
    "id": "JIPLP-10.1093/jiplp/jpag091",
+   "casopis": "jiplp",
    "nazev": "Feeding the machine: remuneration, transparency and the limits of copyright in the age of generative AI",
+   "url": "https://doi.org/10.1093/jiplp/jpag091",
+   "autori": "Arden Yeh",
+   "heslo": "Generativní AI a autorské právo",
    "shrnuti": "Článek zkoumá právní rámec odměňování, transparency a limitů autorského práva v éře generativní AI v EU, UK a USA pomocí utilitárního hodnotícího rámce. Navrhuje dvoustupňové řešení, které zahrnuje jak postupné úpravy stávajícího autorského práva, tak zavedení nového sui generis práva na výpočetní extrakci pro spravedlivou odměnu za extrakci hodnoty.",
-   "url": "https://doi.org/10.1093/jiplp/jpag091"
+   "datum": "2026-10-14",
+   "first_seen": "2026-11-12T07:06:18Z"
   },
   {
-   "autori": "Anna Shtefan",
-   "casopis": "jiplp",
-   "datum": "2026-10-14",
-   "first_seen": "2026-11-12T07:06:18Z",
-   "heslo": "sui generis právo databází",
    "id": "JIPLP-10.1093/jiplp/jpag093",
+   "casopis": "jiplp",
    "nazev": "The 30th anniversary of the sui generis database right: issues, trends and future horizons",
+   "url": "https://doi.org/10.1093/jiplp/jpag093",
+   "autori": "Anna Shtefan",
+   "heslo": "sui generis právo databází",
    "shrnuti": "Článek kriticky analyzuje třicetileté fungování sui generis práva databází, které se potýká s nejasnými kritérii investic, problematickým vznikem ochrany a rizikem neomezené doby trvání. Zkoumá dopady legislativních reformních trendů, judikatury Soudního dvora EU a nových předpisů jako je Akt o datatuzemí na vyloučení určitých typů dat z ochrany. V závěru upozorňuje na přechod k omezené ochraně a rostoucí význam smluvní regulace namísto tohoto zákonného práva.",
-   "url": "https://doi.org/10.1093/jiplp/jpag093"
+   "datum": "2026-10-14",
+   "first_seen": "2026-11-12T07:06:18Z"
   },
   {
    "autori": "Temitope Olorunnipa, Dorcas Odunaike",
@@ -1088,15 +1120,59 @@
    "url": "https://doi.org/10.1093/jiplp/jpag094"
   },
   {
-   "autori": "Piergiuseppe Pusceddu",
-   "casopis": "jiplp",
-   "datum": "2026-10-13",
-   "first_seen": "2026-11-12T07:06:18Z",
-   "heslo": "FRAND arbitráž a standardizované patenty",
    "id": "JIPLP-10.1093/jiplp/jpag088",
+   "casopis": "jiplp",
    "nazev": "Fine-tuning FRAND arbitration—a (soft) proposal to de-escalate technology disputes with geopolitical ramifications",
+   "url": "https://doi.org/10.1093/jiplp/jpag088",
+   "autori": "Piergiuseppe Pusceddu",
+   "heslo": "FRAND arbitráž a standardizované patenty",
    "shrnuti": "Článek se zabývá rostoucími geopolitickými spory ohledně licencování standard-essential patentů (SEPs) a selhávajícími národními regulacemi. Navrhuje využít mezinárodní arbitráž u WIPO jako optimální řešení, pokud bude reformována zavedením účasti třetích stran, fáze předběžného přezkumu a publikace redigovaných rozhodnutí. Tyto úpravy mají zajistit transparentnost, legitimitu a předvídatelnost globálních FRAND sporů.",
-   "url": "https://doi.org/10.1093/jiplp/jpag088"
+   "datum": "2026-10-13",
+   "first_seen": "2026-11-12T07:06:18Z"
+  },
+  {
+   "id": "JIPLP-10.1093/jiplp/jpag090",
+   "casopis": "jiplp",
+   "nazev": "Making punitive damages work: China’s 2026 judicial interpretation on intellectual property infringement",
+   "url": "https://doi.org/10.1093/jiplp/jpag090",
+   "autori": "Shi Chen",
+   "heslo": "punitive damages IP",
+   "shrnuti": "Článek se zabývá soudní interpretací z roku 2026, která v Číně upřesňuje pravidla pro trestající náhrady škody při porušení duševního vlastnictví. Cílem je zpřesnit klíčové pojmy jako úmysl, závažné okolnosti či základ a násobitel odškodnění. Změna mění politický odstrašující prostředek v předvídatelné soudní pravidlo a sjednocuje rozhodovací praxi.",
+   "datum": "2026-09-28",
+   "first_seen": "2026-12-09T11:13:28Z"
+  },
+  {
+   "id": "JIPLP-10.1093/jiplp/jpag089",
+   "casopis": "jiplp",
+   "nazev": "Two worlds, one family: the right to information under the Enforcement and CRM Directives",
+   "url": "https://doi.org/10.1093/jiplp/jpag089",
+   "autori": "David Závada",
+   "heslo": "Právo na informace",
+   "shrnuti": "Článek se zabývá vztahem mezi právem na informace podle směrnice o vymáhání práva a povinností uživatelů podávat zprávy podle směrnice o kolektivní správě v probíhajícím předběžném řízení C-601/25. Autor argues, že obě ustanovení slouží odlišným účelům – vymáhání a inkasu – a nelze je aplikovat současně na stejný nárok, přičemž dělicí čárou je existence neoprávněného zásahu. Dále uvádí, že na článek 17 směrnice o kolektivní správě se vztahuje důkazní logika rozsudku ve věci Castorama, avšak s pozměněným předmětem dokazování.",
+   "datum": "2026-09-22",
+   "first_seen": "2026-12-09T11:13:28Z"
+  },
+  {
+   "id": "JIPLP-10.1093/jiplp/jpag086",
+   "casopis": "jiplp",
+   "nazev": "The lacuna between ‘propagating material’ and ‘harvested material’ in UPOV 1991: interpreting the Diplomatic Conference discussions",
+   "url": "https://doi.org/10.1093/jiplp/jpag086",
+   "autori": "Charles Lawson",
+   "heslo": "Ochrana odrůd rostlin",
+   "shrnuti": "Článek se zabývá mezerou v úmluvě UPOV z roku 1991, která postrádá definice „množitelského materiálu“ a „sklizeného materiálu“. Tato nedůslednost komplikuje vymáhání šlechtitelských práv v případech, kdy je finální produkt využit k další produkci. Autor na základě analýzy jednání z Diplomatické konference poukazuje na dosud nevyřešený problém v oblasti právní ochrany rostlinných odrůd.",
+   "datum": "2026-09-17",
+   "first_seen": "2026-12-09T11:13:28Z"
+  },
+  {
+   "id": "JIPLP-10.1093/jiplp/jpag083",
+   "casopis": "jiplp",
+   "nazev": "Copyright in unreported judgments: perspectives from Singapore",
+   "url": "https://doi.org/10.1093/jiplp/jpag083",
+   "autori": "Chin Seng Bryan Leow",
+   "heslo": "Autorské právo soudních rozhodnutí",
+   "shrnuti": "Článek zkoumá právní úpravu autorských práv k nepublikovaným soudním rozhodnutím v Singapuru a otázku jejich vlastnictví za situace, kdy platná legislativní úprava tuto oblast výslovně neřeší. S využitím srovnávací analýzy s Austrálií, Spojeným královstvím a USA autor rozebírá problematiku vzniku práva buď na straně jednotlivých soudců, nebo vlády. Závěrem navrhuje legislativní změnu spočívající v přiznání autorských práv přímo soudní moci jako samostatné složce státu, což nejlépe vyvažuje institucionální kontrolu a právo veřejnosti na přístup k informacím.",
+   "datum": "2026-09-12",
+   "first_seen": "2026-12-09T11:13:28Z"
   }
  ]
 }

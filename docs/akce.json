@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T10:55:13+00:00",
+  "generated": "2026-12-09T11:15:56+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
@@ -7,7 +7,7 @@
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
       "pocet": 8,
-      "stazeno": "2026-12-08T10:54:47+00:00",
+      "stazeno": "2026-12-09T11:14:07+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -17,11 +17,11 @@
       "zkratka": "PF UK",
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
-      "pocet": 6,
-      "stazeno": "2026-12-08T10:54:50+00:00",
+      "pocet": 5,
+      "stazeno": "2026-12-09T11:14:11+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "d7662a7df618a619"
+      "otisk": "fecc3dff6872524b"
     },
     "EPRAVO": {
       "nazev": "epravo.cz",
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 8,
-      "stazeno": "2026-12-08T10:54:55+00:00",
+      "stazeno": "2026-12-09T11:14:15+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "5ae343630d9bfc96"
+      "otisk": "58d7278968a824ab"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -42,7 +42,7 @@
       "pocet": 1,
       "stazeno": "2026-12-08T10:54:56+00:00",
       "cesta": "ai",
-      "chyba": null,
+      "chyba": "HTTPSConnectionPool(host='www.alai.cz', port=443): Max retries exceeded with url: /index.php?up (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.alai.cz', port=443) at 0x78d7ac2489b0>, 'Connection to www.alai.cz timed out. (connect timeout=60)'))",
       "otisk": "00d634d98cdd402a"
     },
     "UPV": {
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-08T10:54:57+00:00",
+      "stazeno": "2026-12-09T11:15:17+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -1820,7 +1820,7 @@
       "oblasti_klic": "b2bc74b7bb61"
     },
     {
-      "id": "94508dbd0170c87a01e6",
+      "id": "e3c5fffed377bd47d35e",
       "poradatel": "EPRAVO",
       "datum": "2026-12-10",
       "zacatek": "13:00",
@@ -1832,8 +1832,8 @@
         "Mgr. Miroslav Chochola, LL.M., MBA"
       ],
       "cena": "3 975 Kč",
-      "anotace": "Online kurz o využití umělé inteligence v pracovním právu pro HR a právní oddělení.",
-      "url": "https://www.epravo.cz/eshop/ai-v-pracovnim-pravu-agenda-hr-a-pravniho-oddeleni-rychleji-online-zive-vysilani-10-12-2026-1577.html",
+      "anotace": "Online živé vysílání zaměřené na využití umele inteligence v pracovním právu a agendě HR a právního oddělení.",
+      "url": "https://www.epravo.cz/eshop/ai-v-pracovnim-pravu-agenda-hr-a-pravni-oddeleni-rychleji-online-zive-vysilani-10-12-2026-1577.html",
       "detail_pokusy": 2,
       "z_detailu": [
         "misto"
@@ -1842,7 +1842,7 @@
         "it",
         "pracovni"
       ],
-      "oblasti_klic": "01a05d93e704"
+      "oblasti_klic": "b5e0956e38e5"
     },
     {
       "id": "52fcda3455aa0f2a83f5",
@@ -2082,6 +2082,106 @@
       ],
       "oblasti_klic": "946a3027f156",
       "detail_pokusy": 2
+    },
+    {
+      "id": "986e94e4686b2fa1874d",
+      "poradatel": "EPRAVO",
+      "datum": "2027-01-12",
+      "zacatek": "13:00",
+      "konec": "16:00",
+      "nazev": "AI pro vedení kanceláří: strategie, pravidla, návratnost",
+      "misto": "online",
+      "forma": "online",
+      "lektori": [
+        "Mgr. Miroslav Chochola, LL.M., MBA"
+      ],
+      "cena": "3 975 Kč",
+      "anotace": "Online živé vysílání zaměřené na strategii, pravidla a návratnost umělé inteligence při vedení kanceláří.",
+      "url": "https://www.epravo.cz/eshop/ai-pro-vedeni-kancelari-strategie-pravidla-navratnost-online-zive-vysilani-12-1-2027-1582.html",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [],
+      "oblasti_klic": "1363a4ecd644"
+    },
+    {
+      "id": "4aebcd6444f579eb495c",
+      "poradatel": "EPRAVO",
+      "datum": "2027-01-14",
+      "zacatek": "09:00",
+      "konec": "12:00",
+      "nazev": "EU regulace a retail",
+      "misto": "online",
+      "forma": "online",
+      "lektori": [
+        "Mgr. Alena Šíchová",
+        "Mgr. Petr Opluštil"
+      ],
+      "cena": "3 975 Kč s DPH",
+      "anotace": "Online živé vysílání věnované evropské regulaci a oblasti retailu.",
+      "url": "https://www.epravo.cz/eshop/eu-regulace-a-retail-online-zive-vysilani-14-1-2027-1621.html",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [
+        "spravni",
+        "spotrebitel"
+      ],
+      "oblasti_klic": "d3d7de3bec6d"
+    },
+    {
+      "id": "28dc84eb4a9315f8c700",
+      "poradatel": "PFUK",
+      "datum": "2027-01-19",
+      "zacatek": "",
+      "konec": "",
+      "nazev": "Prodej závodu na pomezí úpadku a harmonizace insolvenčního práva",
+      "misto": "",
+      "forma": "prezencne",
+      "lektori": [
+        "doc. JUDr. Bohumil Havel, Ph.D.",
+        "Mgr. Juraj Alexander",
+        "Ing. Michal Kuděj, Ph.D."
+      ],
+      "cena": "",
+      "anotace": "Předmětem setkání bude diskuse nad navrhovanou transpoziční úpravou tzv. „pre-pack řízení“ dle směrnice EU o harmonizaci některých aspektů insolvenčního práva a nad otázkou důvěry v dlužníka v období před zahájením insolvenčního řízení.",
+      "url": "https://www.prf.cuni.cz/aktuality/prodej-zavodu-na-pomezi-upadku-a-harmonizace-insolvencniho-prava",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "insolvence",
+        "korporace",
+        "zavazky"
+      ],
+      "oblasti_klic": "12e5a4e67b26"
+    },
+    {
+      "id": "7b4f0b55b330cfbfcab1",
+      "poradatel": "PFUK",
+      "datum": "2027-04-15",
+      "zacatek": "",
+      "konec": "",
+      "nazev": "Výjezdní seminář z ústavního práva",
+      "misto": "Chata UK, Pec pod Sněžkou, Velká pláň 159",
+      "forma": "prezencne",
+      "lektori": [
+        "Doc. JUDr. PhDr. Marek Antoš, Ph.D., LL.M.",
+        "Prof. JUDr. Jan Kysela, Ph.D., DSc.",
+        "Prof. JUDr. PhDr. Jan Wintr, Ph.D."
+      ],
+      "cena": "zdarma",
+      "anotace": "Seminář je určen pro studenty všech ročníků Právnické fakulty UK se zájmem o ústavní právo, teorii práva, politologii či politickou a právní filosofii. Účastníci budou prezentovat své písemné práce na téma čtvrté moci.",
+      "url": "https://www.prf.cuni.cz/aktuality/prihlasovani-na-vyjezdni-seminar-z-ustavniho-prava-15-18-dubna-2027-v-peci-pod-snezkou",
+      "datum_do": "2027-04-18",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [
+        "ustavni"
+      ],
+      "oblasti_klic": "f1b573806ecd"
     }
   ],
   "duplikaty": [],
