@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T11:00:15Z",
+ "generated": "2026-12-09T11:40:31Z",
  "soud": "ns",
  "okno_od": "2026-11-01",
  "polozky": [
@@ -1500,6 +1500,26 @@
    "oblasti": [
     "zavazky",
     "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:deska:24cdo2591/2026",
+   "spz": "24 Cdo 2591/2026",
+   "druh": "rozsudek",
+   "senat": 24,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-30",
+   "zverejneno": "2026-11-30",
+   "first_seen": "2026-12-09T11:40:31Z",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_24_Cdo_2591_2026.pdf",
+   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_24_Cdo_2591_2026.pdf",
+   "heslo": "Správce pozůstalosti musí poskytnout informace účastníku řízení",
+   "shrnuti": "Žalobce jako vnuk zůstavitelky se domáhal po správci pozůstalosti poskytnutí informací o stavu pozůstalosti a její správě. Nejvyšší soud řešil, zda má právo na informace osoba, jejíž dědické právo dosud nebylo vyřešeno, a uzavřel, že taková osoba je oprávněným beneficientem, pokud její účast v pozůstalostním řízení trvá.",
+   "oblasti": [
+    "zavazky",
+    "civilni_proces",
+    "rodina_dedictvi"
    ],
    "procesni": false
   },
