@@ -64,11 +64,14 @@ def stav_shrnuti(z):
 
 
 def slim(z):
-    """Výřez záznamu pro web: metadata, shrnutí, oblasti, příznak procesní;
-    bez shrnutí navíc `stav_shrnuti` a větu k němu v `poznamka`."""
+    """Výřez záznamu pro web: metadata, shrnutí, oblasti, příznak procesní,
+    u známkové věci Tribunálu `znamka`; bez shrnutí navíc `stav_shrnuti`
+    a větu k němu v `poznamka`."""
     out = {k: z.get(k) for k in SLIM_POLE if z.get(k) not in (None, "", [])}
     if not out.get("soudce") and (z.get("meta") or {}).get("soudce"):
         out["soudce"] = z["meta"]["soudce"]
+    if (z.get("meta") or {}).get("predmet_rizeni") == model.PREDMET_ZNAMKA:
+        out["znamka"] = True
     ai = z.get("ai") or {}
     # Právní formy pryč i u shrnutí, která AI napsala dřív (archiv zůstává).
     heslo = ai.get("heslo", "")

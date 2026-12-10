@@ -75,7 +75,9 @@ function zJson(r) {
     stav: r.stav_shrnuti || "",
     senat: r.senat,
     druh: r.druh || "",
-    procesni: !!r.procesni
+    procesni: !!r.procesni,
+    // Známková věc Tribunálu (žaloba proti EUIPO) – jde ve výběru vypnout.
+    znamka: !!r.znamka
   };
 }
 
@@ -263,7 +265,8 @@ function polozkaHtml(p) {
 // Nepřihlášený vidí výchozí výběr (IP a IT); přihlášený svůj, uložený
 // v Clerku jako user.unsafeMetadata.owl:
 //   {"v":1,"ns":{"oblasti":[…],"senaty":[23]},"nss":{"oblasti":[…]},
-//    "us":{…},"sdeu":{…},"skryte_casopisy":[]}
+//    "us":{…},"sdeu":{"oblasti":[…],"znamky_tribunalu":true},"skryte_casopisy":[]}
+// `znamky_tribunalu` false = bez rozhodnutí Tribunálu o ochranných známkách.
 // (Dřívější „skryt_procesni" se ignoruje – procesní rozhodnutí jsou vidět vždy.)
 let OBLASTI = {};                 // id -> název
 let OBLASTI_SEZNAM = [];          // oblasti v pořadí seznamu (se skupinou)
@@ -303,6 +306,7 @@ function vychoziVyber() {
   const v = { v: 1, skryte_casopisy: [] };
   SOUDY_VYBERU.forEach(s => { v[s.soud] = { oblasti: VYCHOZI_OBLASTI.slice() }; });
   v.ns.senaty = VYCHOZI_SENATY_NS.slice();
+  v.sdeu.znamky_tribunalu = true;
   return v;
 }
 
@@ -323,6 +327,7 @@ function normalizujVyber(ulozeny) {
   if (ulozeny.ns && Array.isArray(ulozeny.ns.senaty)) {
     v.ns.senaty = bezDuplicit(ulozeny.ns.senaty.map(Number).filter(n => Number.isInteger(n) && n > 0));
   }
+  if (ulozeny.sdeu && ulozeny.sdeu.znamky_tribunalu === false) v.sdeu.znamky_tribunalu = false;
   if (Array.isArray(ulozeny.skryte_casopisy)) {
     // Starší výběry ukládaly zkratku („GRUR Int"), teď se ukládá id z registru.
     const idCasopisu = c => (CASOPISY.find(x => x.zkratka === c) || {}).id || c;
@@ -353,6 +358,15 @@ function vidiPodleOblasti(soud) {
   };
 }
 
+// SDEU: podle oblastí jako NSS a ÚS; rozhodnutí Tribunálu o ochranných
+// známkách (příznak `znamka` z oznámení o žalobě) jdou navíc vypnout celá –
+// je jich desítky měsíčně a jinak by spadla do průmyslových práv.
+function vidiSDEU(item) {
+  const v = vyber || vychoziVyber();
+  if (item.znamka && !v.sdeu.znamky_tribunalu) return false;
+  return (item.oblasti || []).some(o => v.sdeu.oblasti.indexOf(o) >= 0);
+}
+
 function vidiCasopis(item) {
   const v = vyber || vychoziVyber();
   return v.skryte_casopisy.indexOf(item.casopis) < 0;
@@ -373,7 +387,7 @@ const FEEDS = [
     containerId: "feed-us", filtr: vidiPodleOblasti("us"), stavId: "stav-us" },
   { key: "sdeu",     label: "SDEU",    nazev: "Soudní dvůr EU", ikona: "icon-eu",
     json: "data/judikatura/sdeu.json", starsi: "data/judikatura/sdeu-starsi.json",
-    containerId: "feed-sdeu", filtr: vidiPodleOblasti("sdeu"), stavId: "stav-sdeu" },
+    containerId: "feed-sdeu", filtr: vidiSDEU, stavId: "stav-sdeu" },
   { key: "journals", label: "Časopis", nazev: "Právní časopisy", ikona: "icon-book",
     json: "data/casopisy.json", prevod: zCasopisu, starsi: "data/casopisy-starsi.json",
     containerId: "feed-journals", filtr: vidiCasopis }
@@ -2625,7 +2639,7 @@ function casopisyKVyberu() {
 // Dialog výběru. Vlevo záložky (na telefonu přepínač nahoře) se souhrnem
 // toho, co je v nich vybrané; vpravo seznam se zaškrtávacími poli. Změny
 // se sbírají v konceptu a platí – na webu i v účtu – až po „Uložit".
-let vyberTab = "oblasti";         // oblasti | senaty | casopisy
+let vyberTab = "oblasti";         // oblasti | senaty | sdeu | casopisy
 let uvitani = false;              // dialog otevřený po registraci – nahoře uvítací věta
 let otevrenoZ = null;             // prvek, na který se po zavření vrátí fokus
 let koncept = null;               // rozpracovaný výběr; null = stejný jako uložený
@@ -2744,6 +2758,24 @@ function souhrnSenatu(v) {
   return text || "žádný senát";
 }
 
+// Soudní dvůr EU: vypínač pro rozhodnutí Tribunálu o ochranných známkách.
+function sdeuHtml(v) {
+  return '<p class="vyber-uvod">Tribunál rozhoduje každý měsíc desítky žalob proti rozhodnutím EUIPO ' +
+    "o ochranných známkách. Když je vypnete, ostatní rozhodnutí Soudního dvora EU se dál řídí vašimi oblastmi – " +
+    "i průmyslové vzory a odrůdy u Tribunálu a známkové věci u Soudního dvora.</p>" +
+    skupinaHtml("Tribunál", "", "",
+      '<button type="button" class="volba-prepinac" role="switch" aria-checked="' + v.sdeu.znamky_tribunalu +
+      '" data-prepinac="znamky_tribunalu"><span class="volba-text">' +
+      '<span class="volba-titul"><span class="jen-d">Rozhodnutí Tribunálu o ochranných známkách</span>' +
+      '<span class="jen-m">Známkové věci Tribunálu</span></span>' +
+      '<span class="volba-popis">žaloby proti rozhodnutím EUIPO; vzorů a odrůd se netýká</span></span>' +
+      '<span class="switch" aria-hidden="true"></span></button>', "bez-hlavy-m");
+}
+
+function souhrnSdeu(v) {
+  return v.sdeu.znamky_tribunalu ? "vše podle oblastí" : "bez známek Tribunálu";
+}
+
 // Časopisy: vybraný se ukazuje (ukládá se, které jsou skryté).
 function casopisyHtml(v, casopisy) {
   const vybrane = casopisy.filter(c => v.skryte_casopisy.indexOf(c.id) < 0).length;
@@ -2814,11 +2846,13 @@ function vykresliNastaveni() {
   const casopisy = casopisyKVyberu();
   const taby = [
     ["oblasti", "Oblasti práva", "Oblasti", souhrnOblasti(v)],
-    ["senaty", "Senáty NS", "Senáty", souhrnSenatu(v)]
+    ["senaty", "Senáty NS", "Senáty", souhrnSenatu(v)],
+    ["sdeu", "Soudní dvůr EU", "SDEU", souhrnSdeu(v)]
   ];
   if (casopisy.length) taby.push(["casopisy", "Časopisy", "Časopisy", souhrnCasopisu(v, casopisy)]);
   if (!taby.some(t => t[0] === vyberTab)) vyberTab = "oblasti";
   const panel = vyberTab === "senaty" ? senatyHtml(v)
+    : vyberTab === "sdeu" ? sdeuHtml(v)
     : vyberTab === "casopisy" ? casopisyHtml(v, casopisy) : oblastiHtml(v);
   // Posunutí seznamu přežije překreslení po kliknutí na volbu.
   const staryObsah = el.querySelector(".vyber-obsah");
@@ -2920,7 +2954,7 @@ function ulozVyber() {
 // Po změně se dialog vykreslí znovu (souhrny, stavy voleb, lišta);
 // fokus zůstane na prvku, na který se klikalo.
 function prekresli(el, t) {
-  const klic = ["tab", "oblast", "skupina", "senat", "kolegium", "casopis", "vse"].find(k => t.dataset[k] !== undefined);
+  const klic = ["tab", "oblast", "skupina", "senat", "kolegium", "prepinac", "casopis", "vse"].find(k => t.dataset[k] !== undefined);
   const selektor = klic ? "[data-" + klic + '="' + CSS.escape(t.dataset[klic]) + '"]' : (t.id ? "#" + t.id : "");
   vykresliNastaveni();
   const cil = selektor && el.querySelector(selektor);
@@ -3048,6 +3082,8 @@ function initNastaveni() {
     } else if (d.kolegium) {
       const zapnout = !celeKolegium(koncept, d.kolegium);
       senatyKolegia(d.kolegium).forEach(n => nastavPolozku(koncept.ns.senaty, n, zapnout));
+    } else if (d.prepinac === "znamky_tribunalu") {
+      koncept.sdeu.znamky_tribunalu = !koncept.sdeu.znamky_tribunalu;
     } else return;
     seradVyber(koncept);
     stavUlozeni = "";

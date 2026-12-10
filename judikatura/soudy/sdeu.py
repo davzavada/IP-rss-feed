@@ -58,6 +58,16 @@ TEXT_JAZYKY = ("ces", "eng", "fra")
 MIN_TEXT = 500
 # U předběžné otázky z ipcuria: žádost, pak oznámení o ní (dokumenty InfoCurie).
 DOKUMENTY_OTAZKY = ("DDP", "DDP_COMM")
+# Známková věc Tribunálu (žaloba proti rozhodnutí odvolacího senátu EUIPO
+# o ochranné známce EU) se pozná z oznámení v Úředním věstníku, jak je dává
+# InfoCuria: oznámení o žalobě (REQ_COMM) má řádek „Sporná ochranná známka: …"
+# (u vzorů „Sporný (průmyslový) vzor", u odrůd „Sporné odrůdové právo"),
+# oznámení o rozsudku či usnesení (ARR_COMM, ORD_COMM) uvozuje klíčová slova
+# „Ochranná známka Evropské unie – …". Cellar věcnou oblast (MARQ) doplní až
+# týdny po vyhlášení a InfoCuria zná jen „duševní vlastnictví" dohromady.
+# Web podle toho umí známkové věci Tribunálu ve výběru vypnout.
+ZNAMKA_ZALOBA_RE = re.compile(r"Sporná ochranná známka\s*:")
+ZNAMKA_ROZHODNUTI_RE = re.compile(r"[„“\"]\s*Ochranná známka (?:Evropské unie|Společenství)\s+[–-]")
 HLAVICKY = {"User-Agent": USER_AGENT}
 HLAVICKY_CURIA = {
     "User-Agent": USER_AGENT, "Accept": "application/json, text/plain, */*",
@@ -241,6 +251,30 @@ def text_zaznamu(z, dokumenty):
     return next((d["text"] for d in dokumenty if celex and d["celex"] == celex), "")
 
 
+def predmet_veci(dokumenty):
+    """Předmět řízení podle oznámení v ÚV: model.PREDMET_ZNAMKA u známkové
+    věci, jinak ''. Jen z českého znění – co oznámení neříká, se nehádá."""
+    for d in dokumenty:
+        text = " ".join((d.get("text") or "").split())
+        if d.get("typ") == "REQ_COMM" and ZNAMKA_ZALOBA_RE.search(text):
+            return model.PREDMET_ZNAMKA
+        if d.get("typ") in ("ARR_COMM", "ORD_COMM") and ZNAMKA_ROZHODNUTI_RE.search(text[:800]):
+            return model.PREDMET_ZNAMKA
+    return ""
+
+
+def dopln_predmet(z, dokumenty):
+    """U věci Tribunálu zapíše předmět řízení do úředních údajů (meta –
+    vidí ho i AI). Vrací True při změně."""
+    if z.get("rejstrik") != "T":
+        return False
+    predmet = predmet_veci(dokumenty)
+    if not predmet or (z.get("meta") or {}).get("predmet_rizeni") == predmet:
+        return False
+    z["meta"] = dict(z.get("meta") or {}, predmet_rizeni=predmet)
+    return True
+
+
 def text_z_cellaru(html):
     """Text dokumentu z XHTML Cellaru (bez skriptů, stylů a hlavičky)."""
     soup = BeautifulSoup(html or "", "html.parser")
@@ -305,30 +339,33 @@ class SDEU:
         return dokumenty_z_infocurie(r.json(), z["spz"])
 
     def doplnit(self, z):
-        """Název věci z InfoCurie; text dokumentu si schová pro AI."""
+        """Název věci a předmět řízení z InfoCurie; text dokumentu si
+        schová pro AI."""
         nazev, dokumenty = self._infocuria(z)
         if nazev and not z.get("nazev"):
             z["nazev"] = nazev
+        dopln_predmet(z, dokumenty)
         text = text_zaznamu(z, dokumenty)
         if text:
             self._texty[z["id"]] = text
 
     def doplnit_existujici(self, z):
         """Znovu objevené rozhodnutí bez názvu věci (InfoCuria při prvním
-        objevení neodpověděla): název zkusí doplnit. Vrací True při změně.
+        objevení neodpověděla): název a s ním předmět řízení zkusí doplnit.
+        Vrací True při změně.
         Rané otázky z ipcuria název mají vždy, NS a spol. ho nemají vůbec –
         proto jen tady, ne obecně v orchestru. Když InfoCuria neodpoví,
         v tomto běhu se to dál nezkouší (visící server by běh zdržel)."""
         if z.get("nazev") or z["id"].startswith(ipcuria.PREFIX) or self._bez_nazvu_dole:
             return False
         try:
-            nazev, _ = self._infocuria(z)
+            nazev, dokumenty = self._infocuria(z)
         except Exception:
             self._bez_nazvu_dole = True
             raise
         if nazev:
             z["nazev"] = nazev
-        return bool(nazev)
+        return dopln_predmet(z, dokumenty) or bool(nazev)
 
     def text(self, z):
         """Text: InfoCuria (česky, jinak anglicky či francouzsky), jinak
@@ -342,6 +379,7 @@ class SDEU:
                 nazev, dokumenty = self._infocuria(z)
                 if nazev and not z.get("nazev"):
                     z["nazev"] = nazev
+                dopln_predmet(z, dokumenty)
                 text = text_zaznamu(z, dokumenty)
             except Exception as e:
                 print(f"    [sdeu] {z['spz']}: InfoCuria nedostupná ({type(e).__name__})")
