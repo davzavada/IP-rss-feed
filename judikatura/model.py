@@ -100,6 +100,11 @@ def senat_z_spz(spz):
 # (orchestr._prevezmi_predbezne).
 PREDBEZNE_ID = {"ns": "ns:deska:", "sdeu": "sdeu:ipc:"}
 
+# Předmět řízení u věci Tribunálu (meta.predmet_rizeni, viz soudy/sdeu.py):
+# žaloba proti rozhodnutí EUIPO o ochranné známce EU. Na web jde jako
+# příznak `znamka` – čtenář si takové věci může ve výběru vypnout.
+PREDMET_ZNAMKA = "ochranná známka EU"
+
 
 # --- Záznam ---
 

@@ -217,6 +217,12 @@ s = slim(zaznam("sdeu:ipc:C-1/26", "2026-09-22T00:00:00Z", soud="sdeu", spz="C-1
 check("předběžná otázka bez textu: datum podání a čeká na otázky",
       (s["stav_shrnuti"], s["poznamka"])
       == ("ceka_na_text", "Podáno 11. 9. 2026. Položené otázky zatím nejsou zveřejněné."), str(s))
+s = slim(zaznam("sdeu:62022TO0083", "2026-09-22T00:00:00Z", soud="sdeu", spz="T-83/22", rejstrik="T",
+                meta={"celex": "62022TO0083", "predmet_rizeni": model.PREDMET_ZNAMKA}))
+check("známková věc Tribunálu nese na webu příznak, ostatní ne",
+      s.get("znamka") is True
+      and "znamka" not in slim(zaznam("sdeu:62022TO0084", "2026-09-22T00:00:00Z", soud="sdeu", spz="T-84/22",
+                                      rejstrik="T", meta={"celex": "62022TO0084"})), str(s))
 s = slim(zaznam("ns:E", "2026-09-22T00:00:00Z", oblasti_meta=["dane"], procesni_meta=True,
                 ai={"heslo": "H", "shrnuti": SHRNUTI, "oblasti": ["spravni"], "procesni": False}))
 check("oblasti a procesní z AI mají přednost",
@@ -1685,6 +1691,41 @@ z = next(z for z in soud_sdeu.zaznamy_rozhodnuti(SPARQL_ROZH) if z["id"] == "sde
 adapter_sdeu.text(z)
 check("SDEU: název doplní i stahování textu, když při objevení InfoCuria neodpověděla",
       z["nazev"] == "Viaudret")
+
+# Známková věc Tribunálu: podle oznámení o žalobě, jinak podle oznámení o rozhodnutí.
+_, dok_znamka = soud_sdeu.dokumenty_z_infocurie(INFOCURIA["T-83/22"], "T-83/22")
+_, dok_sd = soud_sdeu.dokumenty_z_infocurie(INFOCURIA["C-151/25"], "C-151/25")
+check("SDEU: známková věc se pozná z oznámení o žalobě („Sporná ochranná známka“)",
+      soud_sdeu.predmet_veci(dok_znamka) == model.PREDMET_ZNAMKA and soud_sdeu.predmet_veci(dok_sd) == "")
+check("SDEU: průmyslový vzor ani zaměstnanecký spor proti EUIPO známková věc není",
+      soud_sdeu.predmet_veci([{"typ": "REQ_COMM", "text": "Žaloba podaná dne 30. července 2025 – Puma v. EUIPO "
+                               "Údaje týkající se řízení před EUIPO Sporný (průmyslový) vzor: (Průmyslový) vzor "
+                               "Společenství č. 8 143 762-0001 Řízení před EUIPO: Řízení o prohlášení neplatnosti"}]) == ""
+      and soud_sdeu.predmet_veci([{"typ": "REQ_COMM", "text": "Žaloba podaná dne 25. července 2025 – LA v. EUIPO "
+                                   "Žalovaný: Úřad Evropské unie pro duševní vlastnictví"}]) == "")
+check("SDEU: bez oznámení o žalobě rozhodnou klíčová slova v oznámení o rozsudku; kasační věc ne",
+      soud_sdeu.predmet_veci([{"typ": "ARR_COMM", "text": "Rozsudek Tribunálu ze dne 30. září 2026 – T-Head v. EUIPO "
+                               "– Head Technology (T-HEAD) (Věc T-477/25)1 „Ochranná známka Evropské unie – "
+                               "Námitkové řízení – Nebezpečí záměny“"}]) == model.PREDMET_ZNAMKA
+      and soud_sdeu.predmet_veci([{"typ": "ARR_COMM", "text": "Rozsudek Soudního dvora – X v. EUIPO (Věc C-1/26 P) "
+                                   "„Kasační opravný prostředek – Ochranná známka Evropské unie – Nebezpečí "
+                                   "záměny“"}]) == "")
+adapter_sdeu = soud_sdeu.SDEU(session_factory=relace_sdeu(infocuria=INFOCURIA))
+z = next(z for z in soud_sdeu.zaznamy_rozhodnuti(SPARQL_ROZH) if z["spz"] == "T-83/22")
+z_sd = next(z for z in soud_sdeu.zaznamy_rozhodnuti(SPARQL_ROZH) if z["id"] == "sdeu:62025CJ0151")
+adapter_sdeu.doplnit(z)
+adapter_sdeu.doplnit(z_sd)
+check("SDEU: předmět řízení se zapíše při objevení do úředních údajů věci Tribunálu",
+      z["meta"].get("predmet_rizeni") == model.PREDMET_ZNAMKA and z["meta"]["celex"]
+      and "predmet_rizeni" not in z_sd["meta"]
+      and "predmet_rizeni: ochranná známka EU" in analyza.hlavicka(z), str(z["meta"]))
+z = next(z for z in soud_sdeu.zaznamy_rozhodnuti(SPARQL_ROZH) if z["spz"] == "T-83/22")
+check("SDEU: předmět řízení doplní i pozdější dotaz na název nebo text",
+      adapter_sdeu.doplnit_existujici(z) and z["meta"].get("predmet_rizeni") == model.PREDMET_ZNAMKA
+      and z["nazev"] == "Selimfiber v. EUIPO - Qureshi (SPETRA)")
+z = next(z for z in soud_sdeu.zaznamy_rozhodnuti(SPARQL_ROZH) if z["spz"] == "T-83/22")
+adapter_sdeu.text(z)
+check("SDEU: … a stahování textu", z["meta"].get("predmet_rizeni") == model.PREDMET_ZNAMKA)
 
 
 def visi(metoda, url, data):
