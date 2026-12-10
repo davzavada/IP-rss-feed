@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T11:14:01Z",
+ "generated": "2026-12-10T14:25:13Z",
  "okno_od": "2026-11-01",
  "casopisy": [
   {
@@ -112,6 +112,16 @@
   }
  ],
  "polozky": [
+  {
+   "id": "IIC-10.1007/s40319-026-01804-8",
+   "casopis": "iic",
+   "nazev": "“Jimai 22” – Decision of the Supreme People’s Court of China 3 April 2026 – Case No. (2026) Zui Gao Fa Zhi Min Zhong No. 51",
+   "url": "https://doi.org/10.1007/s40319-026-01804-8",
+   "heslo": "Ochrana odrůd",
+   "shrnuti": "Nejvyšší lidový soud Číny rozhodl ve věci porušení práv k chráněné rostlinné odrůdě. Zabýval se otázkou, zda prodej neoprávněně vyprodukovaných osiv po skončení doby platnosti ochranné známky představuje porušení práv. Soud dospěl k závěru, že takové jednání je pokračováním protiprávního stavu a tvoří porušení odrůdových práv, přičemž při stanovisu náhrady škody je nutné zohlednit i zisky z prodeje a účelně vynaložené náklady na právní zastoupení a dokazování.",
+   "datum": "2026-12-09",
+   "first_seen": "2026-12-10T14:24:56Z"
+  },
   {
    "id": "IIC-10.1007/s40319-026-01806-6",
    "casopis": "iic",
@@ -863,26 +873,6 @@
    "first_seen": "2026-11-12T07:06:18Z"
   },
   {
-   "id": "CMLRev-COLA2026089",
-   "casopis": "cmlr",
-   "nazev": "Teleological interpretation of EU sanctions against the Russian Federation: Restrictive measures in public procurement under Opera Laboratori Fiorentini",
-   "url": "https://kluwerlawonline.com/JournalArticle/Common+Market+Law+Review/63.6%20[pre-publication]/COLA2026089",
-   "datum": "2026-11-10",
-   "first_seen": "2026-11-10T07:56:27Z",
-   "poznamka": "Shrnutí není k dispozici.",
-   "popis": "Teleological interpretation of EU sanctions against the Russian Federation: Restrictive measures in public procurement under Opera Laboratori Fiorentini\nCommon Market Law Review"
-  },
-  {
-   "id": "CMLRev-COLA2026090",
-   "casopis": "cmlr",
-   "nazev": "ERTA exclusivity and unity in the international representation of the European Union: Commission v Hungary (Cannabis) - Case C-271/23 Commission v Hungary EU:C:2026:45, Judgment of the Court of Justice (Grand Chamber) of 27 January 2026",
-   "url": "https://kluwerlawonline.com/JournalArticle/Common+Market+Law+Review/63.6%20[pre-publication]/COLA2026090",
-   "datum": "2026-11-10",
-   "first_seen": "2026-11-10T07:56:27Z",
-   "poznamka": "Shrnutí není k dispozici.",
-   "popis": "ERTA exclusivity and unity in the international representation of the European Union: Commission v Hungary (Cannabis) - Case C-271/23 Commission v Hungary EU:C:2026:45, Judgment of the Court of Justice (Grand Chamber) of 27 January 2026\nCommon Market Law Review"
-  },
-  {
    "id": "GRUR Int-10.1093/grurint/ikag110",
    "casopis": "grur-int",
    "nazev": "Is AI the End of the DMA As We Know It?",
@@ -914,6 +904,26 @@
    "shrnuti": "Článek zkoumá, zda lze evropské právo vydavatelů tiskovin zavedené směrnicí o jednotném digitálním trhu aplikovat na žurnalistiku vytvářenou pomocí umělé inteligence. Analýza ustanovení směrnice ukazuje, že rozhodující hranicí není lidské autorství, nýbrž celková kompozice publikace. Publikace tvořené převážně AI stojí mimo ochranu, avšak tvoří-li prvky AI menšinovou část, na ochranu dosáhnou, díky čemuž je toto právo méně antropocentricky omezené než tradiční autorské právo.",
    "datum": "2026-11-10",
    "first_seen": "2026-11-11T07:24:59Z"
+  },
+  {
+   "casopis": "cmlr",
+   "datum": "2026-11-10",
+   "first_seen": "2026-11-10T07:56:27Z",
+   "id": "CMLRev-COLA2026089",
+   "nazev": "Teleological interpretation of EU sanctions against the Russian Federation: Restrictive measures in public procurement under Opera Laboratori Fiorentini",
+   "popis": "Teleological interpretation of EU sanctions against the Russian Federation: Restrictive measures in public procurement under Opera Laboratori Fiorentini\nCommon Market Law Review",
+   "poznamka": "Shrnutí není k dispozici.",
+   "url": "https://kluwerlawonline.com/JournalArticle/Common+Market+Law+Review/63.6%20[pre-publication]/COLA2026089"
+  },
+  {
+   "casopis": "cmlr",
+   "datum": "2026-11-10",
+   "first_seen": "2026-11-10T07:56:27Z",
+   "id": "CMLRev-COLA2026090",
+   "nazev": "ERTA exclusivity and unity in the international representation of the European Union: Commission v Hungary (Cannabis) - Case C-271/23 Commission v Hungary EU:C:2026:45, Judgment of the Court of Justice (Grand Chamber) of 27 January 2026",
+   "popis": "ERTA exclusivity and unity in the international representation of the European Union: Commission v Hungary (Cannabis) - Case C-271/23 Commission v Hungary EU:C:2026:45, Judgment of the Court of Justice (Grand Chamber) of 27 January 2026\nCommon Market Law Review",
+   "poznamka": "Shrnutí není k dispozici.",
+   "url": "https://kluwerlawonline.com/JournalArticle/Common+Market+Law+Review/63.6%20[pre-publication]/COLA2026090"
   },
   {
    "autori": "Bohumil Dvořák",

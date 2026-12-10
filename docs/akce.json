@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T11:15:56+00:00",
+  "generated": "2026-12-10T14:25:53+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
@@ -7,7 +7,7 @@
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
       "pocet": 8,
-      "stazeno": "2026-12-09T11:14:07+00:00",
+      "stazeno": "2026-12-10T14:25:19+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -17,22 +17,22 @@
       "zkratka": "PF UK",
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
-      "pocet": 5,
-      "stazeno": "2026-12-09T11:14:11+00:00",
+      "pocet": 4,
+      "stazeno": "2026-12-10T14:25:24+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "fecc3dff6872524b"
+      "otisk": "995f084946810bd5"
     },
     "EPRAVO": {
       "nazev": "epravo.cz",
       "zkratka": "epravo",
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
-      "pocet": 8,
-      "stazeno": "2026-12-09T11:14:15+00:00",
+      "pocet": 7,
+      "stazeno": "2026-12-10T14:25:32+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "58d7278968a824ab"
+      "otisk": "09a3e4a4e28f87bd"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,9 +40,9 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 1,
-      "stazeno": "2026-12-08T10:54:56+00:00",
+      "stazeno": "2026-12-10T14:25:33+00:00",
       "cesta": "ai",
-      "chyba": "HTTPSConnectionPool(host='www.alai.cz', port=443): Max retries exceeded with url: /index.php?up (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.alai.cz', port=443) at 0x78d7ac2489b0>, 'Connection to www.alai.cz timed out. (connect timeout=60)'))",
+      "chyba": null,
       "otisk": "00d634d98cdd402a"
     },
     "UPV": {
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-09T11:15:17+00:00",
+      "stazeno": "2026-12-10T14:25:33+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -1905,7 +1905,7 @@
       "datum": "2026-12-11",
       "zacatek": "09:00",
       "konec": "12:00",
-      "nazev": "Variace dle smluvních podmínek FIDIC",
+      "nazev": "Variace dle smluvních podmínek FIDIC (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1922,7 +1922,7 @@
         "zavazky",
         "stavebni_zp"
       ],
-      "oblasti_klic": "26fae7d93fa0"
+      "oblasti_klic": "1a142ae01bd8"
     },
     {
       "id": "6c0cb9e845731b7ab848",
@@ -2022,7 +2022,7 @@
       "datum": "2026-12-16",
       "zacatek": "13:00",
       "konec": "15:00",
-      "nazev": "Kontrola NÚKIB 2027: co musíte mít skutečně hotové po skončení implementační lhůty",
+      "nazev": "Kontrola NÚKIB 2027: co musíte mít skutečně hotové po skončení implementační lhůty (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2038,7 +2038,31 @@
       "oblasti": [
         "it"
       ],
-      "oblasti_klic": "156059642433"
+      "oblasti_klic": "e962d6fcff4f"
+    },
+    {
+      "id": "a57fd37dabfe61634f78",
+      "poradatel": "CAK",
+      "datum": "2026-12-16",
+      "zacatek": "17:00",
+      "konec": "19:00",
+      "nazev": "Diskusní setkání na téma \"Budoucnost veřejnoprávních médií a spory o mediální zákon\"",
+      "misto": "Praha, Palác Dunaj",
+      "forma": "prezencne",
+      "lektori": [
+        "doc. Mgr. et Mgr. Marína Urbániková, Ph.D.",
+        "JUDr. PhDr. Pavel Uhl, Ph.D., Ph.D."
+      ],
+      "cena": "zdarma",
+      "anotace": "Diskusní setkání se zabývá budoucností veřejnoprávních médií, přípravou změn mediálního zákona, ústavností zrušení koncesionářských poplatků a modely jejich financování.",
+      "url": "https://www.cak.cz/akce/1397",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "osobnost_media",
+        "spravni",
+        "ustavni"
+      ],
+      "oblasti_klic": "260825339edb"
     },
     {
       "id": "09db632102d36da071d4",
@@ -2089,7 +2113,7 @@
       "datum": "2027-01-12",
       "zacatek": "13:00",
       "konec": "16:00",
-      "nazev": "AI pro vedení kanceláří: strategie, pravidla, návratnost",
+      "nazev": "AI pro vedení kanceláří: strategie, pravidla, návratnost (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2103,7 +2127,7 @@
         "misto"
       ],
       "oblasti": [],
-      "oblasti_klic": "1363a4ecd644"
+      "oblasti_klic": "6afee085d19d"
     },
     {
       "id": "4aebcd6444f579eb495c",
@@ -2111,7 +2135,7 @@
       "datum": "2027-01-14",
       "zacatek": "09:00",
       "konec": "12:00",
-      "nazev": "EU regulace a retail",
+      "nazev": "EU regulace a retail (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2129,7 +2153,7 @@
         "spravni",
         "spotrebitel"
       ],
-      "oblasti_klic": "d3d7de3bec6d"
+      "oblasti_klic": "860deb36402e"
     },
     {
       "id": "28dc84eb4a9315f8c700",
@@ -2157,31 +2181,54 @@
       "oblasti_klic": "12e5a4e67b26"
     },
     {
-      "id": "7b4f0b55b330cfbfcab1",
-      "poradatel": "PFUK",
-      "datum": "2027-04-15",
-      "zacatek": "",
-      "konec": "",
-      "nazev": "Výjezdní seminář z ústavního práva",
-      "misto": "Chata UK, Pec pod Sněžkou, Velká pláň 159",
-      "forma": "prezencne",
+      "id": "568581d5d35db9d98ea8",
+      "poradatel": "EPRAVO",
+      "datum": "2027-01-19",
+      "zacatek": "10:00",
+      "konec": "12:00",
+      "nazev": "AI Act v praxi: Jak zvládnout požadavky na AI gramotnost a transparentnost (online - živé vysílání)",
+      "misto": "online",
+      "forma": "online",
       "lektori": [
-        "Doc. JUDr. PhDr. Marek Antoš, Ph.D., LL.M.",
-        "Prof. JUDr. Jan Kysela, Ph.D., DSc.",
-        "Prof. JUDr. PhDr. Jan Wintr, Ph.D."
+        "JUDr. Jakub Klodwig, Ph.D.",
+        "Mgr. Karel Pelikán"
       ],
-      "cena": "zdarma",
-      "anotace": "Seminář je určen pro studenty všech ročníků Právnické fakulty UK se zájmem o ústavní právo, teorii práva, politologii či politickou a právní filosofii. Účastníci budou prezentovat své písemné práce na téma čtvrté moci.",
-      "url": "https://www.prf.cuni.cz/aktuality/prihlasovani-na-vyjezdni-seminar-z-ustavniho-prava-15-18-dubna-2027-v-peci-pod-snezkou",
-      "datum_do": "2027-04-18",
+      "cena": "2 975 Kč",
+      "anotace": "Praktický online seminář zaměřený na zvládnutí požadavků na AI gramotnost a transparentnost dle nařízení AI Act.",
+      "url": "https://www.epravo.cz/eshop/ai-act-v-praxi-jak-zvladnout-pozadavky-na-ai-gramotnost-a-transparentnost-online-zive-vysilani-19-1-2027-1652.html",
       "detail_pokusy": 2,
       "z_detailu": [
         "misto"
       ],
       "oblasti": [
-        "ustavni"
+        "it"
       ],
-      "oblasti_klic": "f1b573806ecd"
+      "oblasti_klic": "30d6e3fb7234"
+    },
+    {
+      "id": "2c892d6c78de8be6ae5e",
+      "poradatel": "PFUK",
+      "datum": "2027-06-24",
+      "zacatek": "",
+      "konec": "",
+      "nazev": "Právnická fakulta UK bude v roce 2027 hostit výroční konferenci Sport&EU",
+      "misto": "Právnická fakulta Univerzity Karlovy, Praha",
+      "forma": "prezencne",
+      "lektori": [
+        "JUDr. Kateřina Šimáčková, Ph.D.",
+        "JUDr. Jan Passer, Ph.D., LL.M.",
+        "Prof. Dr. Ulrich Haas"
+      ],
+      "cena": "",
+      "anotace": "Výroční konferenci Sport&EU pořádá Právnická fakulta UK.",
+      "url": "https://www.prf.cuni.cz/aktuality/pravnicka-fakulta-uk-bude-v-roce-2027-hostit-vyrocni-konferenci-sporteu",
+      "datum_do": "2027-06-25",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [],
+      "oblasti_klic": "8d1df6f42d6d"
     }
   ],
   "duplikaty": [],
