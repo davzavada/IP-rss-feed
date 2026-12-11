@@ -1,8 +1,27 @@
 {
- "generated": "2026-12-10T14:34:45Z",
+ "generated": "2026-12-11T15:22:00Z",
  "soud": "sdeu",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "sdeu:62025CC0805",
+   "spz": "C-805/25",
+   "ecli": "ECLI:EU:C:2026:1094",
+   "druh": "stanovisko GA",
+   "rejstrik": "C",
+   "datum": "2026-12-10",
+   "zverejneno": "2026-12-10",
+   "first_seen": "2026-12-11T15:22:00Z",
+   "nazev": "Steiermärkische Landesregierung",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CC0805",
+   "heslo": "Odchylka od zákazu vyrušování ptáků předcházející závažným škodám",
+   "shrnuti": "Generální advokátka navrhuje, aby Soudní dvůr EU rozhodl, že zákaz vyrušování ptáků podle směrnice o ochraně ptáků se uplatní na každé významné vyrušování, a to i v případě vedlejších dopadů na druhy nepůsobící škodu. Odchylka k předcházení závažným škodám na rybářství je přípustná pouze tehdy, pokud je doložena vysoká pravděpodobnost vzniku škody, neexistuje jiné uspokojivé řešení a dotčený druh přetrvává v příznivém stavu z hlediska ochrany nebo odchylka nebrání jeho dosažení.",
+   "oblasti": [
+    "spravni",
+    "zavazky"
+   ],
+   "procesni": false
+  },
   {
    "id": "sdeu:62025CJ0773",
    "spz": "C-773/25",
@@ -1004,6 +1023,44 @@
    "procesni": true
   },
   {
+   "id": "sdeu:62026CO0692",
+   "spz": "C-692/26",
+   "ecli": "ECLI:EU:C:2026:1076",
+   "druh": "usnesení",
+   "rejstrik": "C",
+   "datum": "2026-12-04",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-11T15:22:00Z",
+   "nazev": "Barranco Rodriguez a Barranco Schnitzler v. EUIPO",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62026CO0692",
+   "heslo": "Význam pro unijní právo u kasační stížnosti",
+   "shrnuti": "Soudní dvůr řešil, zda má být kasační stížnost proti rozhodnutí Tribunálu ve věci ochranných známek EU připuštěna k meritornímu projednání. Rozhodl, že stěžovatelé nedostatečně doložili, že věc vyvolává otázku významnou pro jednotu, konsistenci nebo vývoj unijního práva. Proto stěžovatelům nepřiznal právo na to, aby byla jejich kasační stížnost připuštěna k projednání.",
+   "oblasti": [
+    "prumyslova_prava",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "sdeu:62022CO0680",
+   "spz": "C-680/22",
+   "ecli": "ECLI:EU:C:2026:1075",
+   "druh": "usnesení",
+   "rejstrik": "C",
+   "datum": "2026-12-04",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-11T15:22:00Z",
+   "nazev": "DD v. FRA",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62022CO0680",
+   "heslo": "Určení výše nákladů řízení o odvolání",
+   "shrnuti": "Soudní dvůr EU rozhodoval o návrhu Evropské agentury pro základní práva na náhradu nákladů řízení vynaložených v souvislosti s odvoláním. Soud konstatoval, že mezi stranami existoval spor o náhradu nákladů, a proto shledal návrh přípustným. Následně stanovil celkovou výši účelně vynaložených nákladů na 10 780 eur s ohledem na složitost věci a rozsah odvedené práce.",
+   "oblasti": [
+    "civilni_proces",
+    "pracovni"
+   ],
+   "procesni": false
+  },
+  {
    "id": "sdeu:62026CO0447",
    "spz": "C-447/26",
    "ecli": "ECLI:EU:C:2026:1063",
@@ -1233,6 +1290,25 @@
    "procesni": false,
    "stav_shrnuti": "ceka_na_text",
    "poznamka": "Podáno 27. 11. 2026. Položené otázky zatím nejsou zveřejněné."
+  },
+  {
+   "id": "sdeu:62025CO0123",
+   "spz": "C-123/25",
+   "ecli": "ECLI:EU:C:2026:1057",
+   "druh": "usnesení",
+   "rejstrik": "C",
+   "datum": "2026-12-02",
+   "zverejneno": "2026-12-02",
+   "first_seen": "2026-12-11T15:22:00Z",
+   "nazev": "Manizo",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CO0123",
+   "heslo": "Odůvodnění vztahu předběžné otázky k unijnímu právu",
+   "shrnuti": "Soudní dvůr EU posuzoval žádost o rozhodnutí o předběžné otázce týkající se slučitelnosti španělského zákona o amnestii s unijním právem. Dospěl k závěru, že předkládající soud nedostatečně odůvodnil vztah mezi namítanými porušeními unijního práva a vnitrostátní úpravou. Proto byla žádost podle jednacího řádu prohlášena za zjevně nepřípustnou.",
+   "oblasti": [
+    "civilni_proces",
+    "spravni"
+   ],
+   "procesni": true
   },
   {
    "id": "sdeu:62025CO0501",
