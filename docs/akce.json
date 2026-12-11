@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-10T14:25:53+00:00",
+  "generated": "2026-12-11T15:04:39+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
       "zkratka": "ČAK",
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
-      "pocet": 8,
-      "stazeno": "2026-12-10T14:25:19+00:00",
+      "pocet": 5,
+      "stazeno": "2026-12-11T15:03:25+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -17,10 +17,10 @@
       "zkratka": "PF UK",
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
-      "pocet": 4,
-      "stazeno": "2026-12-10T14:25:24+00:00",
+      "pocet": 2,
+      "stazeno": "2026-12-11T15:03:27+00:00",
       "cesta": "ai",
-      "chyba": null,
+      "chyba": "výpis vrátil podezřele málo akcí – staré akce ponechány",
       "otisk": "995f084946810bd5"
     },
     "EPRAVO": {
@@ -28,11 +28,11 @@
       "zkratka": "epravo",
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
-      "pocet": 7,
-      "stazeno": "2026-12-10T14:25:32+00:00",
+      "pocet": 6,
+      "stazeno": "2026-12-11T15:04:13+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "09a3e4a4e28f87bd"
+      "otisk": "14e51c3b9d1ba101"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 1,
-      "stazeno": "2026-12-10T14:25:33+00:00",
+      "stazeno": "2026-12-11T15:04:14+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "00d634d98cdd402a"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-10T14:25:33+00:00",
+      "stazeno": "2026-12-11T15:04:14+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -102,34 +102,6 @@
       "detail_pokusy": 1,
       "oblasti": [],
       "oblasti_klic": "0081288c8db5"
-    },
-    {
-      "id": "d4857af12081075c4297",
-      "poradatel": "PFUK",
-      "datum": "2026-10-26",
-      "zacatek": "16:00",
-      "konec": "",
-      "nazev": "Proč ženy v Česku stále vydělávají méně než muži?",
-      "misto": "Právnická fakulta UK, nám. Curieových 7, Praha 1 (místnost č. 243)",
-      "forma": "prezencne",
-      "lektori": [
-        "Kateřina Šimáčková",
-        "Šárka Homfray",
-        "Radan Šafařík",
-        "Pavla Špondr Večl (Špondrová)",
-        "Eliška Hronová"
-      ],
-      "cena": "zdarma",
-      "anotace": "Setkání a diskuse na téma Gender Pay Gap se zaměří na rozdíly v odměňování žen a mužů, jejich právní souvislosti a praktické dopady.",
-      "url": "https://www.prf.cuni.cz/aktuality/proc-zeny-v-cesku-stale-vydelavaji-mene-nez-muzi",
-      "detail_pokusy": 2,
-      "z_detailu": [
-        "misto"
-      ],
-      "oblasti": [
-        "pracovni"
-      ],
-      "oblasti_klic": "35d8e18eef02"
     },
     {
       "id": "7353d1495170a8af8291",
@@ -1925,28 +1897,6 @@
       "oblasti_klic": "1a142ae01bd8"
     },
     {
-      "id": "6c0cb9e845731b7ab848",
-      "poradatel": "CAK",
-      "datum": "2026-12-15",
-      "zacatek": "09:00",
-      "konec": "16:00",
-      "nazev": "Překážka věci pravomocně rozhodnuté v soudní judikatuře",
-      "misto": "Brno, hybridní forma (prezenčně v Kleinově paláci / online v aplikaci Cisco Webex)",
-      "forma": "hybridne",
-      "lektori": [
-        "doc. JUDr. Petr Lavický, Ph.D.",
-        "JUDr. Bohumil Dvořák, Ph.D., LL.M."
-      ],
-      "cena": "1.050,- Kč včetně DPH",
-      "anotace": "Seminář nabízí důkladnou analýzu institutu právní moci a překážky věci pravomocně rozhodnuté v soudobé české judikatuře na podkladu množství rozhodnutí Nejvyššího či Ústavního soudu.",
-      "url": "https://www.cak.cz/akce/1328",
-      "oblasti": [
-        "civilni_proces"
-      ],
-      "oblasti_klic": "9b6b05cdc206",
-      "detail_pokusy": 2
-    },
-    {
       "id": "f97966821605a4f31e79",
       "poradatel": "CAK",
       "datum": "2026-12-15",
@@ -2022,7 +1972,7 @@
       "datum": "2026-12-16",
       "zacatek": "13:00",
       "konec": "15:00",
-      "nazev": "Kontrola NÚKIB 2027: co musíte mít skutečně hotové po skončení implementační lhůty (online - živé vysílání)",
+      "nazev": "Kontrola NÚKIB 2027: co musíte mít skutečně hotové po skončení implementační lhůty",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2036,9 +1986,10 @@
         "misto"
       ],
       "oblasti": [
-        "it"
+        "it",
+        "spravni"
       ],
-      "oblasti_klic": "e962d6fcff4f"
+      "oblasti_klic": "156059642433"
     },
     {
       "id": "a57fd37dabfe61634f78",
@@ -2113,7 +2064,7 @@
       "datum": "2027-01-12",
       "zacatek": "13:00",
       "konec": "16:00",
-      "nazev": "AI pro vedení kanceláří: strategie, pravidla, návratnost (online - živé vysílání)",
+      "nazev": "AI pro vedení kanceláří: strategie, pravidla, návratnost",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2127,7 +2078,7 @@
         "misto"
       ],
       "oblasti": [],
-      "oblasti_klic": "6afee085d19d"
+      "oblasti_klic": "1363a4ecd644"
     },
     {
       "id": "4aebcd6444f579eb495c",
@@ -2135,7 +2086,7 @@
       "datum": "2027-01-14",
       "zacatek": "09:00",
       "konec": "12:00",
-      "nazev": "EU regulace a retail (online - živé vysílání)",
+      "nazev": "EU regulace a retail",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2150,10 +2101,10 @@
         "misto"
       ],
       "oblasti": [
-        "spravni",
+        "it",
         "spotrebitel"
       ],
-      "oblasti_klic": "860deb36402e"
+      "oblasti_klic": "d3d7de3bec6d"
     },
     {
       "id": "28dc84eb4a9315f8c700",
@@ -2186,7 +2137,7 @@
       "datum": "2027-01-19",
       "zacatek": "10:00",
       "konec": "12:00",
-      "nazev": "AI Act v praxi: Jak zvládnout požadavky na AI gramotnost a transparentnost (online - živé vysílání)",
+      "nazev": "AI Act v praxi: Jak zvládnout požadavky na AI gramotnost a transparentnost",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2203,7 +2154,32 @@
       "oblasti": [
         "it"
       ],
-      "oblasti_klic": "30d6e3fb7234"
+      "oblasti_klic": "67310a8b6452"
+    },
+    {
+      "id": "232ed304842da04f2808",
+      "poradatel": "EPRAVO",
+      "datum": "2027-01-19",
+      "zacatek": "13:00",
+      "konec": "14:30",
+      "nazev": "Územní plánování z pohledu investora po velké novele",
+      "misto": "online",
+      "forma": "online",
+      "lektori": [
+        "Mgr. et Mgr. Michal Bouška"
+      ],
+      "cena": "2 975 Kč",
+      "anotace": "Seminář se zaměřuje na územní plánování z pohledu investora ve světle poslední velké novely stavebního zákona, a to včetně prověření možností využití pozemku, změn územního plánu, plánovacích smluv a ochrany práv investora.",
+      "url": "https://www.epravo.cz/eshop/uzemni-planovani-z-pohledu-investora-po-velke-novele-online-zive-vysilani-19-1-2027-1681.html",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [
+        "stavebni_zp",
+        "vecna_prava"
+      ],
+      "oblasti_klic": "1825651f07fe"
     },
     {
       "id": "2c892d6c78de8be6ae5e",
