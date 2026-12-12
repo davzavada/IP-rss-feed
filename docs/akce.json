@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T15:04:39+00:00",
+  "generated": "2026-12-12T14:45:39+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
@@ -7,7 +7,7 @@
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
       "pocet": 5,
-      "stazeno": "2026-12-11T15:03:25+00:00",
+      "stazeno": "2026-12-12T14:45:20+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -17,22 +17,22 @@
       "zkratka": "PF UK",
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
-      "pocet": 2,
-      "stazeno": "2026-12-11T15:03:27+00:00",
+      "pocet": 3,
+      "stazeno": "2026-12-12T14:45:23+00:00",
       "cesta": "ai",
-      "chyba": "výpis vrátil podezřele málo akcí – staré akce ponechány",
-      "otisk": "995f084946810bd5"
+      "chyba": null,
+      "otisk": "69b7e5a39540a666"
     },
     "EPRAVO": {
       "nazev": "epravo.cz",
       "zkratka": "epravo",
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
-      "pocet": 6,
-      "stazeno": "2026-12-11T15:04:13+00:00",
+      "pocet": 5,
+      "stazeno": "2026-12-12T14:45:28+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "14e51c3b9d1ba101"
+      "otisk": "737158379c10786e"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 1,
-      "stazeno": "2026-12-11T15:04:14+00:00",
+      "stazeno": "2026-12-12T14:45:29+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "00d634d98cdd402a"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-11T15:04:14+00:00",
+      "stazeno": "2026-12-12T14:45:30+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -102,47 +102,6 @@
       "detail_pokusy": 1,
       "oblasti": [],
       "oblasti_klic": "0081288c8db5"
-    },
-    {
-      "id": "7353d1495170a8af8291",
-      "poradatel": "PFUK",
-      "datum": "2026-10-27",
-      "zacatek": "",
-      "konec": "",
-      "nazev": "Odpovědnost členů statutárních orgánů při úpadku obchodní korporace",
-      "misto": "",
-      "forma": "prezencne",
-      "lektori": [
-        "Klára Tichá"
-      ],
-      "cena": "",
-      "anotace": "Seminář zaměřený na právní odpovědnost členů statutárních orgánů při úpadku firem.",
-      "url": "https://www.prf.cuni.cz/aktuality/odpovednost-clenu-statutarnich-organu-pri-upadku-obchodni-korporace",
-      "detail_pokusy": 2,
-      "oblasti": [
-        "korporace",
-        "insolvence"
-      ],
-      "oblasti_klic": "abe8c43fbcc2"
-    },
-    {
-      "id": "b390d311ffd8d569645c",
-      "poradatel": "UPV",
-      "datum": "2026-10-27",
-      "zacatek": "09:00",
-      "konec": "09:30",
-      "nazev": "Databáze Madrid Monitor",
-      "misto": "online",
-      "forma": "online",
-      "lektori": [],
-      "cena": "zdarma",
-      "anotace": "Vzdělávací akce zaměřená na práci s databází Madrid Monitor.",
-      "url": "https://upv.gov.cz/files/uploads/seminare2026/2710_dtb_madrid-monitor.pdf",
-      "detail_pokusy": 2,
-      "oblasti": [
-        "prumyslova_prava"
-      ],
-      "oblasti_klic": "4503568d8acc"
     },
     {
       "id": "8bbcbfcb920b8e376b46",
@@ -2081,6 +2040,29 @@
       "oblasti_klic": "1363a4ecd644"
     },
     {
+      "id": "6d2fc5962370a1710ae8",
+      "poradatel": "PFUK",
+      "datum": "2027-01-13",
+      "zacatek": "09:00",
+      "konec": "",
+      "nazev": "Konference: MOE Forum 2027: Městské společnosti a jejich správa",
+      "misto": "Právnická fakulta UK",
+      "forma": "prezencne",
+      "lektori": [],
+      "cena": "bezplatná",
+      "anotace": "Konference se zaměří na právní aspekty zakládání, fungování, správy a řízení obchodních společností s majetkovou účastí obcí. Diskuse se bude věnovat zejména nakládání s obecním majetkem, výkonu práv společníka, odpovědné správě městských společností a prolínání veřejného a soukromého práva.",
+      "url": "https://www.prf.cuni.cz/aktuality/konference-moe-forum-2027-mestske-spolecnosti-a-jejich-sprava",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [
+        "korporace",
+        "spravni"
+      ],
+      "oblasti_klic": "52d2185379be"
+    },
+    {
       "id": "4aebcd6444f579eb495c",
       "poradatel": "EPRAVO",
       "datum": "2027-01-14",
@@ -2182,29 +2164,27 @@
       "oblasti_klic": "1825651f07fe"
     },
     {
-      "id": "2c892d6c78de8be6ae5e",
+      "id": "192c09328684d3a66e63",
       "poradatel": "PFUK",
-      "datum": "2027-06-24",
-      "zacatek": "",
-      "konec": "",
-      "nazev": "Právnická fakulta UK bude v roce 2027 hostit výroční konferenci Sport&EU",
-      "misto": "Právnická fakulta Univerzity Karlovy, Praha",
-      "forma": "prezencne",
-      "lektori": [
-        "JUDr. Kateřina Šimáčková, Ph.D.",
-        "JUDr. Jan Passer, Ph.D., LL.M.",
-        "Prof. Dr. Ulrich Haas"
-      ],
+      "datum": "2027-01-29",
+      "zacatek": "09:00",
+      "konec": "13:00",
+      "nazev": "International Administrative Tribunals in a Pluralistic Legal Landscape: Jurisprudence, Accountability and Legitimacy",
+      "misto": "Právnická fakulta UK v seminární místnosti č. 38",
+      "forma": "hybridne",
+      "lektori": [],
       "cena": "",
-      "anotace": "Výroční konferenci Sport&EU pořádá Právnická fakulta UK.",
-      "url": "https://www.prf.cuni.cz/aktuality/pravnicka-fakulta-uk-bude-v-roce-2027-hostit-vyrocni-konferenci-sporteu",
-      "datum_do": "2027-06-25",
+      "anotace": "Mezinárodní kolokvium připomene 100. výročí založení Správního tribunálu Společnosti národů a zaměří se na vývoj mezinárodního správního soudnictví, judikaturu, odpovědnost a legitimitu působících tribunálů.",
+      "url": "https://www.prf.cuni.cz/aktuality/international-administrative-tribunals-a-pluralistic-legal-landscape-jurisprudence",
       "detail_pokusy": 2,
       "z_detailu": [
+        "forma",
         "misto"
       ],
-      "oblasti": [],
-      "oblasti_klic": "8d1df6f42d6d"
+      "oblasti": [
+        "spravni"
+      ],
+      "oblasti_klic": "58ade23b7e75"
     }
   ],
   "duplikaty": [],
