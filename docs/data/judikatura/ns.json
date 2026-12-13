@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T14:54:34Z",
+ "generated": "2026-12-13T13:35:23Z",
  "soud": "ns",
  "okno_od": "2026-11-01",
  "polozky": [
@@ -1800,6 +1800,25 @@
    "procesni": false
   },
   {
+   "id": "ns:deska:21cdo2953/2025",
+   "spz": "21 Cdo 2953/2025",
+   "druh": "rozsudek",
+   "senat": 21,
+   "rejstrik": "Cdo",
+   "datum": "2026-12-04",
+   "zverejneno": "2026-12-04",
+   "first_seen": "2026-12-13T13:35:23Z",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_21_Cdo_2953_2025.pdf",
+   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_21_Cdo_2953_2025.pdf",
+   "heslo": "Zdravotní nezpůsobilost k práci a vymezení výpovědi",
+   "shrnuti": "Žalobce se domáhal určení neplatnosti výpovědi z pracovního poměru dané žalovaným Hlavním městem Praha z důvodu dlouhodobé zdravotní nezpůsobilosti. Soud řešil otázku určitosti vymezení výpovědního důvodu a náležitostí znaleckého posuzování zdravotního stavu. Dovolací soud dospěl k závěru, že výpovědní důvod byl vymezen dostatečně, avšak znalecký posudek neposkytuje pro závěr o nezpůsobilosti řádnou oporu.",
+   "oblasti": [
+    "pracovni",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
    "id": "ns:F2D4171BA3F2F8C8C1258EC30052D747",
    "spz": "28 Cdo 2320/2026 - II.",
    "ecli": "ECLI:CZ:NS:2026:28.CDO.2320.2026.3",
@@ -2261,6 +2280,26 @@
     "vecna_prava",
     "rodina_dedictvi",
     "zavazky"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:deska:33cdo1510/2026",
+   "spz": "33 Cdo 1510/2026",
+   "druh": "rozsudek",
+   "senat": 33,
+   "rejstrik": "Cdo",
+   "datum": "2026-12-03",
+   "zverejneno": "2026-12-03",
+   "first_seen": "2026-12-13T13:35:23Z",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_33_Cdo_1510_2026.pdf",
+   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_33_Cdo_1510_2026.pdf",
+   "heslo": "Určení doby vrácení jistiny neplatného úvěru",
+   "shrnuti": "Žalobce COFIDIS se domáhal po žalovaném zaplacení dlužné částky ze smlouvy o spotřebitelském úvěru. Nejvyšší soud řešil otázku postupu při určení přiměřené doby pro vrácení jistiny z neplatné úvěrové smlouvy a dospěl k závěru, že žaloba na plnění se považuje za návrh na určení doby pro vrácení jistiny podle zákona o spotřebitelském úvěru, přičemž soud musí při stanovení splátek zohlednit zákonná kritéria a poměry spotřebitele.",
+   "oblasti": [
+    "spotrebitel",
+    "zavazky",
+    "civilni_proces"
    ],
    "procesni": false
   },
