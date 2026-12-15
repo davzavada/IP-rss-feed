@@ -1,8 +1,47 @@
 {
- "generated": "2026-12-01T16:15:36Z",
+ "generated": "2026-12-15T19:38:34Z",
  "soud": "ns",
  "okno_od": "2026-10-01",
  "polozky": [
+  {
+   "id": "ns:289FB6D6E1DB0724C1258ECE0052975D",
+   "spz": "6 Tdo 570/2026",
+   "ecli": "ECLI:CZ:NS:2026:6.TDO.570.2026.1",
+   "druh": "rozsudek",
+   "senat": 6,
+   "rejstrik": "Tdo",
+   "datum": "2026-10-08",
+   "zverejneno": "2026-12-15",
+   "first_seen": "2026-10-09T04:32:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/289FB6D6E1DB0724C1258ECE0052975D?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/38444D847A5D0A8DC1258ECE0052E7DF/$file/6%20Tdo%20570_2026.pdf?openElement",
+   "heslo": "Neoprávněné nakládání s odpady a trestní odpovědnost provozovatele skládky",
+   "shrnuti": "Nejvyšší soud projednal dovolání obviněného Michala Zábrodského a společnosti SVZ Centrum proti usnesení Krajského soudu v Praze, kterým bylo potvrzeno jejích odsouzení pro přečin neoprávněného nakládání s odpady. Soud dospěl k závěru, že v řízení nebyly spolehlivě prokázány rozhodné skutkové okolnosti týkající se podoby dovezeného odpadu a zavinění obviněných. Proto Nejvyšší soud zrušil napadená rozhodnutí a obviněné obžaloby zprostil, neboť skutek není trestným činem.",
+   "oblasti": [
+    "trestni",
+    "stavebni_zp"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:1D41F9AEBE6C5FC5C1258ECE0052976F",
+   "spz": "6 Tdo 797/2026",
+   "ecli": "ECLI:CZ:NS:2026:6.TDO.797.2026.1",
+   "druh": "rozsudek",
+   "senat": 6,
+   "rejstrik": "Tdo",
+   "datum": "2026-10-08",
+   "zverejneno": "2026-12-15",
+   "first_seen": "2026-10-09T04:32:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/1D41F9AEBE6C5FC5C1258ECE0052976F?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/223F9DF5D81BE945C1258ECE00531AD4/$file/6%20Tdo%20797_2026.pdf?openElement",
+   "heslo": "Nesoulad právní věty a právní kvalifikace krádeže",
+   "shrnuti": "Obviněný podal dovolání proti odsuzujícímu rozsudku odvolacího soudu, kterým byl uznán vinným mimo jiné přečinem krádeže. Nejvyšší soud shledal dovolání důvodným v části týkající se nesprávného označení zákonného ustanovení a odstavce u právní kvalifikace krádeže a trestu. Proto Nejvyšší soud částečně zrušil napadený rozsudek a sám ve věci rozhodl tak, že právní kvalifikaci a výrok o trestu správně podřadil pod příslušný odstavec trestního zákoníku.",
+   "oblasti": [
+    "trestni"
+   ],
+   "procesni": false
+  },
   {
    "id": "ns:036B7F3F17E78475C1258EBB0052BFAE",
    "spz": "6 Tz 23/2026",
@@ -7170,43 +7209,6 @@
     "civilni_proces"
    ],
    "procesni": true
-  },
-  {
-   "id": "ns:deska:6tdo797/2026",
-   "spz": "6 Tdo 797/2026",
-   "druh": "rozsudek",
-   "senat": 6,
-   "rejstrik": "Tdo",
-   "datum": "2026-10-08",
-   "zverejneno": "2026-10-08",
-   "first_seen": "2026-10-09T04:32:48Z",
-   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_trestni/Vyhlas._zneni_rozsudku_6_Tdo_797_2026.pdf",
-   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_trestni/Vyhlas._zneni_rozsudku_6_Tdo_797_2026.pdf",
-   "heslo": "Nesoulad právní věty a právní kvalifikace krádeže",
-   "shrnuti": "Obviněný podal dovolání proti odsuzujícímu rozsudku odvolacího soudu, kterým byl uznán vinným mimo jiné přečinem krádeže. Nejvyšší soud shledal dovolání důvodným v části týkající se nesprávného označení zákonného ustanovení a odstavce u právní kvalifikace krádeže a trestu. Proto Nejvyšší soud částečně zrušil napadený rozsudek a sám ve věci rozhodl tak, že právní kvalifikaci a výrok o trestu správně podřadil pod příslušný odstavec trestního zákoníku.",
-   "oblasti": [
-    "trestni"
-   ],
-   "procesni": false
-  },
-  {
-   "id": "ns:deska:6tdo570/2026",
-   "spz": "6 Tdo 570/2026",
-   "druh": "rozsudek",
-   "senat": 6,
-   "rejstrik": "Tdo",
-   "datum": "2026-10-08",
-   "zverejneno": "2026-10-08",
-   "first_seen": "2026-10-09T04:32:48Z",
-   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_trestni/Vyhlas._zneni_rozsudku_6_Tdo_570_2026.pdf",
-   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_trestni/Vyhlas._zneni_rozsudku_6_Tdo_570_2026.pdf",
-   "heslo": "Neoprávněné nakládání s odpady a trestní odpovědnost provozovatele skládky",
-   "shrnuti": "Nejvyšší soud projednal dovolání obviněného Michala Zábrodského a společnosti SVZ Centrum proti usnesení Krajského soudu v Praze, kterým bylo potvrzeno jejích odsouzení pro přečin neoprávněného nakládání s odpady. Soud dospěl k závěru, že v řízení nebyly spolehlivě prokázány rozhodné skutkové okolnosti týkající se podoby dovezeného odpadu a zavinění obviněných. Proto Nejvyšší soud zrušil napadená rozhodnutí a obviněné obžaloby zprostil, neboť skutek není trestným činem.",
-   "oblasti": [
-    "trestni",
-    "stavebni_zp"
-   ],
-   "procesni": false
   },
   {
    "id": "ns:EC05359E7336BC16C1258E8A003A46B3",

@@ -1,8 +1,66 @@
 {
- "generated": "2026-12-14T14:28:21Z",
+ "generated": "2026-12-15T19:38:34Z",
  "soud": "sdeu",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "sdeu:62024CJ0553",
+   "spz": "C-553/24",
+   "ecli": "ECLI:EU:C:2026:1121",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-15",
+   "zverejneno": "2026-12-15",
+   "first_seen": "2026-12-15T19:38:34Z",
+   "nazev": "Assemblée nationale v. Parlament a Rada",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62024CJ0553",
+   "heslo": "Zásada subsidiarity v řízení azylu a migrace",
+   "shrnuti": "Soudní dvůr EU řešil žalobu podanou francouzským Národním shromážděním na neplatnost nařízení o řízení azylu a migrace pro porušení zásady subsidiarity. Soudní dvůr rozhodl, že žaloba je částečně nepřípustná, neboť se zčásti týkala jiných zásad než subsidiarity, a v přípustné části ji zamítl jako neopodstatněnou, jelikož unijní normotvůrce řádně odůvodnil a prokázal, že cílů v oblasti azylu a migrace lze lépe dosáhnout na úrovni Unie.",
+   "oblasti": [
+    "spravni",
+    "civilni_proces",
+    "ustavni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62024CJ0337",
+   "spz": "C-337/24",
+   "ecli": "ECLI:EU:C:2026:1120",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-15",
+   "zverejneno": "2026-12-15",
+   "first_seen": "2026-12-15T19:38:34Z",
+   "nazev": "Dánsko v. Komise (Détroit de Fehmarn)",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62024CJ0337",
+   "heslo": "Poplatky za infrastrukturu nezakládají automaticky hospodářskou činnost",
+   "shrnuti": "Soudní dvůr EU řešil kasační opravný prostředek proti rozsudku Tribunálu, kterým byla potvrzena platnost rozhodnutí Komise kvalifikujícího financování stavby a provozu pevného spojení přes úžinu Fehmarn jako státní podporu. Soudní dvůr shledal, že se Tribunál dopustil nesprávného právního posouzení, když dovodil hospodářskou povahu provozu infrastruktury pouze ze skutečnosti, že přístup k ní je zpoplatněn, aniž řádně zkoumal celkový kontext projektu realizovaného ve veřejném zájmu. Rozsudek Tribunálu a napadené rozhodnutí Komise proto zrušil.",
+   "oblasti": [
+    "spravni",
+    "zavazky"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62023CJ0799",
+   "spz": "C-799/23",
+   "ecli": "ECLI:EU:C:2026:1119",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-15",
+   "zverejneno": "2026-12-15",
+   "first_seen": "2026-12-15T19:38:34Z",
+   "nazev": "Komise v. Slovensko (Discrimination ethnique dans l’éducation)",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62023CJ0799",
+   "heslo": "Diskriminace romských dětí v oblasti vzdělávání",
+   "shrnuti": "Evropská komise podala žalobu pro nesplnění povinnosti proti Slovensku kvůli nepřímému znevýhodňování romských dětí. Soudní dvůr EU částečně vyhověl a určil, že Slovensko porušilo unijní právo, když v důsledku nevhodné diagnostiky mentálního postižení umísťovalo nepřiměřený počet romských dětí do speciálních škol a tříd se zjednodušeným programem. Ve zbytku, zejména ohledně obecné segregace v běžném školství, byla žaloba zamítnuta.",
+   "oblasti": [
+    "spravni",
+    "socialni_cizinci"
+   ],
+   "procesni": false
+  },
   {
    "id": "sdeu:62026CN1114",
    "spz": "C-1114/26",
@@ -1144,6 +1202,25 @@
    "procesni": false,
    "stav_shrnuti": "ceka_na_text",
    "poznamka": "Čeká na zveřejnění textu rozhodnutí."
+  },
+  {
+   "id": "sdeu:62025CO0386",
+   "spz": "C-386/25",
+   "ecli": "ECLI:EU:C:2026:1082",
+   "druh": "usnesení",
+   "rejstrik": "C",
+   "datum": "2026-12-07",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-15T19:38:34Z",
+   "nazev": "Ministero della Difesa II (Obligation de vaccination des militaires II) ",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CO0386",
+   "heslo": "Povinné očkování vojáků nepředstavuje zakázanou diskriminaci",
+   "shrnuti": "Soudní dvůr EU rozhodl, že unijní pravidla o rovném zacházení v zaměstnání nebrání vnitrostátní právní úpravě, která ukládá povinné očkování proti covidu-19 příslušníkům ozbrojených sil jako podmínku výkonu povolání. Rozdílné zacházení mezi vojáky a civilními zaměstnanci je založeno na příslušnosti k profesní kategorii, která nespadá pod zákaz přímé diskriminace. Zpochybňování účinnosti očkování z hlediska veřejného zdraví pak nelze považovat za „přesvědčení“ ve smyslu směrnice 2000/78.",
+   "oblasti": [
+    "pracovni",
+    "spravni"
+   ],
+   "procesni": false
   },
   {
    "id": "sdeu:62026CN1090",
