@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T13:59:52+00:00",
+  "generated": "2026-12-15T19:33:12+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
@@ -7,7 +7,7 @@
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
       "pocet": 5,
-      "stazeno": "2026-12-14T13:59:41+00:00",
+      "stazeno": "2026-12-15T19:32:42+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -18,7 +18,7 @@
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
       "pocet": 3,
-      "stazeno": "2026-12-14T13:59:41+00:00",
+      "stazeno": "2026-12-15T19:32:43+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "69b7e5a39540a666"
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 5,
-      "stazeno": "2026-12-14T13:59:45+00:00",
+      "stazeno": "2026-12-15T19:32:53+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "7a21ca5a5a393ac7"
+      "otisk": "94a1973bdd5a7e70"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 1,
-      "stazeno": "2026-12-14T13:59:46+00:00",
+      "stazeno": "2026-12-15T19:32:54+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "00d634d98cdd402a"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-14T13:59:46+00:00",
+      "stazeno": "2026-12-15T19:32:55+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -102,36 +102,6 @@
       "detail_pokusy": 1,
       "oblasti": [],
       "oblasti_klic": "0081288c8db5"
-    },
-    {
-      "id": "00df13debafc19ec10fd",
-      "poradatel": "CAK",
-      "datum": "2026-10-30",
-      "zacatek": "09:30",
-      "konec": "16:30",
-      "nazev": "Mezinárodní kolokvium k 70. výročí Úmluvy CMR",
-      "misto": "Praha, Palác Dunaj",
-      "forma": "prezencne",
-      "lektori": [
-        "JUDr. Alice Kubová Bártková, M.E.S.",
-        "Vojtěch Hromíř",
-        "JUDr. Štěpán Liška",
-        "Prof. Dr. jur. Tobias Eckardt",
-        "Wojciech Marchwicki",
-        "Mgr. Martina Laipold",
-        "Ing. Martin Slečka",
-        "Ing. Markéta Remetančíková"
-      ],
-      "cena": "2.500,- Kč/osobu",
-      "anotace": "Mezinárodní kolokvium k 70. výročí Úmluvy CMR zaměřené na aktuální vývoj, aplikaci neomezené odpovědnosti dopravce a srovnání praxe v ČR, Německu, Polsku a na Slovensku.",
-      "url": "https://www.cak.cz/akce/1326",
-      "oblasti": [
-        "mps",
-        "zavazky",
-        "skoda"
-      ],
-      "oblasti_klic": "89c122d18b7c",
-      "detail_pokusy": 1
     },
     {
       "id": "3409552d57112ef13828",
@@ -1998,28 +1968,6 @@
       "detail_pokusy": 2
     },
     {
-      "id": "986e94e4686b2fa1874d",
-      "poradatel": "EPRAVO",
-      "datum": "2027-01-12",
-      "zacatek": "13:00",
-      "konec": "16:00",
-      "nazev": "AI pro vedení kanceláří: strategie, pravidla, návratnost",
-      "misto": "online",
-      "forma": "online",
-      "lektori": [
-        "Mgr. Miroslav Chochola, LL.M., MBA"
-      ],
-      "cena": "3 975 Kč",
-      "anotace": "Online živé vysílání zaměřené na strategii, pravidla a návratnost umělé inteligence při vedení kanceláří.",
-      "url": "https://www.epravo.cz/eshop/ai-pro-vedeni-kancelari-strategie-pravidla-navratnost-online-zive-vysilani-12-1-2027-1582.html",
-      "detail_pokusy": 2,
-      "z_detailu": [
-        "misto"
-      ],
-      "oblasti": [],
-      "oblasti_klic": "1363a4ecd644"
-    },
-    {
       "id": "6d2fc5962370a1710ae8",
       "poradatel": "PFUK",
       "datum": "2027-01-13",
@@ -2041,30 +1989,6 @@
         "spravni"
       ],
       "oblasti_klic": "52d2185379be"
-    },
-    {
-      "id": "cc2b552f91c01460c026",
-      "poradatel": "EPRAVO",
-      "datum": "2027-01-13",
-      "zacatek": "13:00",
-      "konec": "16:00",
-      "nazev": "ChatGPT od A do Z v právní praxi – novinky pro pokročilé",
-      "misto": "online",
-      "forma": "online",
-      "lektori": [
-        "Mgr. Miroslav Chochola, LL.M., MBA"
-      ],
-      "cena": "3 975 Kč",
-      "anotace": "Pokročilý kurz zaměřený na praktické využití nástroje ChatGPT v právní praxi.",
-      "url": "https://www.epravo.cz/eshop/chatgpt-od-a-do-z-v-pravni-praxi-novinky-pro-pokrocile-online-zive-vysilani-13-1-2027-1674.html",
-      "detail_pokusy": 2,
-      "z_detailu": [
-        "misto"
-      ],
-      "oblasti": [
-        "it"
-      ],
-      "oblasti_klic": "dd29be1e6311"
     },
     {
       "id": "4aebcd6444f579eb495c",
@@ -2141,6 +2065,55 @@
         "it"
       ],
       "oblasti_klic": "67310a8b6452"
+    },
+    {
+      "id": "232ed304842da04f2808",
+      "poradatel": "EPRAVO",
+      "datum": "2027-01-19",
+      "zacatek": "13:00",
+      "konec": "14:30",
+      "nazev": "Územní plánování z pohledu investora po velké novele",
+      "misto": "online",
+      "forma": "online",
+      "lektori": [
+        "Mgr. et Mgr. Michal Bouška"
+      ],
+      "cena": "2 975 Kč",
+      "anotace": "Seminář se zaměřuje na územní plánování z pohledu investora po velké novele stavebního zákona, včetně praktických otázek od prověření možností využití pozemku po ochranu práv investora. Rozebírá spolupráci s obcí, plánovací smlouvy, územní studie i rizika změn regulace a stavebních uzávěr.",
+      "url": "https://www.epravo.cz/eshop/uzemni-planovani-z-pohledu-investora-po-velke-novele-online-zive-vysilani-19-1-2027-1681.html",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [
+        "stavebni_zp",
+        "vecna_prava"
+      ],
+      "oblasti_klic": "f661fccff7c3"
+    },
+    {
+      "id": "1693abd49c1f3200ada6",
+      "poradatel": "EPRAVO",
+      "datum": "2027-01-20",
+      "zacatek": "09:00",
+      "konec": "11:00",
+      "nazev": "Problematické instituty ZZVZ",
+      "misto": "online",
+      "forma": "online",
+      "lektori": [
+        "JUDr. Martin Lehocký, LL.M."
+      ],
+      "cena": "2 975 Kč",
+      "anotace": "Seminář se zaměřuje na problematické instituty zákona o zadávání veřejných zakázek, jako je definice veřejné zakázky na praxi, limity komunikace s dodavateli, počítání lhůt, vyloučení účastníka, meze objasnění nabídky a změny závazku ze smlouvy. Zmíněna bude i novela ZZVZ s účinností od 1. 1. 2027.",
+      "url": "https://www.epravo.cz/eshop/problematicke-instituty-zzvz-online-zive-vysilani-20-1-2027-1680.html",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [
+        "verejne_zakazky"
+      ],
+      "oblasti_klic": "d4f8abee950a"
     },
     {
       "id": "192c09328684d3a66e63",

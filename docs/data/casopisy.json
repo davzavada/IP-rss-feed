@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T13:59:33Z",
+ "generated": "2026-12-15T19:32:06Z",
  "okno_od": "2026-11-01",
  "casopisy": [
   {
@@ -112,6 +112,27 @@
   }
  ],
  "polozky": [
+  {
+   "id": "Duševní vlastnictví-04-2026",
+   "casopis": "dv",
+   "nazev": "Duševní vlastnictví 04/2026",
+   "url": "https://upv.gov.cz/files/uploads/PDF_Dokumenty/dusevni_vlastnictvi/elektronicka_verze_2026/casopis2026-04.pdf",
+   "heslo": "duševní vlastnictví",
+   "shrnuti": "Toto číslo odborného časopisu přináší články zaměřené na nekalou soutěž a reklamu v ukrajinském právu, autorskoprávní ochranu gameplaye a herních mechanik v ČR a USA, možnosti uplatnění IP mediace v českém prostředí a právní podmínky využívání zeměpisných označení v gastronomickém cestovním ruchu. Dále obsahuje přehledy rozhodnutí Soudního dvora EU a stížnostních senátů Evropského patentového úřadu, aktuální zprávy z oboru a vzpomínku na prof. JUDr. Petra Hajna, DrSc.",
+   "datum": "2026-12-15",
+   "first_seen": "2026-12-15T19:31:34Z"
+  },
+  {
+   "id": "IJLIT-10.1093/ijlit/eaag021",
+   "casopis": "ijlit",
+   "nazev": "Users: how big tech took control and how to fight back",
+   "url": "https://doi.org/10.1093/ijlit/eaag021",
+   "autori": "Ellie Colegate",
+   "heslo": "Regulace Big Tech",
+   "shrnuti": "Recenzovaná publikace zkoumá vliv velkých technologických společností na uživatele a způsoby, jakým získaly dominantní postavení na trhu. Kniha zároveň nabízí strategické odpovědi a návody, jak proti tomuto vlivu efektivně bojovat.",
+   "datum": "2026-12-15",
+   "first_seen": "2026-12-15T19:31:34Z"
+  },
   {
    "id": "GRUR Int-10.1093/grurint/ikag117",
    "casopis": "grur-int",
@@ -586,17 +607,6 @@
    "first_seen": "2026-12-01T16:00:31Z"
   },
   {
-   "id": "IJLIT-10.1093/ijlit/eaag020",
-   "casopis": "ijlit",
-   "nazev": "Robotics, AI, and criminal law: Crimes against robots",
-   "url": "https://doi.org/10.1093/ijlit/eaag020",
-   "autori": "Janko Munjić",
-   "heslo": "Trestní právo a roboti",
-   "shrnuti": "Článek zkoumá průnik robotiky, umělé inteligence a trestního práva, přičemž se zaměřuje na problematiku trestných činů spáchaných proti robotům. Kniha otevírá nové teoretické otázky právní ochrany autonomních systémů v moderní společnosti.",
-   "datum": "2026-11-30",
-   "first_seen": "2026-11-30T08:09:21Z"
-  },
-  {
    "id": "JIPLP-10.1093/jiplp/jpag102",
    "casopis": "jiplp",
    "nazev": "Protection and token costs in genAI-assisted micro-dramas",
@@ -628,6 +638,17 @@
    "shrnuti": "Článek zkoumá, jak současné právo duševního vlastnictví selhává v kontextu ekologické krize a ochrany původního kulturního dědictví. Navrhuje nový rámec tzv. spravedlivé správy (stewardship) založený na filosofii odpovědnosti Hanse Jonase, který podmiňuje kontrolu nad technologiemi a dědictvím jejich společenskými dopady a odpovědností. Závěry ukazují, že stávající mezinárodní a evropské právo nabízí jen částečné nástroje, a proto je nutné zavést nová legislativní, finanční a smluvní opatření.",
    "datum": "2026-11-30",
    "first_seen": "2026-12-01T16:00:31Z"
+  },
+  {
+   "id": "IJLIT-10.1093/ijlit/eaag020",
+   "casopis": "ijlit",
+   "nazev": "Robotics, AI, and criminal law: Crimes against robots",
+   "url": "https://doi.org/10.1093/ijlit/eaag020",
+   "autori": "Janko Munjić",
+   "heslo": "Trestní právo a roboti",
+   "shrnuti": "Článek zkoumá průnik robotiky, umělé inteligence a trestního práva, přičemž se zaměřuje na problematiku trestných činů spáchaných proti robotům. Kniha otevírá nové teoretické otázky právní ochrany autonomních systémů v moderní společnosti.",
+   "datum": "2026-11-30",
+   "first_seen": "2026-11-30T08:09:21Z"
   },
   {
    "id": "JIPITEC-https://www.jipitec.eu/jipitec/article/view/480",
