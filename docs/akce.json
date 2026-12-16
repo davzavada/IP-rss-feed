@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-15T19:33:12+00:00",
+  "generated": "2026-12-16T11:45:22+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
       "zkratka": "ČAK",
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
-      "pocet": 5,
-      "stazeno": "2026-12-15T19:32:42+00:00",
+      "pocet": 4,
+      "stazeno": "2026-12-16T11:44:59+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -17,22 +17,22 @@
       "zkratka": "PF UK",
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
-      "pocet": 3,
-      "stazeno": "2026-12-15T19:32:43+00:00",
+      "pocet": 4,
+      "stazeno": "2026-12-16T11:45:05+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "69b7e5a39540a666"
+      "otisk": "3eca147729f90889"
     },
     "EPRAVO": {
       "nazev": "epravo.cz",
       "zkratka": "epravo",
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
-      "pocet": 5,
-      "stazeno": "2026-12-15T19:32:53+00:00",
+      "pocet": 6,
+      "stazeno": "2026-12-16T11:45:10+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "94a1973bdd5a7e70"
+      "otisk": "c51addcbd387a697"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 1,
-      "stazeno": "2026-12-15T19:32:54+00:00",
+      "stazeno": "2026-12-16T11:45:11+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "00d634d98cdd402a"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-15T19:32:55+00:00",
+      "stazeno": "2026-12-16T11:45:11+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -1996,7 +1996,7 @@
       "datum": "2027-01-14",
       "zacatek": "09:00",
       "konec": "12:00",
-      "nazev": "EU regulace a retail",
+      "nazev": "EU regulace a retail (online - živé vysílání) - 14.1.2027",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2011,10 +2011,10 @@
         "misto"
       ],
       "oblasti": [
-        "it",
+        "spravni",
         "spotrebitel"
       ],
-      "oblasti_klic": "d3d7de3bec6d"
+      "oblasti_klic": "0d7d9e431bd6"
     },
     {
       "id": "28dc84eb4a9315f8c700",
@@ -2047,7 +2047,7 @@
       "datum": "2027-01-19",
       "zacatek": "10:00",
       "konec": "12:00",
-      "nazev": "AI Act v praxi: Jak zvládnout požadavky na AI gramotnost a transparentnost",
+      "nazev": "AI Act v praxi: Jak zvládnout požadavky na AI gramotnost a transparentnost (online - živé vysílání) - 19.1.2027",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2064,7 +2064,7 @@
       "oblasti": [
         "it"
       ],
-      "oblasti_klic": "67310a8b6452"
+      "oblasti_klic": "ac7940850e23"
     },
     {
       "id": "232ed304842da04f2808",
@@ -2072,7 +2072,7 @@
       "datum": "2027-01-19",
       "zacatek": "13:00",
       "konec": "14:30",
-      "nazev": "Územní plánování z pohledu investora po velké novele",
+      "nazev": "Územní plánování z pohledu investora po velké novele (online - živé vysílání) - 19.1.2027",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2089,7 +2089,7 @@
         "stavebni_zp",
         "vecna_prava"
       ],
-      "oblasti_klic": "f661fccff7c3"
+      "oblasti_klic": "220a176be851"
     },
     {
       "id": "1693abd49c1f3200ada6",
@@ -2097,7 +2097,7 @@
       "datum": "2027-01-20",
       "zacatek": "09:00",
       "konec": "11:00",
-      "nazev": "Problematické instituty ZZVZ",
+      "nazev": "Problematické instituty ZZVZ (online - živé vysílání) - 20.1.2027",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2113,7 +2113,33 @@
       "oblasti": [
         "verejne_zakazky"
       ],
-      "oblasti_klic": "d4f8abee950a"
+      "oblasti_klic": "d2739d8b4a51"
+    },
+    {
+      "id": "20aae09d1bae9236f4ec",
+      "poradatel": "EPRAVO",
+      "datum": "2027-01-21",
+      "zacatek": "10:00",
+      "konec": "12:00",
+      "nazev": "PPP pro municipality aneb dotace nejsou jediná cesta, jak maximalizovat finanční páku investičních peněz obcí a krajů (online - živé vysílání) - 21.1.2027",
+      "misto": "online",
+      "forma": "online",
+      "lektori": [
+        "Mgr. Jan Měkota",
+        "JUDr. Martin Flaškár"
+      ],
+      "cena": "2 975 Kč",
+      "anotace": "Seminář představuje PPP projekty jako praktický způsob, jak mobilizovat soukromý kapitál a know-how pro investice obcí a krajů mimo dotační financování. Ukazuje využitelné modely v komunální praxi a způsob, jak předem ošetřit právní, ekonomická a technická rizika.",
+      "url": "https://www.epravo.cz/eshop/ppp-pro-municipality-aneb-dotace-nejsou-jedina-cesta-jak-maximalizovat-financni-paku-investicnich-penez-obci-a-kraju-online-zive-vysilani-21-1-2027-1643.html",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [
+        "verejne_zakazky",
+        "spravni"
+      ],
+      "oblasti_klic": "ca8ddaa5b887"
     },
     {
       "id": "192c09328684d3a66e63",
@@ -2137,6 +2163,33 @@
         "spravni"
       ],
       "oblasti_klic": "58ade23b7e75"
+    },
+    {
+      "id": "7b4f0b55b330cfbfcab1",
+      "poradatel": "PFUK",
+      "datum": "2027-04-15",
+      "zacatek": "",
+      "konec": "",
+      "nazev": "Výjezdní seminář z ústavního práva",
+      "misto": "Chata UK, Pec pod Sněžkou, Velká pláň 159",
+      "forma": "prezencne",
+      "lektori": [
+        "Doc. JUDr. PhDr. Marek Antoš, Ph.D., LL.M.",
+        "Prof. JUDr. Jan Kysela, Ph.D., DSc.",
+        "Prof. JUDr. PhDr. Jan Wintr, Ph.D."
+      ],
+      "cena": "zdarma",
+      "anotace": "Výjezdní seminář z ústavního práva konaný v Peci pod Sněžkou.",
+      "url": "https://www.prf.cuni.cz/aktuality/prihlasovani-na-vyjezdni-seminar-z-ustavniho-prava-15-18-dubna-2027-v-peci-pod-snezkou",
+      "datum_do": "2027-04-18",
+      "detail_pokusy": 2,
+      "z_detailu": [
+        "misto"
+      ],
+      "oblasti": [
+        "ustavni"
+      ],
+      "oblasti_klic": "b436373aedec"
     }
   ],
   "duplikaty": [],
