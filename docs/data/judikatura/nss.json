@@ -1,8 +1,134 @@
 {
- "generated": "2026-12-15T19:38:34Z",
+ "generated": "2026-12-16T11:47:56Z",
  "soud": "nss",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "nss:788522",
+   "spz": "2 As 273/2025-60",
+   "ecli": "ECLI:CZ:NSS:2026:2.As.273.2025.60",
+   "druh": "rozsudek",
+   "senat": 2,
+   "rejstrik": "As",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/788522",
+   "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/788522",
+   "soudce": "Jaromír Klepš",
+   "heslo": "Přístavba vyžaduje legální hlavní stavbu pro výjimku",
+   "shrnuti": "Žalobce se kasační stížností domáhal zrušení rozsudku krajského soudu, který zamítl jeho žalobu proti rozhodnutí žalovaného o nařízení odstranění přístaveb chaty. Nejvyšší správní soud řešil otázku, zda přístavby k nelegální hlavní stavbě mohou podléhat výjimce z povolovacího režimu podle stavebního zákona. Soud dospěl k závěru, že výjimku nelze aplikovat, pokud na pozemku neexistuje legální hlavní stavba, jejíž by přístavby tvořily příslušenství.",
+   "oblasti": [
+    "stavebni_zp",
+    "vecna_prava"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "nss:788521",
+   "spz": "8 As 123/2025-89",
+   "ecli": "ECLI:CZ:NSS:2026:8.As.123.2025.89",
+   "druh": "usnesení",
+   "senat": 8,
+   "rejstrik": "As",
+   "datum": "2026-12-15",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/788521",
+   "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/788521",
+   "soudce": "Petr Mikeš",
+   "heslo": "Ministr je pasivně legitimován v rozkladu",
+   "shrnuti": "AB audit podala kasační stížnost proti rozsudku Městského soudu v Praze v řízení s ministrem spravedlnosti ohledně pasivní legitimace v žalobě proti rozhodnutí o rozkladu. Rozšířený senát Nejvyššího správního soudu řešil, zda je v žalobě proti rozhodnutí o rozkladu vydaném ministrem či vedoucím jiného ústředního správního úřadu pasivně legitimován tento představitel, nebo příslušné ministerstvo či úřad. Rozhodl, že pasivně procesně legitimován je přímo ministr nebo vedoucí příslušného ústředního správního úřadu.",
+   "oblasti": [
+    "spravni",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "nss:788520",
+   "spz": "21 As 85/2026-72",
+   "ecli": "ECLI:CZ:NSS:2026:21.As.85.2026.72",
+   "druh": "rozsudek",
+   "senat": 21,
+   "rejstrik": "As",
+   "datum": "2026-12-15",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/788520",
+   "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/788520",
+   "soudce": "Faisal Husseini",
+   "heslo": "Vnitřní drážní předpisy jako bezpečnostní normy",
+   "shrnuti": "Správa železnic se soudila s Úřadem pro ochranu hospodářské soutěže (který převzal působnost Úřadu pro přístup k dopravní infrastruktuře) ohledně přezkumu prohlášení o dráze, přičemž vedlejšími účastníky byly České dráhy, KŽC Doprava a PKP CARGO INTERNATIONAL. Soud řešil otázku, zda vnitřní předpisy Správy železnic upravující provozování dráhy lze podřadit pod vnitrostátní bezpečnostní předpisy ve smyslu směrnice o bezpečnosti železnic a zda na ně dopadá povinnost konzultace s dopravci. Nejvyšší správní soud potvrdil, že tyto předpisy mohou za splnění zákonných podmínek představovat vnitrostátní bezpečnostní předpisy, u nichž se lze dovolávat přímého účinku směrnice.",
+   "oblasti": [
+    "spravni",
+    "dane"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "nss:788519",
+   "spz": "6 Afs 167/2026-53",
+   "ecli": "ECLI:CZ:NSS:2026:6.Afs.167.2026.53",
+   "druh": "rozsudek",
+   "senat": 6,
+   "rejstrik": "Afs",
+   "datum": "2026-12-11",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/788519",
+   "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/788519",
+   "soudce": "Veronika Juřičková",
+   "heslo": "Nárok na odpočet DPH vyžaduje prokázání přijetí plnění",
+   "shrnuti": "Žalobce se domáhal zrušení rozhodnutí Odvolacího finančního ředitelství, kterým byly zamítnuty jeho odvolání proti dodatečným platebním výměrům na DPH. Nejvyšší správní soud řešil otázku, zda žalobce unesl důkazní břemeno ohledně faktického přijetí sporných zdanitelných plnění. Soud dospěl k závěru, že pouhá realizace plnění na výstupu či formální daňové doklady nestačí k prokázání nároku na odpočet, nebylo-li prokázáno faktické přijetí plnění od dodavatele.",
+   "oblasti": [
+    "dane",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "nss:788518",
+   "spz": "21 As 151/2026-35",
+   "ecli": "ECLI:CZ:NSS:2026:21.As.151.2026.35",
+   "druh": "usnesení",
+   "senat": 21,
+   "rejstrik": "As",
+   "datum": "2026-12-10",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/788518",
+   "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/788518",
+   "soudce": "Radovan Havelec",
+   "heslo": "Námitka podjatosti soudu při postoupení věci",
+   "shrnuti": "Žalobkyně podala kasační stížnost proti usnesení krajského soudu o postoupení věci místně příslušnému soudu, přičemž namítala systémovou podjatost soudců v daném regionu. Nejvyšší správní soud řešil, zda lze v takové kasační stížnosti úspěšně namítat podjatost soudu namísto místní příslušnosti. Soud rozhodl, že kasační stížnost je nepřípustná, neboť směřuje proti jiným důvodům, než stanoví zákon, přičemž otázka podjatosti nemůže ovlivnit posouzení zákonnosti postoupení věci podle místní příslušnosti.",
+   "oblasti": [
+    "civilni_proces",
+    "spravni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "nss:788517",
+   "spz": "21 Afs 187/2026-25",
+   "ecli": "ECLI:CZ:NSS:2026:21.Afs.187.2026.25",
+   "druh": "usnesení",
+   "senat": 21,
+   "rejstrik": "Afs",
+   "datum": "2026-12-10",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/788517",
+   "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/788517",
+   "soudce": "Tomáš Rychlý",
+   "heslo": "Zastavení řízení o kasační stížnosti pro nezaplacení soudního poplatku",
+   "shrnuti": "Žalobce Trivanger Plus v likvidaci podal kasační stížnost proti rozsudku Městského soudu v Praze ve věci daně z přidané hodnoty, aniž uhradil soudní poplatek. Nejvyšší správní soud řešil otázku splnění poplatkové povinnosti a protože stěžovatel poplatek nezaplatil ani na výzvu, řízení o kasační stížnosti zastavil.",
+   "oblasti": [
+    "dane",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
   {
    "id": "nss:788510",
    "spz": "7 Afs 56/2026-43",

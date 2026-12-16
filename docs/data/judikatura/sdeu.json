@@ -1,8 +1,257 @@
 {
- "generated": "2026-12-15T19:38:34Z",
+ "generated": "2026-12-16T11:47:56Z",
  "soud": "sdeu",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "sdeu:62026TJ0301",
+   "spz": "T-301/26",
+   "ecli": "ECLI:EU:T:2026:869",
+   "druh": "rozsudek",
+   "rejstrik": "T",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "nazev": "Naturelle Cosméticos v. EUIPO - International Trademarks (Naturelle cosméticos)",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62026TJ0301",
+   "znamka": true,
+   "heslo": "Nezbytnost vysoké podobnosti při nízké rozlišovací schopnosti",
+   "shrnuti": "Tribunál posuzoval, zda existuje pravděpodobnost záměny mezi starší slovní ochrannou známkou a přihlašovanou obrazovou ochrannou známkou. Dospěl k závěru, že vzhledem k nízké rozlišovací schopnosti starší známky a shodě pouze v prvcích s nízkou rozlišovací schopností nelze bez vysokého stupně podobnosti dovodit riziko záměny. Proto rozhodnutí odvolacího senátu EUIPO zrušil.",
+   "oblasti": [
+    "prumyslova_prava"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62026TJ0175",
+   "spz": "T-175/26",
+   "ecli": "ECLI:EU:T:2026:870",
+   "druh": "rozsudek",
+   "rejstrik": "T",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "nazev": "Abanca Corporación Bancaria v. EUIPO - Aban (ABAN)",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62026TJ0175",
+   "znamka": true,
+   "heslo": "Záměna ochranných známek a dobré jméno",
+   "shrnuti": "Tribunál posuzoval žalobu proti rozhodnutí Odvolacího senátu Úřadu Evropské unie pro duševní vlastnictví (EUIPO) týkající se zápisu slovní ochranné známky EU. Dospěl k závěru, že mezi starší ochrannou známkou Abanca Corporación Bancaria a napadenou známkou Aban neexistuje pravděpodobnost záměny ani nebezpečí nekalého těžení z dobrého jména. Žalobu proto v celém rozsahu zamítl.",
+   "oblasti": [
+    "prumyslova_prava",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025TJ0891",
+   "spz": "T-891/25",
+   "ecli": "ECLI:EU:T:2026:873",
+   "druh": "rozsudek",
+   "rejstrik": "T",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "nazev": "Sumol + Compal Marcas v. EUIPO - Customdrinks (B-Lemon)",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025TJ0891",
+   "znamka": true,
+   "heslo": "Záměna ochranných známek vylučuje opomenutí celkového dojmu",
+   "shrnuti": "Tribunál posuzoval, zda existuje pravděpodobnost záměny mezi přihlašovanou obrazovou ochrannou známkou EU obsahující slovní prvek lemon a staršími ochrannými známkami. Dospěl k závěru, že Úřad pro duševní vlastnictví nesprávně posoudil celkový dojem a slabou rozlišovací schopnost prvků, aniž dostatečně zohlednil jejich vizuální, fonetickou a koncepční podobnost. Proto rozhodnutí odvolacího senátu zrušil.",
+   "oblasti": [
+    "prumyslova_prava"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025TJ0851",
+   "spz": "T-851/25",
+   "ecli": "ECLI:EU:T:2026:864",
+   "druh": "rozsudek",
+   "rejstrik": "T",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "nazev": "Roenes",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025TJ0851",
+   "heslo": "Převod pronajatého nemovitého majetku jako převod univerzality",
+   "shrnuti": "Soudní dvůr EU rozhodl, že pravidlo o nepřítomnosti dodání při převodu univerzality majetku podle směrnice o DPH se vztahuje i na převod nemovitosti pronajaté osvobozeným způsobem, přičemž úmysl prodejce pronajmout nemovitost pouze za účelem usnadnění jejího prodeje nebrání použití tohoto režimu, pokud převáděný soubor prvků umožňuje pokračování v ekonomické činnosti.",
+   "oblasti": [
+    "dane",
+    "vecna_prava",
+    "zavazky"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025TJ0838",
+   "spz": "T-838/25",
+   "ecli": "ECLI:EU:T:2026:861",
+   "druh": "rozsudek",
+   "rejstrik": "T",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "nazev": "Decibel - RF Living DZZD v. Parlament",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025TJ0838",
+   "heslo": "Zadavatel může odmítnout nabídku pro neúplnou kalkulaci",
+   "shrnuti": "Žalobce napadl rozhodnutí Parlamentu, kterým byla jeho nabídka v zadávacím řízení odmítnuta jako anomálně nízká a nevyhovující technickým požadavkům. Tribunál konstatoval, že zadavatel řádně odůvodnil své závěry ohledně nepřiměřeně nízkých cen a neporušil zásadu rovného zacházení ani zásadu řádné správy. Žaloba byla v celém rozsahu zamítnuta.",
+   "oblasti": [
+    "verejne_zakazky",
+    "spravni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025TJ0766",
+   "spz": "T-766/25",
+   "ecli": "ECLI:EU:T:2026:867",
+   "druh": "rozsudek",
+   "rejstrik": "T",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "nazev": "NR v. Komise",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025TJ0766",
+   "heslo": "Neobnovení smlouvy smluvního zaměstnance v zájmu služby",
+   "shrnuti": "Soudní dvůr (Tribunál) řešil žalobu na neplatnost rozhodnutí Evropské komise o neobnovení smlouvy smluvního zaměstnance a na náhradu nemajetkové újmy. Tribunál dospěl k závěru, že napadené rozhodnutí netrpí zjevnou nesprávností posouzení ani zneužitím pravomoci, a žalobu v celém rozsahu zamítl.",
+   "oblasti": [
+    "pracovni",
+    "spravni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025TJ0702",
+   "spz": "T-702/25",
+   "ecli": "ECLI:EU:T:2026:868",
+   "druh": "rozsudek",
+   "rejstrik": "T",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "nazev": "Metsä Board Sverige",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025TJ0702",
+   "heslo": "Pojem instalace v systému obchodování s emisemi",
+   "shrnuti": "Soudní dvůr EU rozhodoval o tom, zda továrna na výrobu buničiny a továrna na výrobu kartonu umístěné na stejném místě a patřící propojeným společnostem tvoří jedinou \"instalaci\" ve smyslu směrnice 2003/87/ES. Dospěl k závěru, že tyto závody netvoří jednotnou technickou jednotku, pokud nejsou podrobeny jedinému kontrole ze strany téhož provozovatele a nejsou technicky integrovány.",
+   "oblasti": [
+    "spravni",
+    "zavazky"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025TJ0584",
+   "spz": "T-584/25",
+   "ecli": "ECLI:EU:T:2026:872",
+   "druh": "rozsudek",
+   "rejstrik": "T",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "nazev": "Khoury a Khoury v. Rada",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025TJ0584",
+   "heslo": "Sankce za podporu režimu vyžadují podklad",
+   "shrnuti": "Tribunal řešil žalobu na zrušení rozhodnutí o uplatnění omezujících opatření vůči osobám obviněným z finanční podpory syrského režimu a jeho násilných akcí vůči civilistům. Dospěl k závěru, že Rada EU předložila dostatečný soubor nepřímých důkazů svědčících o tom, že stěžovatelé zastupovali finanční a obchodní zájmy režimu, a proto žalobu v celém rozsahu zamítl.",
+   "oblasti": [
+    "spravni",
+    "zavazky"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025TJ0310",
+   "spz": "T-310/25",
+   "ecli": "ECLI:EU:T:2026:863",
+   "druh": "rozsudek",
+   "rejstrik": "T",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "nazev": "Słumazeń",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025TJ0310",
+   "heslo": "Indemnizace za zpožděný let s přestupem u dopravce",
+   "shrnuti": "Soudní dvůr EU rozhodl, že v případě letu s jednou či více the or more correspondences na základě jediné rezervace může cestující požadovat paušální náhradu škody po kterémkoliv provozujícím leteckém dopravci, který uskutečnil některý ze segmentů letu. Není přitom rozhodující, na kterém konkrétním segmentu k zpoždění či zrušení došlo, ani zda dopravci disponují zvláštní smluvní či partnerskou vazbou, pokud byla rezervace dopravcem akceptována a zaznamenána.",
+   "oblasti": [
+    "spotrebitel",
+    "dane"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025TJ0015",
+   "spz": "T-15/25",
+   "ecli": "ECLI:EU:T:2026:871",
+   "druh": "rozsudek",
+   "rejstrik": "T",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "nazev": "Nvidia v. Komise",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025TJ0015",
+   "heslo": "Běh lhůty pro posouzení koncentrace podniků",
+   "shrnuti": "Tribunál rozhodoval o žalobě podané společností Nvidia proti rozhodnutí Komise, kterým bylo vyhověno žádosti italského úřadu pro hospodářskou soutěž o postoupení fúze týkající se převzetí společnosti Run:ai. Soud konstatoval, že Komise sice může přezkoumat koncentraci podléhající národnímu přezkumu na základě takzvaných call-in pravomocí, avšak v projednávané věci byla překročena patnáctidenní lhůta pro podání žádosti. Žádost byla podána po lhůtě, protože počátek běhu lhůty nastal okamžikem, kdy byly příslušnému úřadu předány dostatečné informace o fúzi.",
+   "oblasti": [
+    "soutez",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62024TJ0650",
+   "spz": "T-650/24",
+   "ecli": "ECLI:EU:T:2026:866",
+   "druh": "rozsudek",
+   "rejstrik": "T",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "nazev": "TotalEnergies Charging Services España v. CINEA",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62024TJ0650",
+   "heslo": "Nezpůsobilost nákladů pro dvojité financování nevylučuje vymáhání",
+   "shrnuti": "Tribunál řešil žalobu na zrušení rozhodnutí o neéligibilitě nákladů a vrácení poskytnuté finanční podpory kvůli dvojitému financování projektů z rozpočtu Unie. Dospěl k závěru, že žalobkyně neprokázala způsobilost deklarovaných nákladů ani účinnost nápravných opatření, a proto je žaloba nedůvodná.",
+   "oblasti": [
+    "zavazky",
+    "spravni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62024TJ0499",
+   "spz": "T-499/24",
+   "ecli": "ECLI:EU:T:2026:862",
+   "druh": "rozsudek",
+   "rejstrik": "T",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "nazev": "Zdravniška zbornica Slovenije v. Komise",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62024TJ0499",
+   "heslo": "Poskytování veřejné zdravotní péče jako nehospodářská činnost",
+   "shrnuti": "Tribunál posuzoval žalobu na zrušení rozhodnutí Komise, kterou se žalobce domáhal konstatování státní podpory ve financování slovinských veřejných zdravotnických zařízení. Soud konstatoval, že poskytování veřejné zdravotní péče v rámci systému založeného na solidaritě a sociálním účelu nepředstavuje hospodářskou činnost a nepodléhá pravidlům o státní podpoře. Žalobu proto zamítl.",
+   "oblasti": [
+    "spravni",
+    "soutez"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62024TJ0399",
+   "spz": "T-399/24",
+   "ecli": "ECLI:EU:T:2026:865",
+   "druh": "rozsudek",
+   "rejstrik": "T",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "nazev": "Collectif des maires anti-pesticides a další v. Komise",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62024TJ0399",
+   "heslo": "Přípustnost obnovení schválení účinné látky glyphosate",
+   "shrnuti": "Tribunal řešil žalobu na zrušení rozhodnutí Komise, kterým byla zamítnuta žádost o vnitřní přezkum nařízení o obnovení schválení účinné látky glyphosate. Dospěl k závěru, že žalobci neprokázali existenci zjevných nesprávností při posouzení ani porušení zásady předběžné opatrnosti, a proto žalobu v celém rozsahu zamítl.",
+   "oblasti": [
+    "spravni",
+    "stavebni_zp"
+   ],
+   "procesni": false
+  },
   {
    "id": "sdeu:62024CJ0553",
    "spz": "C-553/24",
@@ -770,6 +1019,45 @@
     "soutez",
     "spravni",
     "gdpr"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62026CO0796",
+   "spz": "C-796/26",
+   "ecli": "ECLI:EU:C:2026:1086",
+   "druh": "usnesení",
+   "rejstrik": "C",
+   "datum": "2026-12-09",
+   "zverejneno": "2026-12-09",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "nazev": "Ühisteenused v. EUIPO a Parkster",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62026CO0796",
+   "heslo": "Nepřipuštění odvolání pro neprokázání významu pro unijní právo",
+   "shrnuti": "Soudní dvůr odmítl povolit pokračování odvolání proti rozsudku Tribunálu týkajícímu se ochranných známek Evropské unie. Stěžovatel neprokázal, že by jeho odvolání nastolovalo otázku významnou pro jednotu, stálost nebo rozvoj unijního práva. Odvolání tak nebylo připuštěno k věcnému přezkumu.",
+   "oblasti": [
+    "prumyslova_prava",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "sdeu:62026CO0597",
+   "spz": "C-597/26",
+   "ecli": "ECLI:EU:C:2026:1087",
+   "druh": "usnesení",
+   "rejstrik": "C",
+   "datum": "2026-12-09",
+   "zverejneno": "2026-12-09",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "nazev": "Trasta Komercbanka v. ECB",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62026CO0597",
+   "heslo": "Náhrada škody vyžaduje prokázání vzniku a příčinné souvislosti",
+   "shrnuti": "Soudní dvůr zamítl kasační opravný prostředek podaný společností Trasta Komercbanka proti usnesení Tribunálu, kterým byla odmítnuta její žaloba na náhrada škody vůči Evropské centrální bance. Soudní dvůr potvrdil, že při kumulativním charakteru podmínek vzniku mimosmluvní odpovědnosti Unie není nutné zkoumat protiprávnost jednání, pokud žalobce neprokázal existenci škody a příčinnou souvislost.",
+   "oblasti": [
+    "skoda",
+    "spravni",
+    "civilni_proces"
    ],
    "procesni": false
   },

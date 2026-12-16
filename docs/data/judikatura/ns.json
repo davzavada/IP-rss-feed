@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T19:38:34Z",
+ "generated": "2026-12-16T11:47:56Z",
  "soud": "ns",
  "okno_od": "2026-11-01",
  "polozky": [
@@ -231,6 +231,7 @@
    "zverejneno": "2026-12-15",
    "first_seen": "2026-12-15T19:38:34Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/A531776DF6719848C1258ECE005297D0?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/A3223CB3E8E2E46BC1258ECF0020F7B3/$file/20%20Nd%20596_2026.pdf?openElement",
    "heslo": "Určení místní příslušnosti při exekuci",
    "shrnuti": "Kooperativa pojišťovna podala exekuční návrh proti povinnému, jehož pobyt nebyl jednoznačně zjištěn, což vedlo k pochybnostem o místní příslušnosti soudu. Nejvyšší soud řešil otázku určení místně příslušného soudu podle § 11 odst. 3 o. s. ř. v situaci, kdy chybějí podmínky pro určení příslušnosti. S ohledem na zásadu hospodárnosti určil, že věc projedná a rozhodne Okresní soud v Mladé Boleslavi.",
    "oblasti": [
@@ -408,12 +409,13 @@
    "first_seen": "2026-12-15T19:38:34Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/3231835923712CDAC1258ECE00529792?openDocument",
    "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/83FCD51A5B165532C1258ECE0052C207/$file/23%20Cdo%201105_2026.pdf?openElement",
-   "heslo": "",
-   "shrnuti": "",
-   "oblasti": [],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "heslo": "Přípustnost dovolání zpochybňující závěry o mezinárodní pravomoci",
+   "shrnuti": "Žalobkyně IMPORTO Drive se domáhala po žalovaném zaplacení dlužných smluvních pokut z kupní smlouvy a mezinárodní pravomoc českých soudů opírala o prorogační doložku. Nejvyšší soud řešil přípustnost dovolání směřujícího proti závěrům odvolacího soudu o nedostatku spolehlivého skutkového základu pro zastavení řízení. Dovolání odmítl, neboť předložené otázky se míjely s právním posouzením věci odvolacím soudem.",
+   "oblasti": [
+    "civilni_proces",
+    "mps"
+   ],
+   "procesni": true
   },
   {
    "id": "ns:27E87E41DA2DDAA7C1258ECE005297B4",
@@ -486,7 +488,7 @@
    "first_seen": "2026-12-15T19:38:34Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/01BA10A7669E2231C1258ECE0052978D?openDocument",
    "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/25D2E70FC3A657F4C1258ECE0052C4E7/$file/23%20Cdo%202613_2026.pdf?openElement",
-   "heslo": "Zastavení dovolacího řízení pro zpětvzetí dovolání",
+   "heslo": "Zpětvzetí dovolání v řízení o nálezu",
    "shrnuti": "Společnost ROUGEMONT INVEST se soudila se společností Kateřinská Hotel o zrušení rozhodčího nálezu. V dovolacím řízení žalobkyně vzala své dovolání zcela zpět. Nejvyšší soud proto dovolací řízení zastavil.",
    "oblasti": [
     "civilni_proces"
@@ -603,12 +605,12 @@
    "first_seen": "2026-12-15T19:38:34Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/DCD3008F2C7A41ACC1258ECD00527FAA?openDocument",
    "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/5CDA4C51C9D0347DC1258ECD0052BC1B/$file/23%20Nd%20611_2026.pdf?openElement",
-   "heslo": "",
-   "shrnuti": "",
-   "oblasti": [],
-   "procesni": true,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "heslo": "Určení místně příslušného soudu exekučním soudem",
+   "shrnuti": "Všeobecná zdravotní pojišťovna České republiky se domáhala nařízení exekuce na majetek povinné H. S. Nejvyšší soud řešil otázku určení místně příslušného soudu pro exekuční řízení v situaci, kdy povinný nemá v České republice hlášen pobyt a jeho majetek dosud nebyl zjištěn. Soud určil k projednání věci Okresní soud v Břeclavi s přihlédnutím k zásadě hospodárnosti řízení.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
   },
   {
    "id": "ns:C6D81F3CCB8F5751C1258ECD00527F81",
@@ -2062,6 +2064,25 @@
    "oblasti": [
     "pracovni",
     "skoda"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:deska:23icdo146/2025",
+   "spz": "23 ICdo 146/2025",
+   "druh": "rozsudek",
+   "senat": 23,
+   "rejstrik": "ICdo",
+   "datum": "2026-12-07",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-16T11:47:56Z",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_23_ICdo_146_2025.pdf",
+   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_23_ICdo_146_2025.pdf",
+   "heslo": "Příjem bezdůvodného obohacení na bankovní účet a dobré mravy",
+   "shrnuti": "Žalobkyně se domáhala určení pravosti pohledávky z titulu bezdůvodného obohacení vzniklého z neplatné smlouvy o dílo, když platby poukázala na účet dlužnice, se kterou však osobně nejednala. Nejvyšší soud řešil otázku posouzení zastřeného právního jednání a aplikace korektivu dobrých mravů u týrané osoby; dospěl k závěru, že odvolací soud pochybil, pokud zkoumal pouze poměry dlužnice a opomněl zohlednit okolnosti na straně žalobkyně.",
+   "oblasti": [
+    "zavazky",
+    "insolvence"
    ],
    "procesni": false
   },

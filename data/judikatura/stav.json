@@ -1,12 +1,5 @@
 {
  "ai": {
-  "2026-12-01": {
-   "gemini-flash-lite-latest": {
-    "volani": 77,
-    "vstup": 772743,
-    "vystup": 15725
-   }
-  },
   "2026-12-02": {
    "gemini-flash-lite-latest": {
     "volani": 32,
@@ -110,32 +103,45 @@
     "vstup": 622583,
     "vystup": 11497
    }
+  },
+  "2026-12-16": {
+   "gemini-flash-lite-latest": {
+    "volani": 103,
+    "vstup": 831850,
+    "vystup": 20247
+   },
+   "gemma-4-31b-it": {
+    "volani": 1,
+    "vstup": 7214,
+    "vystup": 1335
+   }
   }
  },
- "aktualizovano": "2026-12-15T19:38:34Z",
+ "aktualizovano": "2026-12-16T11:47:56Z",
  "soudy": {
   "ns": {
    "chyba": null,
-   "nalezeno": 135,
-   "nove": 44,
-   "objev": "2026-12-15T19:38:34Z"
+   "nalezeno": 136,
+   "nove": 1,
+   "objev": "2026-12-16T11:47:56Z"
   },
   "nss": {
    "chyba": null,
-   "nalezeno": 240,
-   "nove": 16,
-   "objev": "2026-12-15T19:38:34Z"
+   "nalezeno": 253,
+   "nove": 6,
+   "objev": "2026-12-16T11:47:56Z"
   },
   "sdeu": {
    "chyba": null,
-   "nalezeno": 81,
-   "nove": 4,
-   "objev": "2026-12-15T19:38:34Z"
+   "nalezeno": 96,
+   "nove": 15,
+   "objev": "2026-12-16T11:47:56Z"
   },
   "us": {
-   "chyba": "HTTPError",
-   "detail": "403 Client Error: Forbidden for url: https://nalus.usoud.cz/Search/Search.aspx",
-   "objev": "2026-12-15T19:38:34Z"
+   "chyba": null,
+   "nalezeno": 177,
+   "nove": 81,
+   "objev": "2026-12-16T11:47:56Z"
   }
  }
 }
