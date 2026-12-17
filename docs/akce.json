@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-17T05:46:40+00:00",
+  "generated": "2026-12-17T11:17:36+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
       "zkratka": "ČAK",
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
-      "pocet": 2,
-      "stazeno": "2026-12-17T05:46:26+00:00",
+      "pocet": 8,
+      "stazeno": "2026-12-17T11:16:57+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -18,7 +18,7 @@
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
       "pocet": 4,
-      "stazeno": "2026-12-17T05:46:27+00:00",
+      "stazeno": "2026-12-17T11:16:58+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "3eca147729f90889"
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 5,
-      "stazeno": "2026-12-17T05:46:38+00:00",
+      "stazeno": "2026-12-17T11:17:02+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "7502aa5cb6aac336"
+      "otisk": "a13f364789dc9970"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 0,
-      "stazeno": "2026-12-17T05:46:40+00:00",
+      "stazeno": "2026-12-17T11:17:03+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "57b5ed01a3e1e8c5"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-17T05:46:40+00:00",
+      "stazeno": "2026-12-17T11:17:03+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -2116,6 +2116,27 @@
       "oblasti_klic": "d2739d8b4a51"
     },
     {
+      "id": "93e3229345d38babc307",
+      "poradatel": "CAK",
+      "datum": "2027-01-21",
+      "zacatek": "09:00",
+      "konec": "16:00",
+      "nazev": "Právní jednání - určitost, platnost, účinnost, výklad",
+      "misto": "Praha, ONLINE SEMINÁŘ",
+      "forma": "online",
+      "lektori": [
+        "JUDr. Petr Čech, LL.M., Ph.D."
+      ],
+      "cena": "1.936,- Kč včetně DPH",
+      "anotace": "Odborný seminář zaměřený na stěžejní rozhodnutí k neurčitosti právního jednání, neplatnost, dobré mravy, rozpor se zákonem, formu, omyl, účinnost a výklad právního jednání.",
+      "url": "https://www.cak.cz/akce/1413",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "zavazky"
+      ],
+      "oblasti_klic": "e9e7701a7953"
+    },
+    {
       "id": "20aae09d1bae9236f4ec",
       "poradatel": "EPRAVO",
       "datum": "2027-01-21",
@@ -2142,6 +2163,27 @@
       "oblasti_klic": "ca8ddaa5b887"
     },
     {
+      "id": "33852083b2f841522057",
+      "poradatel": "CAK",
+      "datum": "2027-01-26",
+      "zacatek": "09:00",
+      "konec": "13:00",
+      "nazev": "Stavební zákon aktuálně v r. 2027 a výhledy pro rok 2028",
+      "misto": "Praha, ONLINE SEMINÁŘ",
+      "forma": "online",
+      "lektori": [
+        "JUDr. Vladimíra Sedláčková"
+      ],
+      "cena": "1.392,- Kč včetně DPH",
+      "anotace": "Seminář přináší přehled základních změn stavebního zákona po zásadní novele, institucionálních změn včetně nové soustavy stavebních úřadů a změn ve stavebním řádu i hmotném právu.",
+      "url": "https://www.cak.cz/akce/1417",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "stavebni_zp"
+      ],
+      "oblasti_klic": "da72a170452b"
+    },
+    {
       "id": "192c09328684d3a66e63",
       "poradatel": "PFUK",
       "datum": "2027-01-29",
@@ -2163,6 +2205,91 @@
         "spravni"
       ],
       "oblasti_klic": "58ade23b7e75"
+    },
+    {
+      "id": "7b19443aac667a3c8905",
+      "poradatel": "CAK",
+      "datum": "2027-02-02",
+      "zacatek": "09:00",
+      "konec": "16:00",
+      "nazev": "Zvláštní případy odpovědnosti za škodu v Občanském zákoníku",
+      "misto": "Praha 1, Národní 10, palác Dunaj",
+      "forma": "prezencne",
+      "lektori": [
+        "JUDr. Petr Bezouška, Ph.D."
+      ],
+      "cena": "1.936,- Kč včetně DPH",
+      "anotace": "Seminář se zaměřuje na zvláštní skutkové podstaty povinnosti k náhradě škody, které občanský zákoník upravuje vedle obecné úpravy porušení zákonné a smluvní povinnosti. Pozornost je věnována aktuální judikatuře a typickým sporným otázkám praxe.",
+      "url": "https://www.cak.cz/akce/1426",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "skoda"
+      ],
+      "oblasti_klic": "b16e13d3c041"
+    },
+    {
+      "id": "b74fc0060fdc0617d07e",
+      "poradatel": "CAK",
+      "datum": "2027-02-11",
+      "zacatek": "09:00",
+      "konec": "16:00",
+      "nazev": "Klíč k soudní síni",
+      "misto": "Praha 1, Národní 10, palác Dunaj",
+      "forma": "prezencne",
+      "lektori": [
+        "JUDr. Jaromír Jirsa",
+        "Mgr. Kryštof Janek"
+      ],
+      "cena": "1.936,- Kč včetně DPH",
+      "anotace": "Seminář je zaměřen především na mladší kolegy a praktické vysvětlení zákonitostí soudního prostředí se zaměřením na civilní řízení, jako doplněk k publikaci Klíč k soudní síni.",
+      "url": "https://www.cak.cz/akce/1445",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "civilni_proces"
+      ],
+      "oblasti_klic": "3774f2074755"
+    },
+    {
+      "id": "bb25a66dcbacb0f2f5c7",
+      "poradatel": "CAK",
+      "datum": "2027-02-18",
+      "zacatek": "09:00",
+      "konec": "16:00",
+      "nazev": "Katastrální aspekty bytového spoluvlastnictví: klíčové otázky a aktuální výklad",
+      "misto": "Praha 1, Národní 10, palác Dunaj",
+      "forma": "prezencne",
+      "lektori": [
+        "JUDr. Daniela Šustrová, LL.M."
+      ],
+      "cena": "1.936,- Kč včetně DPH",
+      "anotace": "Seminář pro advokáty zaměřený na katastrální aspekty bytového spoluvlastnictví, právní rámec, jednotky podle ZVB a OZ, prohlášení vlastníka a rozhodovací činnost katastrálního úřadu.",
+      "url": "https://www.cak.cz/akce/1451",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "vecna_prava"
+      ],
+      "oblasti_klic": "0b8be7367ed2"
+    },
+    {
+      "id": "968ff4b9abb853afa792",
+      "poradatel": "CAK",
+      "datum": "2027-02-25",
+      "zacatek": "09:00",
+      "konec": "16:00",
+      "nazev": "Superficiální zásada a její dopady v soudní a právní praxi (vybrané otázky se zaměřením na rozhodovací praxi NS ČR a ÚS ČR)",
+      "misto": "Praha, ONLINE SEMINÁŘ",
+      "forma": "online",
+      "lektori": [
+        "Mgr. Michal Králík, Ph.D."
+      ],
+      "cena": "1.936,- Kč včetně DPH",
+      "anotace": "Seminář bude zaměřen na vybrané aspekty tzv. superficiální zásady a její praktické projevy v právní a soudní praxi. Reaguje na deset let účinnosti nové právní úpravy z pohledu zkušeností soudce Nejvyššího soudu.",
+      "url": "https://www.cak.cz/akce/1460",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "vecna_prava"
+      ],
+      "oblasti_klic": "deeddd350af9"
     },
     {
       "id": "7b4f0b55b330cfbfcab1",

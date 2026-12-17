@@ -2537,6 +2537,134 @@
       "ip": true,
       "soud": "MS",
       "uid": "1d3b980d87922293278212081e9cfacce2b4f14f"
+    },
+    {
+      "datum": "2026-12-16",
+      "hodina": "09:00",
+      "sin": "353",
+      "predseda": "JUDr. Mgr. Petr Košík, Ph.D.",
+      "spz": "32 Cm 1/2026",
+      "nazev": "Hewlett Packard Enterprise… v. HP Hewlett Packard group a další",
+      "senat": "32 Cm",
+      "rejstrik": "Cm",
+      "cislo_senatu": 32,
+      "bc": 1,
+      "rocnik": 2026,
+      "ucastnici": [
+        "Hewlett Packard Enterprise Development LP",
+        "HP Hewlett Packard group LLC",
+        "Microshop s.r.o."
+      ],
+      "usek": "obchodni",
+      "ip": true,
+      "soud": "MS",
+      "uid": "1d7c9127009bc782928595960d9f0f1b56815018"
+    },
+    {
+      "datum": "2026-12-16",
+      "hodina": "10:30",
+      "sin": "353",
+      "predseda": "JUDr. Mgr. Petr Košík, Ph.D.",
+      "spz": "32 Cm 38/2021",
+      "nazev": "Cool Ticketing v. CHAPS a další",
+      "senat": "32 Cm",
+      "rejstrik": "Cm",
+      "cislo_senatu": 32,
+      "bc": 38,
+      "rocnik": 2021,
+      "ucastnici": [
+        "Cool Ticketing s.r.o.",
+        "CHAPS spol. s r.o.",
+        "Operátor ICT a.s."
+      ],
+      "usek": "obchodni",
+      "ip": true,
+      "soud": "MS",
+      "uid": "06692a933eb2bf63c8b3e91a6699da1bdee18fd7"
+    },
+    {
+      "datum": "2026-12-16",
+      "hodina": "12:55",
+      "sin": "353",
+      "predseda": "JUDr. Tomáš Bělohlávek",
+      "spz": "41 Cm 17/2026",
+      "nazev": "TL CIBO v. HAJAMI",
+      "senat": "41 Cm",
+      "rejstrik": "Cm",
+      "cislo_senatu": 41,
+      "bc": 17,
+      "rocnik": 2026,
+      "ucastnici": [
+        "TL CIBO s.r.o.",
+        "HAJAMI s.r.o."
+      ],
+      "usek": "obchodni",
+      "ip": true,
+      "soud": "MS",
+      "uid": "dd8360a0bd11b7747151f7ce9b8a6fee4158575b"
+    },
+    {
+      "datum": "2026-12-16",
+      "hodina": "13:00",
+      "sin": "353",
+      "predseda": "JUDr. Tomáš Bělohlávek",
+      "spz": "41 Cm 9/2026",
+      "nazev": "IT & WP HOST v. WEDOS",
+      "senat": "41 Cm",
+      "rejstrik": "Cm",
+      "cislo_senatu": 41,
+      "bc": 9,
+      "rocnik": 2026,
+      "ucastnici": [
+        "IT & WP HOST s.r.o.",
+        "WEDOS a.s."
+      ],
+      "usek": "obchodni",
+      "ip": true,
+      "soud": "MS",
+      "uid": "6a8de48edb45148e6510cff92cff180ee29d0641"
+    },
+    {
+      "datum": "2026-12-16",
+      "hodina": "14:30",
+      "sin": "353",
+      "predseda": "JUDr. Tomáš Bělohlávek",
+      "spz": "41 Cm 9/2015",
+      "nazev": "Leifheit v. MAPA SPONTEX VOLF",
+      "senat": "41 Cm",
+      "rejstrik": "Cm",
+      "cislo_senatu": 41,
+      "bc": 9,
+      "rocnik": 2015,
+      "ucastnici": [
+        "Leifheit AG",
+        "MAPA SPONTEX VOLF s.r.o."
+      ],
+      "usek": "obchodni",
+      "ip": true,
+      "soud": "MS",
+      "uid": "c0f3e01142c1196355987bcd1f8255a70323e20f"
+    },
+    {
+      "datum": "2026-12-17",
+      "hodina": "12:00",
+      "sin": "151",
+      "predseda": "Mgr. Jana Přibylová",
+      "spz": "12 Cm 13/2021",
+      "nazev": "Mezinárodní rozhodčí soud při… v. Rozhodčí soud při Hospodářské…",
+      "senat": "12 Cm",
+      "rejstrik": "Cm",
+      "cislo_senatu": 12,
+      "bc": 13,
+      "rocnik": 2021,
+      "ucastnici": [
+        "Mezinárodní rozhodčí soud při Českomoravské komoditní burze",
+        "Rozhodčí soud při Hospodářské komoře České republiky a Agrární komoře České republiky"
+      ],
+      "usek": "obchodni",
+      "ip": true,
+      "soud": "MS",
+      "uid": "33069c069b271908e24c00c9795dd3ceca206208"
     }
   ],
   "courts": {
@@ -2563,6 +2691,16 @@
           "stazeno": "2026-12-15T19:32:42+00:00",
           "zdroj": "https://msp.gov.cz/documents/d/mestsky-soud-v-praze/spravni-usek-16-31-12-2026",
           "otisk": "95a080cfc3d6538463f76a8bb9338a0d95c619ab347a4a8d4ad2f0e7acb34f50"
+        },
+        "obchodni": {
+          "nazev": "Obchodní úsek",
+          "obdobi": {
+            "od": "2026-12-16",
+            "do": "2026-12-31"
+          },
+          "stazeno": "2026-12-17T11:16:56+00:00",
+          "zdroj": "https://msp.gov.cz/documents/d/mestsky-soud-v-praze/obchodni-usek-16-31-12-2026",
+          "otisk": "1a1002312c8401068280f41cbfce86d009bdb53b274c9384b9048d446280d98f"
         }
       }
     },
@@ -2576,8 +2714,9 @@
             "od": "2026-12-16",
             "do": "2026-12-31"
           },
-          "stazeno": "2026-12-16T11:44:58+00:00",
-          "zdroj": "https://msp.gov.cz/documents/d/vrchni-soud-v-praze/prehled_jednacky_cu"
+          "stazeno": "2026-12-17T11:16:56+00:00",
+          "zdroj": "https://msp.gov.cz/documents/d/vrchni-soud-v-praze/prehled_jednacky_cu",
+          "otisk": "2043203bed76575ba5f8bb22c032aa1213835ce8233250fae02f615937a56d95"
         }
       }
     }
@@ -2640,7 +2779,7 @@
       "Roman Horáček"
     ]
   },
-  "generated": "2026-12-16T11:44:58+00:00",
+  "generated": "2026-12-17T11:16:56+00:00",
   "ics": "https://owl.davidzavada.cz/hearings.ics",
   "zmeny": [],
   "sestavy": {
