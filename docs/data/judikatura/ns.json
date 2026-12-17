@@ -1,8 +1,87 @@
 {
- "generated": "2026-12-16T11:47:56Z",
+ "generated": "2026-12-17T06:05:21Z",
  "soud": "ns",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "ns:deska:6tz28/2026",
+   "spz": "6 Tz 28/2026",
+   "druh": "rozsudek",
+   "senat": 6,
+   "rejstrik": "Tz",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-17T06:05:21Z",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_trestni/Vyhlas._zneni_rozsudku_6_Tz_28_2026.pdf",
+   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_trestni/Vyhlas._zneni_rozsudku_6_Tz_28_2026.pdf",
+   "heslo": "Kombinace trestů v trestním příkazu nesmí překročit roční limit",
+   "shrnuti": "Ministr spravedlnosti podal ve prospěch obviněného stížnost pro porušení zákona proti pravomocnému trestnímu příkazu Obvodního soudu pro Prahu 8, kterým mu byl vedle ročního trestu odnětí svobody uložen i peněžitý trest. Nejvyšší soud řešil otázku dodržení zákonných limitů pro kumulaci trestů v trestním příkazu podle § 314e odst. 5 trestního řádu a shledal stížnost důvodnou, neboť úhrn překročil přípustnou hranici jednoho roku.",
+   "oblasti": [
+    "trestni",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:B9CC2E7C2B95F79EC1258ECF005296EC",
+   "spz": "27 Cdo 764/2026",
+   "ecli": "ECLI:CZ:NS:2026:27.CDO.764.2026.1",
+   "druh": "usnesení",
+   "senat": 27,
+   "rejstrik": "Cdo",
+   "datum": "2026-12-10",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-17T06:05:21Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/B9CC2E7C2B95F79EC1258ECF005296EC?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/BB26E22861B1BD5AC1258ED000212C15/$file/27%20Cdo%20764_2026.pdf?openElement",
+   "heslo": "Zastoupení v dovolacím řízení při obstrukčním jednání",
+   "shrnuti": "Společnost CASPER CONSULTING a povinná A. H. vedly spor o žalobu pro zmatečnost a obnovu řízení. Nejvyšší soud řešil otázku, zda je nutné vyzývat k odstranění nedostatku povinného zastoupení účastníka, který dlouhodobě a cíleně zneužívá procesní práva. Rozhodl, že v takovém případě se opakovaná výzva k zastoupení nevyžaduje a dovolací řízení lze zastavit.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:5A3AC3A512CA40DFC1258ECF005296F3",
+   "spz": "22 Cdo 1853/2026 - II.",
+   "ecli": "ECLI:CZ:NS:2026:22.CDO.1853.2026.3",
+   "druh": "rozsudek",
+   "senat": 22,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-18",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-17T06:05:21Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/5A3AC3A512CA40DFC1258ECF005296F3?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/F7F6E11362E8E6BAC1258ED0002109A2/$file/22%20Cdo%201853_2026.pdf?openElement",
+   "heslo": "Ochrana dobré víry v nezapsané věcné břemeno",
+   "shrnuti": "Žalobci se domáhali určení, že pozemek ve vlastnictví žalovaných je zatížen věcným břemenem chůze a jízdy. Nejvyšší soud řešil otázku aplikace ochrany dobrověrného nabyvatele podle občanského zákoníku a uzavřel, že nezapsané věcné břemeno nepůsobí vůči nabyvateli, který nabyl vlastnické právo za úplatu v dobré víře ve stav zápisu v katastru nemovitostí.",
+   "oblasti": [
+    "vecna_prava",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:865076F8B39D4BFEC1258ECF005296E5",
+   "spz": "26 Cdo 2263/2026",
+   "ecli": "ECLI:CZ:NS:2026:26.CDO.2263.2026.1",
+   "druh": "rozsudek",
+   "senat": 26,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-10",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-02T21:42:19Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/865076F8B39D4BFEC1258ECF005296E5?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/3850249BCB1D1354C1258ED0002121DC/$file/26%20Cdo%202263_2026.pdf?openElement",
+   "heslo": "Neplatná nájemní smlouva podléhá starému občanskému zákoníku",
+   "shrnuti": "Stavební bytové družstvo Svatopluk se žalobou domáhalo po Mileně Švecové vydání bezdůvodného obohacení za užívání bytu na základě neplatné nájemní smlouvy. Nejvyšší soud řešil, zda se nárok na vydání bezdůvodného obohacení z neplatné smlouvy uzavřené před rokem 2014 řídí novým, nebo starým občanským zákoníkem. Dospěl k závěru, že na takové vztahy se aplikuje dosavadní právní úprava podle zákona č. 40/1964 Sb.",
+   "oblasti": [
+    "zavazky",
+    "vecna_prava",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
   {
    "id": "ns:FF7E959187BB127FC1258ECE005297C1",
    "spz": "23 Cdo 2694/2026",
@@ -2064,6 +2143,46 @@
    "oblasti": [
     "pracovni",
     "skoda"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:deska:33cdo2289/2026",
+   "spz": "33 Cdo 2289/2026",
+   "druh": "rozsudek",
+   "senat": 33,
+   "rejstrik": "Cdo",
+   "datum": "2026-12-07",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-17T06:05:21Z",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_33_Cdo_2289_2026.pdf",
+   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_33_Cdo_2289_2026.pdf",
+   "heslo": "Počátek subjektivní promlčecí doby bezdůvodného obohacení",
+   "shrnuti": "Žalobkyně se domáhala vydání bezdůvodného obohacení z neplatné pojistné smlouvy uzavřené s žalovanou Allianz pojišťovna. Soudy nižších stupňů uzavřely, že nárok je z větší části promlčen, protože běh subjektivní promlčecí doby započal doručením výročního dopisu. Nejvyšší soud rozhodl, že pouhé doručení výročního dopisu bez prokazatelné skutečné vědomosti o vzniku obohacení nezakládá počátek promlčecí doby.",
+   "oblasti": [
+    "zavazky",
+    "spotrebitel",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:deska:33cdo2191/2026",
+   "spz": "33 Cdo 2191/2026",
+   "druh": "rozsudek",
+   "senat": 33,
+   "rejstrik": "Cdo",
+   "datum": "2026-12-07",
+   "zverejneno": "2026-12-07",
+   "first_seen": "2026-12-17T06:05:21Z",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_33_Cdo_2191_2026.pdf",
+   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_33_Cdo_2191_2026.pdf",
+   "heslo": "Promlčení bezdůvodného obohacení ze spotřebitelské smlouvy",
+   "shrnuti": "Společnost Robin platí services se soudila s Kooperativou pojišťovnou o vydání bezdůvodného obohacení z neplatné pojistné smlouvy. Soudy se nezabývaly otázkou zneužívajících ujednání a počátkem běhu promlčecí doby ve světle spotřebitelské ochrany. Nejvyšší soud rozhodl, že odvolací soud pochybil, když věc posoudil jako promlčenou bez zohlednění unijních principů ochrany spotřebitele.",
+   "oblasti": [
+    "zavazky",
+    "spotrebitel",
+    "civilni_proces"
    ],
    "procesni": false
   },
@@ -5223,26 +5342,6 @@
     "civilni_proces"
    ],
    "procesni": true
-  },
-  {
-   "id": "ns:deska:26cdo2263/2026",
-   "spz": "26 Cdo 2263/2026",
-   "druh": "rozsudek",
-   "senat": 26,
-   "rejstrik": "Cdo",
-   "datum": "2026-11-26",
-   "zverejneno": "2026-11-26",
-   "first_seen": "2026-12-02T21:42:19Z",
-   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_26_Cdo_2263_2026.pdf",
-   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_26_Cdo_2263_2026.pdf",
-   "heslo": "Neplatná nájemní smlouva podléhá starému občanskému zákoníku",
-   "shrnuti": "Stavební bytové družstvo Svatopluk se žalobou domáhalo po Mileně Švecové vydání bezdůvodného obohacení za užívání bytu na základě neplatné nájemní smlouvy. Nejvyšší soud řešil, zda se nárok na vydání bezdůvodného obohacení z neplatné smlouvy uzavřené před rokem 2014 řídí novým, nebo starým občanským zákoníkem. Dospěl k závěru, že na takové vztahy se aplikuje dosavadní právní úprava podle zákona č. 40/1964 Sb.",
-   "oblasti": [
-    "zavazky",
-    "vecna_prava",
-    "civilni_proces"
-   ],
-   "procesni": false
   },
   {
    "id": "ns:deska:24cdo985/2026",

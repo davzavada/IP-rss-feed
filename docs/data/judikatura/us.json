@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T11:47:56Z",
+ "generated": "2026-12-17T06:05:21Z",
  "soud": "us",
  "okno_od": "2026-11-01",
  "polozky": [
@@ -763,14 +763,14 @@
    "first_seen": "2026-12-16T11:47:56Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2467-26_1",
    "soudce": "Kateřina Ronovská",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Doplnění blanketního odvolání po zastavení daňového řízení",
+   "shrnuti": "Stěžovatel napadal rozhodnutí správních soudů a Odvolacího finančního ředitelství týkající se zastavení odvolacího řízení pro neodstranění vad blanketního odvolání. Ústavní soud shledal stížnost zjevně neopodstatněnou, neboť správní soudy postupovaly ústavně konformně, řádně se vypořádaly s uplatněnou argumentací a podání stěžovatele nemohlo na zákonnosti zastavení řízení nic změnit.",
    "oblasti": [
-    "dane"
+    "spravni",
+    "dane",
+    "civilni_proces"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:1-2282-26_1",
@@ -1093,12 +1093,13 @@
    "first_seen": "2026-12-16T11:47:56Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-347-26_1",
    "soudce": "Jan Svatoň",
-   "heslo": "",
-   "shrnuti": "",
-   "oblasti": [],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "heslo": "Aplikace moderačního práva na náklady řízení",
+   "shrnuti": "Stěžovatelka napadala usnesení krajského soudu o náhradě nákladů řízení, v němž byl aplikován § 150 občanského soudního řádu. Ústavní soud neshledal porušení základního práva na spravedlivý proces, neboť obecný soud řádně odůvodnil použití moderačního práva s ohledem na majetkové poměry účastníků i specifika věci. Ústavní stížnost byla proto odmítnuta jako zjevně neopodstatněná.",
+   "oblasti": [
+    "civilni_proces",
+    "skoda"
+   ],
+   "procesni": false
   },
   {
    "id": "us:3-3197-26_1",
