@@ -1,8 +1,111 @@
 {
- "generated": "2026-12-17T06:05:21Z",
+ "generated": "2026-12-17T11:07:37Z",
  "soud": "nss",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "nss:788591",
+   "spz": "9 As 66/2026-45",
+   "ecli": "ECLI:CZ:NSS:2026:9.As.66.2026.45",
+   "druh": "rozsudek",
+   "senat": 9,
+   "rejstrik": "As",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/788591",
+   "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/788591",
+   "soudce": "Radan Malík",
+   "heslo": "Chybějící odůvodnění odlišného vymezení ploch v územním plánu",
+   "shrnuti": "Statutární město Brno se u Nejvyššího správního soudu bránilo proti rozsudku krajského soudu, který zrušil část územního plánu týkající se vymezení plochy pro rekreaci na pozemcích žalobce. Soud řešil otázku přezkoumatelnosti odůvodnění územního plánu ohledně rozdílného zařazení pozemků stejného charakteru do odlišných ploch rekreace a dospěl k závěru, že územní plán neobsahuje dostatečné vysvětlení tohoto rozdílného přístupu.",
+   "oblasti": [
+    "stavebni_zp",
+    "vecna_prava"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "nss:788590",
+   "spz": "2 As 149/2025-46",
+   "ecli": "ECLI:CZ:NSS:2026:2.As.149.2025.46",
+   "druh": "rozsudek",
+   "senat": 2,
+   "rejstrik": "As",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/788590",
+   "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/788590",
+   "soudce": "Sylva Šiškeová",
+   "heslo": "Plošná regulace územního plánu a její proporcionalita",
+   "shrnuti": "Město Říčany a Safety real, fond SICAV se soudily o platnost změny územního plánu, která na pozemcích navrhovatelky omezila výšku staveb a vyloučila určité záměry obslužné sféry. Nejvyšší správní soud řešil otázku, zda je taková prostorová regulace vůči vlastníkovi nepřiměřená. Dospěl k závěru, že krajský soud pochybil, když regulaci zrušil pouze na základě dílčích výjimek a neúplné ochrany, aniž by zohlednil legitimní cíle a typové charakteristiky územního plánování.",
+   "oblasti": [
+    "spravni",
+    "vecna_prava"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "nss:788575",
+   "spz": "Aprk 8/2026-225",
+   "ecli": "ECLI:CZ:NSS:2026:Aprk.8.2026.225",
+   "druh": "usnesení",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/788575",
+   "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/788575",
+   "soudce": "Tomáš Kocourek",
+   "heslo": "Délka řízení před správním soudem",
+   "shrnuti": "Žalobce se u Nejvyššího správního soudu domáhal určení lhůty k provedení procesního úkonu kvůli údajným průtahům v řízení vedeném u Krajského soudu v Praze o žalobách proti rozhodnutím o odstranění staveb. Nejvyšší správní soud řešil, zda v daném řízení dochází k průtahům s vydáním rozhodnutí, a dospěl k závěru, že návrh není důvodný, neboť délka řízení dosud není nepřiměřená a na jeho dosavadním průběhu se podílely zejména opakované úkony účastníků a námitky podjatosti.",
+   "oblasti": [
+    "civilni_proces",
+    "spravni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "nss:788572",
+   "spz": "8 As 47/2024-217",
+   "ecli": "ECLI:CZ:NSS:2026:8.As.47.2024.217",
+   "druh": "rozsudek",
+   "senat": 8,
+   "rejstrik": "As",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/788572",
+   "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/788572",
+   "soudce": "Štěpán Výborný",
+   "heslo": "Spolek nemůže namítat rozpor s místním referendem",
+   "shrnuti": "Děti Země – Klub za udržitelnou dopravu se v soudním řízení bránil proti územnímu plánu a rozhodnutí týkajícím se polyfunkčního centra v Plzni s poukazem na rozpor s výsledky dřívějšího místního referenda. Nejvyšší správní soud řešil otázku, zda je ekologický spolek věcně legitimovaný namítat porušení výsledků referenda, a dospěl k závěru, že taková námitka se míjí s právní sférou spolku chránícího životní prostředí, jelikož spolek neprokázal spojitost s ochranou přírody a krajiny.",
+   "oblasti": [
+    "spravni",
+    "stavebni_zp"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "nss:788570",
+   "spz": "1 Afs 91/2026-47",
+   "ecli": "ECLI:CZ:NSS:2026:1.Afs.91.2026.47",
+   "druh": "rozsudek",
+   "senat": 1,
+   "rejstrik": "Afs",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/788570",
+   "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/788570",
+   "soudce": "Sylva Šiškeová",
+   "heslo": "Uplynutí doby úschovy účetních dokladů nebrání zahájení daňové kontroly",
+   "shrnuti": "T E N O S se soudila s Odvolacím finančním ředitelstvím ohledně včasnosti zahájení daňové kontroly po uplynutí pětileté doby úschovy účetních dokladů. Nejvyšší správní soud řešil, zda uplynutí základní doby úschovy účetních záznamů omezuje oprávnění správce daně zahájit daňovou kontrolu v prodloužené lhůtě pro stanovení daně. Soud dospěl k závěru, že uplynutí doby úschovy samo o sobě nebrání zahájení daňové kontroly v dosud běžící lhůtě pro stanovení daně.",
+   "oblasti": [
+    "dane",
+    "spravni"
+   ],
+   "procesni": false
+  },
   {
    "id": "nss:788568",
    "spz": "10 As 214/2026-27",

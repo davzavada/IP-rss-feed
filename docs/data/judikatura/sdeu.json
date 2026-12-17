@@ -1,8 +1,386 @@
 {
- "generated": "2026-12-17T06:05:21Z",
+ "generated": "2026-12-17T11:07:37Z",
  "soud": "sdeu",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "sdeu:62025CJ0752",
+   "spz": "C-752/25",
+   "ecli": "ECLI:EU:C:2026:1149",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Syndicat de défense a de promotion des charcuteries corses v. Komise",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CJ0752",
+   "heslo": "Pojem použití v oboru u chráněného označení",
+   "shrnuti": "Soudní dvůr EU řešil, zda článek 7 nařízení o systémech jakosti zemědělských produktů vyžaduje starou či určitou dobu trvající historii používání názvu pro zápis zeměpisné indikace, a potvrdil závěr Tribunálu, že postačuje reálné užívání v obchodu bez časového omezení. Dále posuzoval otázku případné evokace dřívějších chráněných označení původu a konstatoval, že napadené označení nepředstavuje zakázanou evokaci.",
+   "oblasti": [
+    "spravni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025CJ0751",
+   "spz": "C-751/25",
+   "ecli": "ECLI:EU:C:2026:1148",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Comptoir Sel Solaire v. Komise",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CJ0751",
+   "heslo": "Ochrana zeměpisného označení a ochrana spotřebitele",
+   "shrnuti": "Soudní dvůr EU zamítl pourvoi podané seskupením producentů proti rozsudku Tribunálu, kterým byl potvrzen rejstříkový zápis chráněné zeměpisné označení pro solný výrobek. Soudní dvůr potvrdil, že zápis názvu obsahujícího pojem obecné povahy nepůsobí klamání spotřebitele, pokud existuje vazba mezi vlastnostmi produktu a jeho zeměpisným původem a zapsaný název se používá oprávněně.",
+   "oblasti": [
+    "spravni",
+    "prumyslova_prava",
+    "spotrebitel"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025CJ0748",
+   "spz": "C-748/25",
+   "ecli": "ECLI:EU:C:2026:1150",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Association pour la Promotion du Sel Artisanal v. Komise",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CJ0748",
+   "heslo": "Přípustnost žaloby sdružení proti registraci označení",
+   "shrnuti": "Soudní dvůr řešil, zda asociace sdružující výrobce mořské soli mají aktivní legitimaci k podání žaloby na neplatnost prováděcího nařízení Komise o registraci chráněné zeměpisné označení pro jiný produkt. Rozhodl, že napadené nařízení přímo nezasahuje do právní situace členů asociací ani do jejich vlastních zájmů jakožto profesních sdružení, a proto jsou jejich žaloby nepřípustné.",
+   "oblasti": [
+    "spravni",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "sdeu:62025CJ0717",
+   "spz": "C-717/25",
+   "ecli": "ECLI:EU:C:2026:1147",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Gradnja montažnih hiš",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CJ0717",
+   "heslo": "Osmidenní lhůta k odvolání v exekuci neporušuje právo",
+   "shrnuti": "Soudní dvůr EU rozhodoval o tom, zda právo na účinný prostředek nápravy brání tomu, aby vnitrostátní právo stanovilo osmidenní lhůtu pro podání opravného prostředku v exekučním řízení založeném na evropském exekučním titulu. Dospěl k závěru, že taková lhůta zásadně není v rozporu s právem Unie, a to ani tehdy, pokud je rozhodnutí doručeno zástupci v místě výkonu rozhodnutí a účastník má omezený čas na reakci, pokud je lhůta objektivně dostatečná pro přípravu opravného prostředku.",
+   "oblasti": [
+    "mps",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025CJ0673",
+   "spz": "C-673/25",
+   "ecli": "ECLI:EU:C:2026:1146",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "TPS CBD",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CJ0673",
+   "heslo": "Katalog nových potravin nezakládá povinnosti pro provozovatele",
+   "shrnuti": "Soudní dvůr EU rozhodl, že katalog statusu nových potravin zveřejněný Evropskou komisí má pouze informativní povahu a nezakládá právní povinnosti pro provozovatele potrvinářského podniku. Porušení tohoto nezávazného dokumentu proto nemůže samo o sobě sloužit jako právní základ pro trestní odsouzení za klamavé obchodní praktiky. Vnitrostátní soud však musí v trestním řízení sám posoudit na základě předložených důkazů, zda daný produkt naplňuje znaky nové potraviny ve smyslu příslušného nařízení EU.",
+   "oblasti": [
+    "spotrebitel",
+    "spravni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025CJ0644",
+   "spz": "C-644/25",
+   "ecli": "ECLI:EU:C:2026:1145",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "UCB Biopharma",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CJ0644",
+   "heslo": "Pojem příslušný orgán ochrany zvířat vyžaduje závazná rozhodnutí",
+   "shrnuti": "Soudní dvůr EU posuzoval, zda orgány určené členskými státy jako příslušné orgány pro hodnocení a povolování projektů podle směrnice 2010/63 o ochraně zvířat používaných k vědeckým účelům musí mít pravomoc vydávat závazná rozhodnutí. Rozhodl, že tyto orgány musí disponovat pravomocí přijímat závazná rozhodnutí vůči uživatelům. Není však nutné, aby měly formu orgánů veřejné moci.",
+   "oblasti": [
+    "spravni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025CJ0520",
+   "spz": "C-520/25",
+   "ecli": "ECLI:EU:C:2026:1144",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CJ0520",
+   "heslo": "Pravidla pro kartu EU se nevztahují na národní pobyty",
+   "shrnuti": "Soudní dvůr EU rozhodl, že požadavky směrnice 2021/1883 týkající se obnovení evropské modré karty se nevztahují na vnitrostátní povolení k pobytu pro vysoce kvalifikované zaměstnance, která jsou upravena výhradně vnitrostátním právem. Skutečnost, že vnitrostátní předpis se aplikuje shodně na oba typy pobytových titulů, na tom nic nemění.",
+   "oblasti": [
+    "socialni_cizinci",
+    "spravni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025CJ0391",
+   "spz": "C-391/25",
+   "ecli": "ECLI:EU:C:2026:1130",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Deutsche Umwelthilfe (Conditions du report de l’échéance pour un bon état des eaux) ",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CJ0391",
+   "heslo": "Nezákonnost odložení termínu cílů ochrany vod",
+   "shrnuti": "Soudní dvůr EU rozhodl, že odložení termínu pro dosažení cílů v oblasti životního prostředí podle směrnice 2000/60/ES je nelegální, pokud plán povodí nesplňuje náležitosti odůvodnění a uvedení opatření podle čl. 4 odst. 4 písm. b) a d) této směrnice. Vnitrostátní soud pak musí vyvodit důsledky z této nezákonnosti v souladu s vnitrostátním právem při dodržení zásad ekvivalence a efektivity.",
+   "oblasti": [
+    "stavebni_zp",
+    "spravni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025CJ0357",
+   "spz": "C-357/25",
+   "ecli": "ECLI:EU:C:2026:1131",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Groupama Asigurări (Échange d’informations sur les prix) ",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CJ0357",
+   "heslo": "Výměna informací o cenách jako zakázaná praktická koncertace",
+   "shrnuti": "Soudní dvůr EU rozhodl, že výměna informací o budoucích cenových záměrech mezi konkurenty může představovat zakázanou praktickou koncertaci i tehdy, pokud se netýká specificky data, rozsahu a podmínek zvýšení cen, je-li taková výměna způsobilá odstranit nejistotu na trhu. Současně stanovil, že úřad pro ochranu hospodářské soutěže je povinen zabývat se vysvětleními soutěžitele, pokud směřují k vyvrácení právní domněnky příčinné souvislosti mezi koncertací a chováním na trhu.",
+   "oblasti": [
+    "soutez"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025CJ0308",
+   "spz": "C-308/25",
+   "ecli": "ECLI:EU:C:2026:1127",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Isolanti Group",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CJ0308",
+   "heslo": "Paušální zánik daňových sporů porušuje unijní právo DPH",
+   "shrnuti": "Soudní dvůr EU posuzoval kompatibilitu vnitrostátní úpravy umožňující zjednodušené urovnání daňových sporů týkajících se DPH za sníženou úhradu bez úroků a sankcí s unijním právem. Rozhodl, že unijní právo a zásady daňové neutrality a proporcionality brání takové právní úpravě, která představuje obecnou a nelišící se renonciaci na vymáhání celé daňové pohledávky. Vnitrostátní pravidla tak porušují povinnost států zajistit účinný výběr vlastních zdrojů unie a plné inkaso DPH.",
+   "oblasti": [
+    "dane",
+    "spravni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025CJ0291",
+   "spz": "C-291/25",
+   "ecli": "ECLI:EU:C:2026:1129",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Ryanair v. Komise (Prêt de sauvetage à TAP)",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CJ0291",
+   "heslo": "Záchranná státní podpora letecké společnosti",
+   "shrnuti": "Soudní dvůr řešil kasační opravný prostředek podaný proti rozsudku Tribunálu, kterým byla zamítnuta žaloba na neplatnost rozhodnutí Komise schvalující záchrannou státní podporu pro leteckou společnost Transportes Aéreos Portugueses (TAP). Soudní dvůr shledal všechny uplatněné důvody kasačního opravného prostředku neopodstatněnými nebo nepřípustnými, a proto kasační opravný prostředek v plném rozsahu zamítl.",
+   "oblasti": [
+    "spravni",
+    "zavazky"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025CJ0179",
+   "spz": "C-179/25",
+   "ecli": "ECLI:EU:C:2026:1141",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Tauber v. Rada",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CJ0179",
+   "heslo": "Omezení pro organizátory násilných protestů v Moldavsku",
+   "shrnuti": "Soudní dvůr EU posuzoval kasační opravný prostředek proti rozsudku Tribunálu, kterým byl zamítnut návrh na zrušení omezujících opatření (zmrazení fondů a zákaz vstupu) přijatých vůči stěžovatelce v rámci společné zahraniční a bezpečnostní politiky kvůli akcím destabilizujícím Moldavsko. Soudní dvůr konstatoval, že Tribunál nepochybil, když na základě dostupných důkazů dospěl k závěru, že stěžovatelka byla prokazatelně animována násilnou úmyslem při organizování protestů, a kasační opravný prostředek v celém rozsahu zamítl.",
+   "oblasti": [
+    "spravni",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62025CJ0154",
+   "spz": "C-154/25",
+   "ecli": "ECLI:EU:C:2026:1139",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Komise v. Francie (Nitrates dans l’eau potable)",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025CJ0154",
+   "heslo": "Překročení limitu dusičnanů v pitné vodě",
+   "shrnuti": "Soudní dvůr EU rozhodl, že Republika francouzská nesplnila povinnosti vyplývající z 1adnice (EU) 2020/2184, když v řadě jednotek distribuce pitné vody nezajistila dodržení limitu pro dusičnany, nepřijala včas potřebná nápravná opatření a opomněla přijmout některá opatření na ochranu zdraví citlivých skupin obyvatel. Evropská komise uspěla se svým žalobním návrhem zčásti, neboť u některých distribučních jednotek byl prokázán návrat do souladu s předpisy.",
+   "oblasti": [
+    "spravni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62024CJ0831",
+   "spz": "C-831/24",
+   "ecli": "ECLI:EU:C:2026:1128",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Machski",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62024CJ0831",
+   "heslo": "Soud musí d'office přezkoumat náležitosti spotřebitelského úvěru",
+   "shrnuti": "Soudní dvůr EU rozhodoval o výkladu směrnice o smlouvách o spotřebitelském úvěru ve věci povinných informací o předčasném splacení a sankcí za jejich porušení. Uvedl, že soud je povinen z úřední povinnosti přezkoumat dodržení informačních povinností věřitelem, pokud by jejich porušení mohlo vést k sankci pro spotřebitele. Dále potvrdil, že vnitrostátní úprava sankce v podobě ztráty práva na úroky a poplatky je přípustná, je-li porušena povinnost uvést jasný postup pro předčasné splacení úvěru.",
+   "oblasti": [
+    "spotrebitel",
+    "zavazky",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62024CJ0799",
+   "spz": "C-799/24",
+   "ecli": "ECLI:EU:C:2026:1126",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Babcock Montajes",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62024CJ0799",
+   "heslo": "Předběžná rozhodnutí o pravomoci podléhají vzájemnému uznávání",
+   "shrnuti": "Soudní dvůr EU řešil otázku, zda mezitímní rozhodnutí soudu jednoho členského státu o mezinárodní pravomoci představuje \"rozhodnutí\" ve smyslu nařízení č. 1215/2012, které musí soudy jiného členského státu uznat, a to i v případě, že bylo vydáno v rozporu s doložkou o volbě fondu. Soudní dvůr rozhodl, že takové mezitímní rozhodnutí je rozhodnutím podléhajícím povinnosti uznání bez ohledu na to, zda je či není definitvní.",
+   "oblasti": [
+    "mps",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62024CJ0773",
+   "spz": "C-773/24",
+   "ecli": "ECLI:EU:C:2026:1132",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "A. bankas",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62024CJ0773",
+   "heslo": "Zneužití vnitřní informací při obchodu investičního podniku",
+   "shrnuti": "Soudní dvůr EU rozhodoval o tom, zda se investiční podnik dopustí zneužití vnitřní informací, když na žádost klienta prodává cenné papíry na regulovaném trhu v situaci, kdy na základě jiného smluvního vztahu disponuje vnitřní informací o plánovaném prodeji týchž cenných papírů mimo regulovaný trh. Soud dospěl k závěru, že takové jednání nespadá do běžného výkonu povolání a představuje zakázané zneužití vnitřní informací, pokud porušuje profesní pravidla a přináší nespravedlivou výhodu. Dále uvedl, že v takovém případě nelze bez dalšího vycházet z obecné domněnky o použití vnitřní informace, nýbrž je úkolem orgánu dohledu provést podrobné zkoumání všech okolností.",
+   "oblasti": [
+    "finance",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62024CJ0670",
+   "spz": "C-670/24",
+   "ecli": "ECLI:EU:C:2026:1125",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Mead Johnson Nutrition (Asia Pacific) a další v. Komise",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62024CJ0670",
+   "heslo": "Přípustnost žaloby proti zahájení formálního vyšetřování státní podpory",
+   "shrnuti": "Soudní dvůr EU posuzoval, zda rozhodnutí Evropské komise o rozšíření formálního vyšetřovacího řízení ohledně státní podpory, která již byla plně provedena, představuje napadnutelný akt ve smyslu článku 263 SFEU. Dospěl k závěru, že takové rozhodnutí nemá bezprostřední a závazné právní účinky, a proto proti němu není žaloba na neplatnost přípustná.",
+   "oblasti": [
+    "soutez",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "sdeu:62024CJ0641",
+   "spz": "C-641/24",
+   "ecli": "ECLI:EU:C:2026:1137",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Maďarsko v. Komise (Accès à la correspondance officielle)",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62024CJ0641",
+   "heslo": "",
+   "shrnuti": "",
+   "oblasti": [],
+   "procesni": false,
+   "stav_shrnuti": "pripravuje",
+   "poznamka": "Shrnutí se připravuje."
+  },
+  {
+   "id": "sdeu:62024CJ0459",
+   "spz": "C-459/24",
+   "ecli": "ECLI:EU:C:2026:1136",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Svenska Bankföreningen v. Komise",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62024CJ0459",
+   "heslo": "Daňové opatření a selektivnost státní podpory",
+   "shrnuti": "Soudní dvůr EU posuzoval odvolání proti rozsudku Tribunálu ve věci švédské daně z rizika u úvěrových institucí. Konstatoval, že Tribunál nepochybil při vymezení cíle daně ani při posouzení kritéria selektivity a nezjištění závažných obtíží Komisí. Odvolání proto v celém rozsahu zamítl.",
+   "oblasti": [
+    "spravni",
+    "dane"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "sdeu:62024CJ0440",
+   "spz": "C-440/24",
+   "ecli": "ECLI:EU:C:2026:1133",
+   "druh": "rozsudek",
+   "rejstrik": "C",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Lotyšsko v. Aven",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62024CJ0440",
+   "heslo": "Pojem výhody ze strany ruských činitelů u sankcí",
+   "shrnuti": "Soudní dvůr EU řešil, zda lze na ruské podnikatele uplatnit sankce za čerpání výhod od ruských představitelů odpovědných za destabilizaci Ukrajiny a jak vykládat pojem \"výhoda\". Soud dospěl k závěru, že pojem výhody se neomezuje pouze na materiální či finanční zisk a že jednání podnikatelů v podobě přenosu vzkazů ruské vlády či varování před sankcemi představuje čerpání výhody opravňující k uplatnění restriktivních opatření.",
+   "oblasti": [
+    "spravni",
+    "mps",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
   {
    "id": "sdeu:62025TC0689",
    "spz": "T-689/25",
@@ -1039,6 +1417,25 @@
     "gdpr"
    ],
    "procesni": false
+  },
+  {
+   "id": "sdeu:62026CO0615",
+   "spz": "C-615/26",
+   "ecli": "ECLI:EU:C:2026:1097",
+   "druh": "usnesení",
+   "rejstrik": "C",
+   "datum": "2026-12-09",
+   "zverejneno": "2026-12-09",
+   "first_seen": "2026-12-17T11:07:37Z",
+   "nazev": "Mordalski v. EUIPO",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62026CO0615",
+   "heslo": "Nepřipuštění pourvoi pro absenci významné otázky",
+   "shrnuti": "Soudní dvůr řešil, zda stěžovatel dostatečně prokázal, že jeho pourvoi směřující proti rozhodnutí Tribunálu ve věci ochranných známek EU vyvolává otázku důležitou pro jednotu, koherenci nebo rozvoj práva Unie. Soudní dvůr konstatoval, že stěžovatel nepředložil konkrétní a podrobné argumenty k prokázání významu těchto otázek a neidentifikoval přesně namítaná pochybení Tribunálu. Proto pourvoi nepřipustil k věcnému přezkumu.",
+   "oblasti": [
+    "prumyslova_prava",
+    "civilni_proces"
+   ],
+   "procesni": true
   },
   {
    "id": "sdeu:62026CO0796",
