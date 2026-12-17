@@ -1,0 +1,11 @@
+[Unit]
+Description=Owl: denní sběr v 5:00 pražského času
+
+[Timer]
+OnCalendar=*-*-* 05:00:00 Europe/Prague
+AccuracySec=1min
+# Bez dohánění: zmeškaný běh (vypnutý server) nahradí záložní plán v sber.yml.
+Persistent=false
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,13 @@
+[Unit]
+Description=Owl: spustit denní sběr na GitHubu (workflow sber.yml)
+# Když GitHub neodpoví (síť, výpadek), zkusí to znovu po 3 minutách,
+# nejvýš šestkrát za hodinu. Kdyby nevyšel žádný pokus, sběr udělá záložní
+# plán přímo v sber.yml.
+StartLimitIntervalSec=1h
+StartLimitBurst=6
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/gh workflow run sber.yml -R davzavada/IP-rss-feed --ref main
+Restart=on-failure
+RestartSec=3min
