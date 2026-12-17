@@ -1688,11 +1688,12 @@ function stahniIcs(j) {
 }
 
 // Jméno úseku z metadat soudu (scraper ho ukládá vedle období a zdroje
-// přehledu). Civilní úsek je většina kalendáře a nepopisuje se; správní
-// soudnictví se ukáže, ať je jasné, proč je v IP kalendáři senát „15 A"
-// – je to žaloba proti Úřadu průmyslového vlastnictví.
+// přehledu). Civilní a obchodní úsek (MSPH ho od 16. 12. 2026 vydává
+// zvlášť) jsou většina kalendáře a nepopisují se; správní soudnictví se
+// ukáže, ať je jasné, proč je v IP kalendáři senát „15 A" – je to žaloba
+// proti Úřadu průmyslového vlastnictví.
 function usekNazev(j) {
-  if (!j.usek || j.usek === "civilni") return "";
+  if (!j.usek || j.usek === "civilni" || j.usek === "obchodni") return "";
   const court = (calData.courts || {})[j.soud] || {};
   const meta = (court.useky || {})[j.usek] || {};
   return meta.nazev || j.usek;
