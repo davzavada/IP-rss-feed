@@ -1,12 +1,19 @@
 name: Judikatura
 
+# Pouští ho denní sběr (sber.yml) – ten má plán i zálohu. Tady zůstává jen
+# ruční spuštění pro jednotlivé soudy nebo běh bez AI.
 on:
-  schedule:
-    # Jednou denně brzy ráno: 0:17 UTC je 1:17 pražského času v zimě a 2:17
-    # v létě. GitHub scheduled běhy pouští se zpožděním – v celou hodinu
-    # kolem půlnoci UTC i o 5–6 hodin –, proto minuta mimo špičku a rezerva,
-    # ať je sběr hotový před devátou ráno.
-    - cron: '17 0 * * *'
+  workflow_call:
+    inputs:
+      soudy:
+        type: string
+        default: ''
+      skip_gemini:
+        type: boolean
+        default: false
+      max_polozek:
+        type: string
+        default: '300'
   workflow_dispatch:
     inputs:
       soudy:
@@ -44,8 +51,8 @@ jobs:
           # Kus historie, ať rebase před pushem nemusí dotahovat všechno.
           fetch-depth: 50
 
-      # Jeden běh denně brzy ráno: soudy zveřejňují přes den, ráno je tak
-      # hotovo všechno z předchozího dne.
+      # Jeden běh denně v pět ráno (sber.yml): soudy zveřejňují přes den,
+      # ráno je tak hotovo všechno z předchozího dne.
       - name: Naplánovat běh
         id: plan
         run: |

@@ -1,0 +1,89 @@
+name: Denní sběr
+
+# Jediný plánovaný běh dne: judikatura (NS, NSS, ÚS, SDEU), po ní časopisy,
+# jednání, akce a měsíční přehled. V osm ráno má být na webu celý předchozí
+# den a z dnešního to, co už soudy stihly vyvěsit.
+#
+# Kdo ho spouští:
+# 1) Časovač na domácím serveru každý den v 5:00 pražského času (léto i zima)
+#    zavolá `gh workflow run sber.yml` – viz tools/casovac. Ruční spuštění
+#    (workflow_dispatch) GitHub pustí hned, kdežto vlastní plánované běhy
+#    zdržoval o 5 až 19 hodin (prosinec 2026: místo 1:17 startovaly mezi 6:44
+#    a 20:38) a sběr tak chodil každý den jindy.
+# 2) Záloha: plán GitHubu ve 4:23 UTC (5:23 v zimě, 6:23 v létě, tedy vždy až
+#    po časovači). Když sběr za posledních 20 hodin proběhl, hned skončí;
+#    když časovač vypadl (server, síť), udělá sběr on – i kdyby se zpožděním.
+run-name: ${{ github.event_name == 'schedule' && 'Denní sběr (záloha plánem GitHubu)' || 'Denní sběr' }}
+
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+    inputs:
+      skip_gemini:
+        description: 'Bez AI shrnutí (Gemini)'
+        type: boolean
+        default: false
+      prehled_nacisto:
+        description: 'Měsíční přehled napsat znovu (jinak jen když je potřeba)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# Dva sběry naráz by psaly do stejných souborů – další počká, až první
+# doběhne (a záložní pak z jeho času pozná, že už není potřeba).
+concurrency:
+  group: sber
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.plan.outputs.run }}
+    steps:
+      # Záložní běh se ptá, kdy sběr naposledy začal (docs/data/beh-*.json
+      # zapisují oba sběry po úspěšném doběhnutí). Čerstvější než 20 hodin =
+      # dnešní sběr už byl. Když se čas nepodaří zjistit, sběr se pustí –
+      # zbytečný běh navíc vadí míň než vynechaný den.
+      - name: Je sběr potřeba?
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          run=true
+          if [ '${{ github.event_name }}' = schedule ]; then
+            ted=$(date -u +%s)
+            for f in beh-judikatura beh-casopisy; do
+              beh=$(gh api "repos/$GITHUB_REPOSITORY/contents/docs/data/$f.json?ref=${GITHUB_REF_NAME}" \
+                      -H 'Accept: application/vnd.github.raw' --jq .beh 2>/dev/null) || continue
+              kdy=$(date -u -d "$beh" +%s 2>/dev/null) || continue
+              hodin=$(( (ted - kdy) / 3600 ))
+              echo "$f: poslední sběr začal $beh (před $hodin h)"
+              if [ "$hodin" -lt 20 ]; then run=false; fi
+            done
+          fi
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+          echo "$(TZ=Europe/Prague date '+%a %H:%M %Z') (${{ github.event_name }}): sběr $([ $run = true ] && echo spouštím || echo 'dnes už proběhl, končím')"
+
+  judikatura:
+    needs: plan
+    if: needs.plan.outputs.run == 'true'
+    uses: ./.github/workflows/judikatura.yml
+    secrets: inherit
+    with:
+      skip_gemini: ${{ inputs.skip_gemini || false }}
+
+  # Až po judikatuře (měsíční přehled čte její okna), ale i když judikatura
+  # skončí chybou – výpadek jednoho soudu nemá zastavit časopisy a jednání.
+  casopisy:
+    needs: [plan, judikatura]
+    if: ${{ !cancelled() && needs.plan.outputs.run == 'true' }}
+    uses: ./.github/workflows/update-feed.yml
+    secrets: inherit
+    with:
+      skip_gemini: ${{ inputs.skip_gemini || false }}
+      prehled_nacisto: ${{ inputs.prehled_nacisto || false }}

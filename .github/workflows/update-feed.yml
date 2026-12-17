@@ -1,18 +1,26 @@
 name: Časopisy, jednání, akce a přehled
 
+# Pouští ho denní sběr (sber.yml) po judikatuře – ten má plán i zálohu. Tady
+# zůstává jen ruční spuštění.
 on:
-  schedule:
-    # Jednou denně brzy ráno, stejně jako judikatura: 0:17 UTC je 1:17
-    # pražského času v zimě a 2:17 v létě. GitHub scheduled běhy pouští se
-    # zpožděním (v celou hodinu kolem půlnoci UTC i o 5–6 hodin), proto minuta
-    # mimo špičku a rezerva, ať je vše hotové před devátou ráno.
-    - cron: '17 0 * * *'
+  workflow_call:
+    inputs:
+      skip_gemini:
+        type: boolean
+        default: false
+      prehled_nacisto:
+        type: boolean
+        default: false
   workflow_dispatch:       # ruční spuštění
     inputs:
       skip_gemini:
         description: 'Přeskočit generování AI shrnutí (Gemini)'
         type: boolean
         default: false
+      prehled_nacisto:
+        description: 'Měsíční přehled napsat znovu (jinak jen když je potřeba)'
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -30,18 +38,22 @@ jobs:
       - uses: actions/checkout@v5
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          # Špička větve, ne commit z doby spuštění – v denním sběru běží
+          # až po judikatuře a přehled má číst její čerstvá okna.
+          ref: ${{ github.ref }}
           # Kus historie, ať rebase před pushem nemusí dotahovat všechno.
           fetch-depth: 50
 
-      # Jeden běh denně brzy ráno: časopisy, jednání a akce; měsíční přehled
-      # podle DIGEST_AUTO. Ruční spuštění stáhne všechno a přehled přegeneruje.
+      # Jeden běh denně v pět ráno (sber.yml): časopisy, jednání a akce;
+      # měsíční přehled podle DIGEST_AUTO. Ruční spuštění stáhne všechno
+      # a přehled přegeneruje (volba prehled_nacisto).
       - name: Naplánovat běh
         id: plan
         run: |
           scrape=true
           # Přehled: denně s DIGEST_AUTO – digest.py sám pozná, jestli je
-          # potřeba (nový měsíc, minulé selhání, doběhlá rozhodnutí); ruční
-          # spuštění ho napíše načisto (DIGEST_FORCE).
+          # potřeba (nový měsíc, minulé selhání, doběhlá rozhodnutí); s volbou
+          # prehled_nacisto ho napíše načisto (DIGEST_FORCE).
           digest=$scrape
           echo "zacatek=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
           echo "scrape=$scrape" >> "$GITHUB_OUTPUT"
@@ -105,7 +117,8 @@ jobs:
       # scraperech. Spouští se každý den s DIGEST_AUTO a digest.py napíše nový
       # jen tehdy, když je potřeba: nový měsíc (1. dne v měsíci), minulý pokus
       # selhal, nebo mezitím doběhla rozhodnutí, která v přehledu chyběla.
-      # Ručně spuštěný běh ho napíše načisto (DIGEST_FORCE).
+      # S volbou prehled_nacisto (výchozí u ručního spuštění tohoto workflow)
+      # ho napíše načisto (DIGEST_FORCE).
       - name: Měsíční přehled
         id: prehled
         if: steps.plan.outputs.digest == 'true'
@@ -114,7 +127,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SKIP_GEMINI: ${{ inputs.skip_gemini }}
           DIGEST_AUTO: '1'
-          DIGEST_FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+          DIGEST_FORCE: ${{ inputs.prehled_nacisto && '1' || '' }}
         run: python digest.py
 
       - name: Commit & push
