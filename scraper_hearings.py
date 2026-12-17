@@ -72,6 +72,9 @@ W_NS = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 SPZ_RE = re.compile(r"(\d+)\s*([A-Za-z]+)\s+(\d+)\s*/\s*(\d{4})")
 DATE_RE = re.compile(r"(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})")
 TIME_RE = re.compile(r"\d{1,2}:\d{2}")
+# Patička přehledu VS: „Zpracováno 15. 12. 2026".
+ZPRACOVANO_RE = re.compile(
+    r"zpracov[aá]no\s*(?:dne\s*)?:?\s*\d{1,2}\.\s*\d{1,2}\.\s*\d{4}", re.IGNORECASE)
 
 # Tituly, které se při porovnávání jmen soudců zahazují.
 TITLES_RE = re.compile(
@@ -155,6 +158,18 @@ def pick_link(links, keywords, prefer=(), strict=False):
     if links and not strict:
         return links[0][0], links[0][1]
     return None, None
+
+
+def nezname_dokumenty(links, cfg):
+    """Dokumenty na stránce přehledů, které nepatří žádnému úseku z configu
+    (`prehledy[].prefer`) ani mezi vědomě vynechané (`prehledy_mimo` –
+    trestní, insolvenční a kárné úseky). Soud občas přehled rozdělí: MSPH
+    od 16. 12. 2026 vydává obchodní úsek zvlášť a IP jednání z kalendáře
+    zmizela, aniž cokoli selhalo. Vrací [(url, text)]."""
+    zname = [k for p in cfg.get("prehledy", []) for k in p.get("prefer", ())]
+    zname += list(cfg.get("prehledy_mimo", ()))
+    return [(href, text) for href, text, low in links
+            if not any(k in low for k in zname)]
 
 
 # --- Parsování přehledu jednání (MSPH .docx) ---
@@ -1187,9 +1202,12 @@ def ai_text_of(data):
 def expected_rows(text):
     """Kolik jednání dokument nejspíš obsahuje – počítá data ve tvaru
     DD.MM.RRRR, na kterých každý řádek přehledu začíná. Hlavička uvádí
-    období dvěma daty, ta se odečtou."""
-    n = len(DATE_RE.findall(text or ""))
-    return max(0, n - (2 if parse_period(text or "") else 0))
+    období dvěma daty, ta se odečtou; datum zpracování v patičce
+    („Zpracováno 15. 12. 2026") se nepočítá – u přehledu s jediným jednáním
+    by jinak vypadal napůl nepřečtený."""
+    text = ZPRACOVANO_RE.sub("", text or "")
+    n = len(DATE_RE.findall(text))
+    return max(0, n - (2 if parse_period(text) else 0))
 
 
 def ocekavane_radky(data, text):
@@ -1487,9 +1505,11 @@ def orez_zmeny(zmeny):
     return ponechane[:ZMENY_MAX]
 
 
-# Úsek, který se u jednání nepopisuje – je to většina kalendáře a všude
-# by jen překážel. Ostatní (správní soudnictví) se ukazují jménem.
-VYCHOZI_USEK = "civilni"
+# Úseky, které se u jednání nepopisují – jsou to většina kalendáře a jméno
+# by všude jen překáželo (MSPH od 16. 12. 2026 vydává obchodní úsek, kam
+# patří IP senáty, zvlášť od občanskoprávního). Ostatní (správní
+# soudnictví) se ukazují jménem.
+NEPOPSANE_USEKY = ("civilni", "obchodni")
 
 
 def usek_nazev(cfg, usek):
@@ -1737,7 +1757,7 @@ def write_ics(output, path=None):
         if j.get("ucastnici"):
             desc.append("Účastníci: " + "; ".join(j["ucastnici"]))
         usek = j.get("usek") or ""
-        if usek and usek != VYCHOZI_USEK:
+        if usek and usek not in NEPOPSANE_USEKY:
             useky = (courts.get(j.get("soud"), {}) or {}).get("useky", {}) or {}
             desc.append("Úsek: " + ((useky.get(usek) or {}).get("nazev") or usek))
         desc.append("Stav řízení: " + infosoud_url(j, courts))
@@ -1864,6 +1884,21 @@ def main():
                   f"{sum(1 for it in items if it.get('ip'))} z {len(items)}")
             prehledy.append((court, cfg, items, period, zdroj, stav, otisk))
 
+    # Dokument, který nečte žádný úsek z configu: soud nejspíš přehled
+    # rozdělil nebo přejmenoval a jeho jednání by v kalendáři tiše chyběla.
+    nezname = []
+    if not local_jednani:
+        for court, cfg in config["courts"].items():
+            try:
+                nove = nezname_dokumenty(find_document_links(cfg["jednani_url"]), cfg)
+            except requests.RequestException:
+                continue
+            for href, text in nove:
+                warning(f"Jednání {court}: na stránce přehledů je dokument, který "
+                        f"nečte žádný úsek z {CONFIG_FILE}: „{text or href}“ ({href}) – "
+                        "doplnit do `prehledy`, nebo do `prehledy_mimo`")
+                nezname.append(court)
+
     if not prehledy:
         # Nic nového (přehledy beze změny nebo nedostupné) – hearings.json
         # ani .ics se nepřepisují, ať se jen kvůli časovým razítkům
@@ -1872,6 +1907,8 @@ def main():
             sys.exit(f"Nepodařilo se získat žádný přehled jednání "
                      f"(selhalo: {', '.join(selhaly)}) – výstup nechávám.")
         print("Žádný přehled jednání – výstup nechávám.")
+        if nezname:
+            sys.exit(1)
         return
 
     # 3) Fyzické osoby na iniciály jednou za běh, nad IP jednáními ze všech
@@ -1921,7 +1958,7 @@ def main():
     if selhaly:
         warning(f"Jednání: nepodařilo se získat {', '.join(selhaly)} – "
                 "tyto úseky zůstávají ve stavu z minulého běhu")
-    if selhaly or neuplne:
+    if selhaly or neuplne or nezname:
         # Až po zápisu, ať se neztratí, co se z ostatních přehledů získat
         # dalo. Workflow má u kroku continue-on-error a ohlásí to varováním.
         sys.exit(1)

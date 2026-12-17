@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-14T13:59:37+00:00",
-  "note": "IP senáty MSPH a VS Praha podle rozvrhů práce. Senát = číslo soudního oddělení + rejstřík, jak se objevuje ve spisové značce. Podle `senaty` se filtrují jednání; `sestavy` říkají, kdo senátům předsedá, kdo v nich sedí a co soudí (patička kalendáře), `sestavy_navic` jsou senáty jen pro patičku, podle kterých se nefiltruje. Seznamy jsou sepsané ručně podle rozvrhu v `rozvrh_zdroj` (`platnost`, `platnost_od`); scraper_hearings.py je jednou týdně přepíše AI extrakcí, až soud vyvěsí rozvrh s pozdějším datem platnosti. Předběžná opatření (rejstřík Nc) se nepoznávají podle čísla senátu – to je u Nc číslo rejstříku, ne oddělení – ale podle předsedy senátu ze seznamu `soudci`. Žaloby proti Úřadu průmyslového vlastnictví (úsek správního soudnictví MSPH, vlastní dokument v `prehledy`) se nepoznávají podle senátu vůbec, ale podle žalovaného: jednání, kde je mezi účastníky některý ze vzorů `ucastnici_ip`, je IP v kterémkoli senátu a úseku obou soudů. Vzory se porovnávají bez diakritiky a velikosti písmen, jako celá slova.",
+  "note": "IP senáty MSPH a VS Praha podle rozvrhů práce. Senát = číslo soudního oddělení + rejstřík, jak se objevuje ve spisové značce. Podle `senaty` se filtrují jednání; `sestavy` říkají, kdo senátům předsedá, kdo v nich sedí a co soudí (patička kalendáře), `sestavy_navic` jsou senáty jen pro patičku, podle kterých se nefiltruje. Seznamy jsou sepsané ručně podle rozvrhu v `rozvrh_zdroj` (`platnost`, `platnost_od`); scraper_hearings.py je jednou týdně přepíše AI extrakcí, až soud vyvěsí rozvrh s pozdějším datem platnosti. Předběžná opatření (rejstřík Nc) se nepoznávají podle čísla senátu – to je u Nc číslo rejstříku, ne oddělení – ale podle předsedy senátu ze seznamu `soudci`. `prehledy` jsou dokumenty, které soud na stránce `jednani_url` vydává a které se čtou (MSPH od 16. 12. 2026 zvlášť občanskoprávní a obchodní úsek – IP senáty Cm jsou v obchodním); `prehledy_mimo` jsou slova dokumentů, které se vědomě nečtou (trestní, insolvenční, kárné). Na dokument, který nepatří nikam, běh upozorní. Žaloby proti Úřadu průmyslového vlastnictví (úsek správního soudnictví MSPH, vlastní dokument v `prehledy`) se nepoznávají podle senátu vůbec, ale podle žalovaného: jednání, kde je mezi účastníky některý ze vzorů `ucastnici_ip`, je IP v kterémkoli senátu a úseku obou soudů. Vzory se porovnávají bez diakritiky a velikosti písmen, jako celá slova.",
   "courts": {
     "MS": {
       "nazev": "Městský soud v Praze",
@@ -14,10 +14,22 @@
           "prefer": [
             "civiln",
             "civil",
+            "obcanskopr",
             " cu",
             "cu.",
             "cu_",
             "_cu"
+          ],
+          "keywords": [
+            "jednani",
+            "prehled"
+          ]
+        },
+        {
+          "usek": "obchodni",
+          "nazev": "Obchodní úsek",
+          "prefer": [
+            "obchodn"
           ],
           "keywords": [
             "jednani",
@@ -40,6 +52,9 @@
             "prehled"
           ]
         }
+      ],
+      "prehledy_mimo": [
+        "trestn"
       ],
       "senaty": [
         "1 Cm",
@@ -267,6 +282,14 @@
             "kalendar"
           ]
         }
+      ],
+      "prehledy_mimo": [
+        "trestn",
+        "insolven",
+        "karn",
+        "_tu",
+        "_iu",
+        "_ku"
       ],
       "senaty": [
         "1 Cmo",

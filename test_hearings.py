@@ -1339,6 +1339,69 @@ check("oříznutí vstupu pro AI se ohlásí", "::warning::" in log
       and sim.dotazy and len(sim.dotazy[0]) == 20, log)
 
 # =====================================================================
+print("\n20) Obchodní úsek MSPH a dokumenty mimo config")
+# =====================================================================
+# Od 16. 12. 2026 vydává MSPH čtyři přehledy: trestní, správní,
+# občanskoprávní a obchodní. IP senáty (Cm) jsou v obchodním – dokud ho
+# config neznal, četl se jen občanskoprávní a jednání v kalendáři chyběla.
+def odkaz(soud, soubor, text):
+    href = f"https://msp.gov.cz/documents/d/{soud}/{soubor}"
+    return (href, text, s.strip_diacritics(href + " " + text).lower())
+
+ms_odkazy = [odkaz("mestsky-soud-v-praze", f"{u}-usek-16-31-12-2026", n) for u, n in
+             (("trestni", "Trestní"), ("spravni", "Správní"),
+              ("civilni", "Občanskoprávní"), ("obchodni", "Obchodní"))]
+vybrane = {p["usek"]: s.pick_link(ms_odkazy, tuple(p["keywords"]), tuple(p["prefer"]),
+                                  strict=True)[0] for p in cfg_ms["prehledy"]}
+check("MSPH: každý úsek si vezme svůj dokument",
+      vybrane == {u: f"https://msp.gov.cz/documents/d/mestsky-soud-v-praze/{u}-usek-16-31-12-2026"
+                  for u in ("civilni", "obchodni", "spravni")}, str(vybrane))
+check("MSPH: trestní přehled je vědomě vynechaný, nic neznámého",
+      s.nezname_dokumenty(ms_odkazy, cfg_ms) == [])
+bez_obchodniho = dict(cfg_ms, prehledy=[p for p in cfg_ms["prehledy"] if p["usek"] != "obchodni"])
+check("dokument, který nečte žádný úsek, se ohlásí",
+      [text for _, text in s.nezname_dokumenty(ms_odkazy, bez_obchodniho)] == ["Obchodní"])
+cfg_vs = json.load(open(s.CONFIG_FILE))["courts"]["VS"]
+vs_odkazy = [odkaz("vrchni-soud-v-praze", f, n) for f, n in
+             (("prehled_jednacky_cu", "Úsek civilního soudnictví"),
+              ("prehled_jednacky_tu", "Úsek trestního soudnictví"),
+              ("prehled_jednacky_iu-2", "Úsek insolvenčního soudnictví"),
+              ("prehled_jednacky_ku", "Úsek kárných senátů"))]
+check("VS: ostatní úseky jsou vědomě vynechané",
+      s.nezname_dokumenty(vs_odkazy, cfg_vs) == [])
+
+radky_32cm = [["16.12.2026", "101", "JUDr. Mgr. Petr Košík, Ph.D.", "32Cm 1/2026", "09:00",
+               ["Alfa a.s.", "Beta s.r.o."]],
+              ["17.12.2026", "101", "JUDr. Někdo Jiný", "64Cm 5/2026", "10:00",
+               ["Gama a.s.", "Delta s.r.o."]]]
+with s_ai(None):
+    (items, per, _, stav, _), _ = tichy(
+        s.scrape_jednani, "MS", cfg_ms, {"usek": "obchodni"},
+        docx_soubor(build_docx(radky_32cm, od="16.12.2026", do="31.12.2026")))
+s.mark_ip(items, cfg_ms)
+vystup = {"jednani": []}
+with s_ai(None):
+    tichy(s.merge_output, vystup, "MS", items, per, None, cfg_ms, redigovat=False)
+check("obchodní úsek: IP senát se uloží pod úsekem obchodni",
+      stav == s.PREHLED_OK and [(j["spz"], j["usek"]) for j in vystup["jednani"]]
+      == [("32 Cm 1/2026", "obchodni")], str(vystup["jednani"]))
+check("obchodní úsek: jméno úseku jde do metadat soudu",
+      vystup["courts"]["MS"]["useky"]["obchodni"]["nazev"] == "Obchodní úsek")
+with tempfile.TemporaryDirectory() as d:
+    cesta = os.path.join(d, "h.ics")
+    tichy(s.write_ics, vystup, cesta)
+    ics = open(cesta, encoding="utf-8").read()
+check("obchodní úsek se v .ics nepopisuje (jako civilní)", "32 Cm 1/2026" in ics.replace("\r\n ", "")
+      and "sek: Obchodn" not in ics.replace("\r\n ", ""), ics[:400])
+
+# Přehled VS s jediným jednáním: datum zpracování v patičce není jednání.
+kratky = build_pdf_text([["16.12.2026", "2", "JUDr. Milada Uhlířová", "7Cmo 210/2026", "11:00",
+                          ["Alfa a.s.", "Beta s.r.o."]]], od="16.12.2026", do="31.12.2026")
+check("patička „Zpracováno“ se do očekávaných řádků nepočítá",
+      s.expected_rows(kratky + "\nZpracováno 15. 12. 2026") == 1
+      and len(s.parse_jednani_text(kratky + "\nZpracováno 15. 12. 2026")[0]) == 1)
+
+# =====================================================================
 failed = [n for n, ok, _ in results if not ok]
 print(f"\n{len(results) - len(failed)}/{len(results)} testů prošlo")
 if failed:
