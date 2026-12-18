@@ -3107,7 +3107,7 @@ const LH_MESICE_V = ["lednu", "únoru", "březnu", "dubnu", "květnu", "červnu"
                      "srpnu", "září", "říjnu", "listopadu", "prosinci"];
 
 let lhPredpis = "osr";
-let lhVysledek = null;   // poslední platný výsledek (pro kalendář a kopírování)
+let lhVysledek = null;   // poslední platný výsledek (pro kopírování)
 let lhVybrana = null;    // předvolba, které odpovídá zadaná lhůta
 
 // „15 dnů", „2 měsíce"
@@ -3216,12 +3216,11 @@ function lhVykresliVysledek() {
     (lhVybrana && lhVybrana.pm ? '<p class="lh-v-pm">Nepodá-li nikdo z oprávněných ' + esc(lhVybrana.pm)
       + " a lhůta uplyne všem, nabývá rozhodnutí právní moci následující den: " + esc(lhDen(po)) + ".</p>" : "") +
     '<div class="lh-v-akce">' +
-      '<button type="button" class="btn" id="lh-ics">Přidat do kalendáře</button>' +
       '<button type="button" class="btn" id="lh-kopie">Kopírovat</button>' +
     "</div>";
 }
 
-// Text výsledku do schránky a do kalendáře (s obyčejnými mezerami):
+// Text výsledku do schránky (s obyčejnými mezerami):
 // „Lhůta 15 dnů od 18. 12. 2026 končí v pondělí 4. 1. 2027 (§ 57 OSŘ)."
 function lhText(v) {
   const d = dateOf(v.start);
@@ -3233,30 +3232,6 @@ function lhText(v) {
 // „§ 57 OSŘ", „§ 605 až 607 OZ"
 function lhParagraf(p) {
   return p.par + " " + p.zkratka;
-}
-
-// Celodenní událost na poslední den lhůty.
-function lhStahniIcs(v) {
-  const bez = iso => iso.replace(/-/g, "");
-  const ted = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
-  const radky = [
-    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Owl//Kalkulacka lhut//CS", "BEGIN:VEVENT",
-    "UID:lhuta-" + bez(v.start) + "-" + v.pocet + v.jednotka + "-" + v.predpis.id + "@owl.davidzavada.cz",
-    "DTSTAMP:" + ted,
-    "DTSTART;VALUE=DATE:" + bez(v.konec),
-    "DTEND;VALUE=DATE:" + bez(Lhuty.pridejDny(v.konec, 1)),
-    "SUMMARY:Konec lhůty (" + lhDelka(v.pocet, v.jednotka) + ")",
-    "DESCRIPTION:" + lhText(v).replace(/([,;\\])/g, "\\$1"),
-    "END:VEVENT", "END:VCALENDAR"
-  ];
-  const url = URL.createObjectURL(new Blob([radky.join("\r\n") + "\r\n"], { type: "text/calendar;charset=utf-8" }));
-  const odkaz = document.createElement("a");
-  odkaz.href = url;
-  odkaz.download = "lhuta-" + v.konec + ".ics";
-  document.body.appendChild(odkaz);
-  odkaz.click();
-  odkaz.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 2000);
 }
 
 // Předvolba je vybraná, dokud jí odpovídá délka lhůty ve formuláři. Dvě mohou
@@ -3286,12 +3261,13 @@ function lhVykresliPredpis() {
   const p = Lhuty.predpis(lhPredpis);
   Array.from(document.getElementById("lh-predpis").children).forEach(b =>
     b.setAttribute("aria-pressed", String(b.dataset.lhPredpis === p.id)));
-  const odkaz = '<a href="' + safeHref(p.odkaz) + '" target="_blank" rel="noopener">' + esc(p.par + " " + nazevPredpisu2p(p)) + "</a>";
-  document.getElementById("lh-pravidla").innerHTML =
-    '<h3 class="lh-pravidla-nadpis">Jak se počítá podle ' + odkaz + "</h3>" +
+  // Rozbalovací blok je v HTML napořád, mění se jen obsah – po přepnutí
+  // předpisu zůstane otevřený, pokud ho uživatel otevřel.
+  document.getElementById("lh-pravidla-nadpis").textContent = "Jak se počítá podle " + p.par + " " + nazevPredpisu2p(p);
+  document.getElementById("lh-pravidla-telo").innerHTML =
     "<ul>" + p.pravidla.map(([veta, odst]) =>
       "<li>" + esc(veta) + ' <span class="lh-odst">' + esc(odst) + "</span></li>").join("") + "</ul>" +
-    '<p class="lh-pravidla-pozn">Svátky podle § 1 a 2 zákona č. 245/2000 Sb. Lhůty určené podle hodin kalkulačka nepočítá. Výsledek je pomůcka: nezohledňuje stavení ani přerušení lhůty a den rozhodné skutečnosti (například doručení fikcí) musíte určit sami.</p>';
+    '<p class="lh-pravidla-pozn"><a href="' + safeHref(p.odkaz) + '" target="_blank" rel="noopener">Znění v e-Sbírce</a>. Svátky podle § 1 a 2 zákona č. 245/2000 Sb. Lhůty určené podle hodin kalkulačka nepočítá. Výsledek je pomůcka: nezohledňuje stavení ani přerušení lhůty a den rozhodné skutečnosti (například doručení fikcí) musíte určit sami.</p>';
 }
 
 // Název předpisu ve 2. pádě pro nadpis „Jak se počítá podle § 57 občanského soudního řádu".
@@ -3339,8 +3315,6 @@ function initLhuty() {
       pocet.value = v.pocet;
       jednotka.value = v.jednotka;
       lhPrekresli();
-    } else if (b.id === "lh-ics" && lhVysledek) {
-      lhStahniIcs(lhVysledek);
     } else if (b.id === "lh-kopie" && lhVysledek && navigator.clipboard) {
       navigator.clipboard.writeText(lhText(lhVysledek)).then(() => {
         b.textContent = "Zkopírováno";
