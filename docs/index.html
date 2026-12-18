@@ -111,6 +111,9 @@
   <symbol id="icon-arrow-down" viewBox="0 0 24 24">
     <path d="M12 5v14M19 12l-7 7-7-7"></path>
   </symbol>
+  <symbol id="icon-hourglass" viewBox="0 0 24 24">
+    <path d="M5 22h14M5 2h14M17 22v-4.17a2 2 0 0 0-.59-1.42L12 12l-4.41 4.41A2 2 0 0 0 7 17.83V22M7 2v4.17a2 2 0 0 0 .59 1.42L12 12l4.41-4.41A2 2 0 0 0 17 6.17V2"></path>
+  </symbol>
   <symbol id="icon-info" viewBox="0 0 24 24">
     <circle cx="12" cy="12" r="9"></circle><path d="M12 11v5M12 8h.01"></path>
   </symbol>
@@ -147,6 +150,10 @@
     <span class="nav-label">Kalendáře</span>
     <a href="#kalendar" title="Kalendář jednání" data-jen="kalendar"><svg class="nav-ico" aria-hidden="true"><use href="#icon-calendar"></use></svg><span>Kalendář jednání</span></a>
     <a href="#akce" title="Kalendář akcí"><svg class="nav-ico" aria-hidden="true"><use href="#icon-ticket"></use></svg><span>Kalendář akcí</span></a>
+  </div>
+  <div class="nav-group">
+    <span class="nav-label">Nástroje</span>
+    <a href="#lhuty" title="Kalkulačka lhůt"><svg class="nav-ico" aria-hidden="true"><use href="#icon-hourglass"></use></svg><span>Kalkulačka lhůt</span></a>
   </div>
 </nav>
 
@@ -282,6 +289,46 @@
   <div class="feed" id="feed-akce"><p class="loading">Načítám...</p></div>
 </section>
 
+<section class="page" id="lhuty" hidden>
+  <div class="page-head">
+    <h2 class="page-title">Kalkulačka lhůt</h2>
+    <p class="page-desc"><span class="jen-d">Poslední den lhůty podle procesních předpisů a občanského zákoníku, s víkendy a svátky. Počítá se ve vašem prohlížeči, nikam se nic neodesílá.</span><span class="jen-m">Poslední den lhůty s víkendy a svátky.</span></p>
+  </div>
+  <!-- Zadání vlevo, výsledek vpravo (na telefonu pod sebou). Přepínač
+       předpisů, jednotky, předvolby a výsledek plní initLhuty() v app.js,
+       počítá lhuty.js. -->
+  <div class="lh">
+    <div class="lh-zadani">
+      <div class="lh-polozka">
+        <span class="lh-stitek" id="lh-predpis-stitek">Předpis</span>
+        <div class="segment" id="lh-predpis" role="group" aria-labelledby="lh-predpis-stitek"></div>
+      </div>
+      <div class="lh-pole">
+        <label class="lh-polozka">
+          <span class="lh-stitek">Den rozhodné skutečnosti</span>
+          <input type="date" id="lh-den" required>
+        </label>
+        <div class="lh-polozka">
+          <span class="lh-stitek" id="lh-delka-stitek">Lhůta</span>
+          <div class="lh-delka" role="group" aria-labelledby="lh-delka-stitek">
+            <input type="number" id="lh-pocet" min="1" step="1" inputmode="numeric" aria-label="Délka lhůty">
+            <span class="sled-select"><select id="lh-jednotka" aria-label="Jednotka lhůty"></select></span>
+          </div>
+        </div>
+        <p class="lh-napoveda">Den rozhodné skutečnosti je typicky den doručení. Do lhůty se nepočítá.</p>
+      </div>
+      <div class="lh-predvolby" id="lh-predvolby" role="group" aria-label="Typické lhůty"></div>
+      <p class="lh-predvolba-popis" id="lh-predvolba-popis" hidden></p>
+    </div>
+    <div class="lh-vysledek" id="lh-vysledek" aria-live="polite"></div>
+  </div>
+  <!-- Pravidla počítání: sbalená, vidět je jen nadpis. -->
+  <details class="lh-pravidla" id="lh-pravidla">
+    <summary><svg class="nav-ico" aria-hidden="true"><use href="#icon-chevron"></use></svg><span id="lh-pravidla-nadpis"></span></summary>
+    <div class="lh-pravidla-telo" id="lh-pravidla-telo"></div>
+  </details>
+</section>
+
 </div><!-- /.obsah -->
 </main>
 
@@ -300,6 +347,7 @@
   <div class="dialog-telo" id="nastaveni-obsah"></div>
 </dialog>
 
+<script src="lhuty.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

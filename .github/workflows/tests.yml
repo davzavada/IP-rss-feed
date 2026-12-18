@@ -18,6 +18,7 @@ on:
       - 'api/**'
       - 'docs/data/oblasti.json'
       - 'docs/data/ns_senaty.json'
+      - 'docs/lhuty.js'
       - 'test_hearings.py'
       - 'test_journals.py'
       - 'test_judikatura.py'
@@ -59,3 +60,5 @@ jobs:
         run: node --test tests/test_pdf_api.js
       - name: Testy průběhu řízení z InfoSoudu
         run: node --test tests/test_infosoud_api.js
+      - name: Testy kalkulačky lhůt
+        run: node --test tests/test_lhuty.js

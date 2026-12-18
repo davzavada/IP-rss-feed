@@ -497,6 +497,76 @@ a.digest-source:hover { border-color: var(--faint); text-decoration: none; }
 .btn:disabled { opacity: 0.5; cursor: default; }
 .btn-hlavni:disabled:hover { opacity: 0.5; }
 .btn[hidden] { display: none; }
+/* ===== Kalkulačka lhůt =====
+   Karta o dvou polovinách: vlevo zadání, vpravo výsledek na podkladu. */
+.lh {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  border: 1px solid var(--border); border-radius: 12px; background: var(--card); overflow: hidden;
+}
+.lh-zadani { display: flex; flex-direction: column; gap: 16px; padding: 20px 24px; }
+.lh-polozka { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.lh-stitek { font-size: 13px; font-weight: 500; color: var(--foreground); }
+.lh-pole { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+.lh-delka { display: flex; gap: 6px; }
+.lh input, .lh select {
+  min-width: 0; height: 36px; font: inherit; font-size: 14px; color: var(--foreground); background: var(--background);
+  border: 1px solid var(--border); border-radius: 8px; padding: 0 10px; font-variant-numeric: tabular-nums;
+}
+.lh input[type="number"] { width: 72px; flex: none; }
+.lh .sled-select { flex: 1; min-width: 0; }
+.lh .sled-select select { width: 100%; }
+.lh-napoveda, .lh-predvolba-popis { margin: 0; font-size: 13px; line-height: 1.5; color: var(--muted-foreground); }
+/* Nápověda ke dni: na širokém okně pod oběma poli, na úzkém hned pod dnem. */
+.lh-napoveda { grid-column: 1 / -1; margin-top: -6px; }
+.lh #lh-predpis { flex-wrap: wrap; }
+.lh-predvolby { display: flex; flex-wrap: wrap; gap: 6px; }
+.lh-predvolby[hidden], .lh-predvolba-popis[hidden] { display: none; }
+.lh-predvolba {
+  display: inline-flex; align-items: baseline; gap: 6px; padding: 5px 10px; font: inherit; font-size: 13px;
+  border: 1px solid var(--border); border-radius: 999px; background: var(--background); color: var(--foreground); cursor: pointer;
+}
+.lh-predvolba:hover { background: var(--accent); }
+.lh-predvolba[aria-pressed="true"] { border-color: var(--foreground); }
+.lh-predvolba-delka { color: var(--muted-foreground); font-variant-numeric: tabular-nums; }
+
+.lh-vysledek {
+  display: flex; flex-direction: column; gap: 6px; padding: 20px 24px;
+  background: var(--panel); border-left: 1px solid var(--border);
+}
+.lh-vysledek p { margin: 0; }
+.lh-v-stitek { font-size: 13px; font-weight: 500; color: var(--muted-foreground); }
+.lh-v-den { font-size: 26px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; }
+.lh-v-za { font-size: 14px; color: var(--fg-2); }
+.lh-v-prazdno { margin: auto 0; font-size: 14px; color: var(--muted-foreground); }
+.lh-kroky {
+  margin: 10px 0 0; padding: 12px 0 0 20px; border-top: 1px solid var(--border);
+  display: flex; flex-direction: column; gap: 6px; font-size: 13px; line-height: 1.5; color: var(--fg-2);
+}
+.lh-vysledek .lh-v-pm { margin-top: 6px; font-size: 13px; line-height: 1.5; color: var(--muted-foreground); }
+.lh-v-akce { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 14px; }
+
+.lh-pravidla { font-size: 14px; line-height: 1.55; color: var(--fg-2); max-width: 90ch; }
+.lh-pravidla summary {
+  display: inline-flex; align-items: center; gap: 6px; cursor: pointer; list-style: none;
+  font-size: 15px; font-weight: 600; color: var(--foreground);
+}
+.lh-pravidla summary::-webkit-details-marker { display: none; }
+.lh-pravidla summary .nav-ico { width: 16px; height: 16px; flex: none; transform: rotate(-90deg); transition: transform 0.15s ease; }
+.lh-pravidla[open] summary .nav-ico { transform: none; }
+.lh-pravidla-telo { padding-top: 8px; }
+.lh-pravidla ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
+.lh-odst { color: var(--muted-foreground); white-space: nowrap; }
+.lh-pravidla-pozn { margin: 12px 0 0; font-size: 13px; color: var(--muted-foreground); }
+@media (max-width: 760px) {
+  .lh { grid-template-columns: minmax(0, 1fr); }
+  .lh-zadani, .lh-vysledek { padding: 16px; }
+  .lh-pole { grid-template-columns: minmax(0, 1fr); }
+  .lh-pole > .lh-polozka:not(label) { order: 1; }
+  .lh input[type="number"] { width: 88px; }
+  .lh-vysledek { border-left: 0; border-top: 1px solid var(--border); }
+  .lh-v-den { font-size: 22px; }
+}
+
 /* Změna proti minulému přehledu – u jednání v bublině. */
 .cal-zmena {
   display: inline-block; border-radius: 6px; padding: 1px 7px;

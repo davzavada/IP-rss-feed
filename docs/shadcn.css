@@ -335,6 +335,17 @@ a.digest-source:hover { border-color: var(--border); background: var(--accent); 
   outline: 3px solid color-mix(in oklab, var(--ring) 50%, transparent); outline-offset: 0; border-color: var(--ring);
 }
 
+/* ===== Kalkulačka lhůt (Card, Input) ===== */
+.lh { border-radius: var(--radius-xl); box-shadow: var(--shadow-sm); }
+.lh input, .lh select { border-color: var(--input); border-radius: var(--radius-md); box-shadow: var(--shadow-xs); }
+.lh input:focus-visible, .lh select:focus-visible {
+  outline: 3px solid color-mix(in oklab, var(--ring) 50%, transparent); outline-offset: 0; border-color: var(--ring);
+}
+.lh-predvolba { box-shadow: var(--shadow-xs); }
+.lh-predvolba[aria-pressed="true"] { border-color: var(--primary); background: var(--sun-bg); }
+.lh-vysledek { background: color-mix(in oklab, var(--muted) 45%, var(--card)); }
+.lh-pravidla a { text-decoration: underline; text-decoration-color: var(--sun-bottom); text-underline-offset: 3px; }
+
 /* ===== Můj výběr (Dialog, Checkbox, Switch) ===== */
 .dialog { border: 0; border-radius: var(--radius); box-shadow: var(--shadow-dialog); }
 .dialog::backdrop { background: rgb(0 0 0 / 0.5); }
