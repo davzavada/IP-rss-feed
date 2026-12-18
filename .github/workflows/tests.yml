@@ -19,6 +19,8 @@ on:
       - 'docs/data/oblasti.json'
       - 'docs/data/ns_senaty.json'
       - 'docs/lhuty.js'
+      - 'redline/**'
+      - 'docs/redline/**'
       - 'test_hearings.py'
       - 'test_journals.py'
       - 'test_judikatura.py'
@@ -62,3 +64,21 @@ jobs:
         run: node --test tests/test_infosoud_api.js
       - name: Testy kalkulačky lhůt
         run: node --test tests/test_lhuty.js
+      # Redline (redline/) je aplikace s vlastním sestavením; hotové soubory
+      # jsou uložené v docs/redline/, odkud je Vercel servíruje. Poslední krok
+      # hlídá, že uložené soubory odpovídají zdroji.
+      - name: Redline – závislosti
+        run: npm ci
+        working-directory: redline
+      - name: Redline – testy
+        run: npm test
+        working-directory: redline
+      - name: Redline – kontrola typů
+        run: npm run lint
+        working-directory: redline
+      - name: Redline – sestavení odpovídá zdroji
+        run: |
+          npm run build
+          git status --porcelain -- ../docs/redline
+          test -z "$(git status --porcelain -- ../docs/redline)"
+        working-directory: redline

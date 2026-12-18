@@ -382,3 +382,16 @@ a.digest-source:hover { border-color: var(--border); background: var(--accent); 
   .archiv-prepinac button { height: auto; }
   .dialog { border-radius: 0; box-shadow: none; }
 }
+
+/* ===== Redline =====
+   Aplikace v rámu (docs/redline/) vyplní okno pod hlavičkou: tři sloupce
+   potřebují šířku i výšku, proto stránka nemá strop šířky a okraje jsou
+   užší. Výška se počítá z okna, ať se neposouvá stránka i rám zároveň. */
+.obsah:has(> #redline:not([hidden])) { max-width: none; }
+main:has(#redline:not([hidden])) { padding: 24px 24px 16px; }
+#redline:not([hidden]) { height: calc(100dvh - var(--head-h) - 40px); min-height: 460px; gap: 16px; }
+.redline-okno { flex: 1; min-height: 0; width: 100%; border: 0; display: block; background: var(--background); color-scheme: light dark; }
+@media (max-width: 640px) {
+  main:has(#redline:not([hidden])) { padding: 16px 12px 12px; }
+  #redline:not([hidden]) { height: calc(100dvh - var(--head-h) - 28px); gap: 12px; }
+}
