@@ -9,7 +9,14 @@ export enum ChangeType {
    * (e.g. "smlouva" → "SMLOUVA"). Not a replacement — it is flagged, not
    * struck out and re-inserted.
    */
-  CASE_CHANGED = 'CASE_CHANGED'
+  CASE_CHANGED = 'CASE_CHANGED',
+  /**
+   * Text taken out here and put back elsewhere: the place it left. Exists only
+   * in the source, like REMOVED. Its other end has the same `moveId`.
+   */
+  MOVED_FROM = 'MOVED_FROM',
+  /** The place moved text arrived at. Exists only in the target, like ADDED. */
+  MOVED_TO = 'MOVED_TO'
 }
 
 export interface Document {
@@ -38,4 +45,14 @@ export interface DiffSegment {
    * `segments.filter(s => s.type !== ADDED).map(s => s.originalText ?? s.text)`.
    */
   originalText?: string;
+  /** Pairs the two ends of a move: set on MOVED_FROM and MOVED_TO only. */
+  moveId?: number;
 }
+
+/** Text that is in the source document only: deleted, or moved away. */
+export const isSourceOnly = (type: ChangeType): boolean =>
+  type === ChangeType.REMOVED || type === ChangeType.MOVED_FROM;
+
+/** Text that is in the target document only: inserted, or moved in. */
+export const isTargetOnly = (type: ChangeType): boolean =>
+  type === ChangeType.ADDED || type === ChangeType.MOVED_TO;

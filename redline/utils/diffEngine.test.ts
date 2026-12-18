@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { countChars, generateSmartDiff, summarizeDiff, tokenize } from './diffEngine';
-import { ChangeType, DiffSegment } from '../types';
+import { ChangeType, DiffSegment, isSourceOnly, isTargetOnly } from '../types';
 
 // --- helpers ----------------------------------------------------------------
 
@@ -18,14 +18,14 @@ const render = (segments: DiffSegment[]): string =>
 /** The source document as the segments describe it. */
 const rebuildSource = (segments: DiffSegment[]): string =>
   segments
-    .filter(s => s.type !== ChangeType.ADDED)
+    .filter(s => !isTargetOnly(s.type))
     .map(s => s.originalText ?? s.text)
     .join('');
 
 /** The target document as the segments describe it. */
 const rebuildTarget = (segments: DiffSegment[]): string =>
   segments
-    .filter(s => s.type !== ChangeType.REMOVED)
+    .filter(s => !isSourceOnly(s.type))
     .map(s => s.text)
     .join('');
 
@@ -46,7 +46,7 @@ const expectWellFormed = (a: string, b: string, segments: DiffSegment[]) => {
     // 2. No empty segments, and no two neighbours of the same kind (they would
     //    render as two boxes and count as two changes).
     expect(seg.text.length + (seg.originalText?.length ?? 0)).toBeGreaterThan(0);
-    if (i > 0) expect(seg.type).not.toBe(segments[i - 1].type);
+    if (i > 0 && seg.moveId === segments[i - 1].moveId) expect(seg.type).not.toBe(segments[i - 1].type);
 
     // 3. A deletion always precedes the matching insertion, never the reverse.
     if (seg.type === ChangeType.ADDED && i + 1 < segments.length) {
@@ -390,5 +390,29 @@ describe('character counts', () => {
       removedChars: 0,
       caseChangedChars: 0,
     });
+  });
+});
+
+describe('whole paragraphs', () => {
+  it('inserts a new paragraph with its own full stop and break', () => {
+    const a = 'Riziko přechází okamžikem převzetí.\n\nTato smlouva nabývá účinnosti podpisem.';
+    const b =
+      'Riziko přechází podpisem protokolu.\n\nKupní cena činí 2 750 000 Kč.\n\nTato smlouva nabývá účinnosti podpisem.';
+    const segments = generateSmartDiff(a, b, { detectMoves: false });
+    expectWellFormed(a, b, segments);
+    expect(segments.filter(s => s.type === ChangeType.ADDED).map(s => s.text)).toContain(
+      'Kupní cena činí 2 750 000 Kč.\n\n'
+    );
+  });
+
+  it('deletes one the same way', () => {
+    const b = 'Riziko přechází okamžikem převzetí.\n\nTato smlouva nabývá účinnosti podpisem.';
+    const a =
+      'Riziko přechází podpisem protokolu.\n\nKupní cena činí 2 750 000 Kč.\n\nTato smlouva nabývá účinnosti podpisem.';
+    const segments = generateSmartDiff(a, b, { detectMoves: false });
+    expectWellFormed(a, b, segments);
+    expect(segments.filter(s => s.type === ChangeType.REMOVED).map(s => s.text)).toContain(
+      'Kupní cena činí 2 750 000 Kč.\n\n'
+    );
   });
 });

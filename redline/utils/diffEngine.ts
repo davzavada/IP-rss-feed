@@ -1,5 +1,6 @@
 import * as Diff from 'diff';
 import { ChangeType, DiffSegment } from '../types';
+import { detectMoves } from './moves';
 
 // =============================================================================
 // Redline engine
@@ -34,6 +35,20 @@ export interface DiffOptions {
    */
   ignoreWhitespace?: boolean;
   /**
+   * Treat typographic variants as the same character: „“”«» and " as one
+   * quotation mark, ‚‘’ and ' as one apostrophe, every dash and the minus sign
+   * as a hyphen, and drop soft hyphens and zero-width characters. Comparing a
+   * PDF against a Word file otherwise flags every quote. Default: true.
+   */
+  ignoreTypography?: boolean;
+  /**
+   * Report text that was taken out in one place and put back in another as a
+   * move (ChangeType.MOVED_FROM / MOVED_TO) rather than a deletion and an
+   * unrelated insertion. Only substantial passages count; see detectMoves.
+   * Default: true.
+   */
+  detectMoves?: boolean;
+  /**
    * Wall-clock budget in ms for one whole comparison. Two long, wholly unrelated
    * texts can otherwise keep the exact (Myers) diff busy for tens of seconds and
    * lock up the UI; whatever is still unresolved when the budget runs out is
@@ -47,6 +62,8 @@ type Options = Required<DiffOptions>;
 const DEFAULT_OPTIONS: Options = {
   ignoreCase: true,
   ignoreWhitespace: true,
+  ignoreTypography: true,
+  detectMoves: true,
   timeoutMs: 1000,
 };
 
@@ -74,27 +91,44 @@ const remainingBudget = (ctx: Ctx): number => Math.max(1, ctx.deadline - Date.no
 //   * a single punctuation character. Punctuation is deliberately *not* grouped
 //     into runs: a comma added after ")" should redline the comma, not "), ".
 //
+// Soft hyphens and zero-width characters are invisible: inside a word they stay
+// part of it (and drop out of its key), on their own they count as whitespace.
+//
 // The alternatives cover every code point, so tokenize(t).join('') === t.
 const TOKEN_RE =
-  /\p{N}{1,2}\.[ \u00A0]?\p{N}{1,2}\.[ \u00A0]?\p{N}{2,4}(?![\p{L}\p{N}])|[\p{L}\p{N}_]+(?:[.,]\p{N}+)*|\s+|[^\p{L}\p{N}_\s]/gu;
+  /\p{N}{1,2}\.[  ]?\p{N}{1,2}\.[  ]?\p{N}{2,4}(?![\p{L}\p{N}])|[\p{L}\p{N}_][\p{L}\p{N}_­​-‍⁠]*(?:[.,]\p{N}+)*|[\s­​-‍⁠]+|[^\p{L}\p{N}_\s]/gu;
 
 export const tokenize = (text: string): string[] => text.match(TOKEN_RE) ?? [];
 
-const WHITESPACE_RE = /^\s+$/;
-const isWhitespace = (token: string) => WHITESPACE_RE.test(token);
+const WHITESPACE_RE = /^[\s­​-‍⁠]+$/;
+export const isWhitespace = (token: string) => WHITESPACE_RE.test(token);
 const isBlank = (text: string) => text === '' || WHITESPACE_RE.test(text);
 
 /** Marker standing in for "some whitespace" when whitespace is being ignored. */
 const WHITESPACE_KEY = '\u0000ws';
+
+const INVISIBLE_RE = /[­​-‍⁠]/g;
+
+/** Typographic variants and the character they are compared as. */
+const TYPOGRAPHY: Record<string, string> = {
+  '„': '"', '“': '"', '”': '"', '‟': '"', '«': '"', '»': '"', '″': '"',
+  '‚': "'", '‘': "'", '’': "'", '‛': "'", '′': "'",
+  '‐': '-', '‑': '-', '‒': '-', '–': '-', '—': '-', '―': '-', '−': '-',
+};
+const TYPOGRAPHY_RE = new RegExp(`[${Object.keys(TYPOGRAPHY).join('')}]`, 'g');
+
+const plainTypography = (text: string): string =>
+  text.replace(INVISIBLE_RE, '').replace(TYPOGRAPHY_RE, char => TYPOGRAPHY[char]);
 
 /**
  * Comparison key for a token. Diffing keys with `===` rather than passing a
  * comparator to jsdiff is both faster (no callback per probe, and Myers probes a
  * lot) and normalizes in exactly one place.
  */
-const tokenKey = (token: string, opts: Options): string => {
+export const tokenKey = (token: string, opts: DiffOptions): string => {
   if (isWhitespace(token)) return opts.ignoreWhitespace ? WHITESPACE_KEY : token;
-  return opts.ignoreCase ? token.toLowerCase() : token;
+  const key = opts.ignoreTypography ? plainTypography(token) : token;
+  return opts.ignoreCase ? key.toLowerCase() : key;
 };
 
 const WORD_CHAR_RE = /[\p{L}\p{N}_]/u;
@@ -174,6 +208,7 @@ const UNIT_SPLITTERS = [splitParagraphs, splitSentences];
  */
 const unitKey = (unit: string, opts: Options): string => {
   let key = unit.replace(/\r/g, '').replace(/\n+$/, '');
+  if (opts.ignoreTypography) key = plainTypography(key);
   if (opts.ignoreWhitespace) key = key.replace(/\s+/g, ' ').trim();
   if (opts.ignoreCase) key = key.toLowerCase();
   return key;
@@ -230,6 +265,7 @@ interface RawSegment {
   type: ChangeType;
   text: string;
   source: string;
+  moveId?: number;
 }
 
 const appendAll = <T,>(into: T[], from: readonly T[]): void => {
@@ -442,9 +478,14 @@ const opsToSegments = (ops: Op[], opts: Ctx): RawSegment[] => {
     for (let i = 0; i < op.target.length; i++) {
       const sourceToken = op.source[i];
       const targetToken = op.target[i];
-      if (sourceToken === targetToken || (isWhitespace(sourceToken) && isWhitespace(targetToken))) {
-        // Identical, or whitespace that was merely reflowed: not a change. The
-        // redline shows the target document's spacing.
+      if (
+        sourceToken === targetToken ||
+        (isWhitespace(sourceToken) && isWhitespace(targetToken)) ||
+        sourceToken.toLowerCase() !== targetToken.toLowerCase()
+      ) {
+        // Identical, whitespace that was merely reflowed, or a typographic variant
+        // (a different quotation mark, a soft hyphen): not a change. The redline
+        // shows the target document's characters and remembers the source's.
         push(ChangeType.UNCHANGED, targetToken, sourceToken);
       } else {
         push(ChangeType.CASE_CHANGED, targetToken, sourceToken);
@@ -600,6 +641,74 @@ const diffAtLevel = (
 // Public API
 // -----------------------------------------------------------------------------
 
+const PARAGRAPH_END_RE = /^[^\p{L}\p{N}_\n]*\n\s*/u;
+const HAS_WORD_RE = /[\p{L}\p{N}_]/u;
+
+/**
+ * Where `text`, inserted (or deleted) just before `end`, also holds `end` with a
+ * whole paragraph after it: the paragraph is then cut off before its own full
+ * stop, which the comparison took from the paragraph that follows. Returns the
+ * text up to that point and the paragraph, or null.
+ */
+const splitAtParagraph = (text: string, end: string): [string, string] | null => {
+  const at = text.lastIndexOf(end);
+  if (at < 0) return null;
+  const tail = text.slice(at + end.length);
+  return HAS_WORD_RE.test(tail) ? [text.slice(0, at), tail] : null;
+};
+
+/**
+ * An insertion that runs from the end of one paragraph into a whole new one
+ * shows the new paragraph without its full stop and paragraph break, which the
+ * comparison matched against those of the next paragraph instead:
+ *
+ *   …protokolu{+.¶Kupující … Kč+}.¶Tato smlouva…
+ *
+ * Both readings say the same, but this one breaks the new paragraph in two
+ * places. Restated, every paragraph is inserted whole:
+ *
+ *   …protokolu.¶{+Kupující … Kč.¶+}Tato smlouva…
+ *
+ * The same goes for deletions. It also lets a moved paragraph be recognised
+ * with its full stop.
+ */
+const keepParagraphsWhole = (segments: RawSegment[]): RawSegment[] => {
+  const out: RawSegment[] = [];
+  for (let i = 0; i < segments.length; i++) {
+    const seg = segments[i];
+    const end = seg.type === ChangeType.UNCHANGED && seg.text === seg.source ? PARAGRAPH_END_RE.exec(seg.text)?.[0] : undefined;
+    const last = out[out.length - 1];
+    if (!end || !last || (last.type !== ChangeType.ADDED && last.type !== ChangeType.REMOVED)) {
+      out.push(seg);
+      continue;
+    }
+    const added = last.type === ChangeType.ADDED ? out.pop()! : undefined;
+    const removed = out[out.length - 1]?.type === ChangeType.REMOVED ? out.pop()! : undefined;
+    const addSplit = added ? splitAtParagraph(added.text, end) : null;
+    const delSplit = removed ? splitAtParagraph(removed.text, end) : null;
+    if (!addSplit && !delSplit) {
+      if (removed) out.push(removed);
+      if (added) out.push(added);
+      out.push(seg);
+      continue;
+    }
+    const before = (text: string | undefined, split: [string, string] | null) => (split ? split[0] : text ?? '');
+    const after = (split: [string, string] | null) => (split ? split[1] + end : '');
+    const delBefore = before(removed?.text, delSplit);
+    const addBefore = before(added?.text, addSplit);
+    if (delBefore) out.push({ type: ChangeType.REMOVED, text: delBefore, source: delBefore });
+    if (addBefore) out.push({ type: ChangeType.ADDED, text: addBefore, source: '' });
+    out.push({ type: ChangeType.UNCHANGED, text: end, source: end });
+    const delAfter = after(delSplit);
+    const addAfter = after(addSplit);
+    if (delAfter) out.push({ type: ChangeType.REMOVED, text: delAfter, source: delAfter });
+    if (addAfter) out.push({ type: ChangeType.ADDED, text: addAfter, source: '' });
+    const rest = seg.text.slice(end.length);
+    if (rest) out.push({ type: ChangeType.UNCHANGED, text: rest, source: rest });
+  }
+  return out;
+};
+
 export const generateSmartDiff = (
   original: string,
   modified: string,
@@ -667,14 +776,40 @@ export const generateSmartDiff = (
     merged.push({ ...seg });
   });
 
+  // Deleted here, inserted there: a move. Splitting deletions and insertions
+  // into their moved and their edited parts can leave two pieces of one kind
+  // side by side, so stitch once more (the two ends of different moves stay
+  // apart).
+  const final: RawSegment[] = [];
+  const whole = keepParagraphsWhole(merged);
+  const moved = opts.detectMoves
+    ? detectMoves(whole, {
+        tokenize,
+        isWhitespace,
+        key: token => tokenKey(token, opts),
+        ignoreWhitespace: opts.ignoreWhitespace,
+        deadline: opts.deadline + 250,
+      })
+    : whole;
+  for (const seg of moved) {
+    const last = final[final.length - 1];
+    if (last && last.type === seg.type && last.moveId === seg.moveId) {
+      last.text += seg.text;
+      last.source += seg.source;
+    } else {
+      final.push({ ...seg });
+    }
+  }
+
   // Ids double as scroll anchors when stepping through the changes.
-  return merged.map((seg, i) => ({
+  return final.map((seg, i) => ({
     id: `seg-${i}`,
     type: seg.type,
     text: seg.text,
-    ...(seg.type !== ChangeType.ADDED && seg.source !== seg.text
+    ...(seg.type !== ChangeType.ADDED && seg.type !== ChangeType.MOVED_TO && seg.source !== seg.text
       ? { originalText: seg.source }
       : {}),
+    ...(seg.moveId ? { moveId: seg.moveId } : {}),
   }));
 };
 
@@ -683,6 +818,8 @@ export interface DiffStats {
   added: number;
   removed: number;
   caseChanged: number;
+  /** Moved passages, each counted once although it is marked in two places. */
+  moved: number;
   /** Every flagged segment — what the change navigator steps through. */
   total: number;
   /** Characters inserted, spaces included, counted as the reader sees them. */
@@ -691,7 +828,9 @@ export interface DiffStats {
   removedChars: number;
   /** Characters of the re-cased words. */
   caseChangedChars: number;
-  /** The documents differ, but only in whitespace: nothing to redline. */
+  /** Characters of moved text, counted once, at the place it arrived. */
+  movedChars: number;
+  /** The documents differ, but only in whitespace or typography: nothing to redline. */
   formattingOnly: boolean;
 }
 
@@ -714,10 +853,14 @@ export const summarizeDiff = (
   let added = 0;
   let removed = 0;
   let caseChanged = 0;
+  let flagged = 0;
   let addedChars = 0;
   let removedChars = 0;
   let caseChangedChars = 0;
+  let movedChars = 0;
+  const moves = new Set<number>();
   for (const seg of segments) {
+    if (seg.type !== ChangeType.UNCHANGED) flagged++;
     if (seg.type === ChangeType.ADDED) {
       added++;
       addedChars += countChars(seg.text);
@@ -727,17 +870,21 @@ export const summarizeDiff = (
     } else if (seg.type === ChangeType.CASE_CHANGED) {
       caseChanged++;
       caseChangedChars += countChars(seg.text);
+    } else if (seg.type === ChangeType.MOVED_TO) {
+      if (seg.moveId) moves.add(seg.moveId);
+      movedChars += countChars(seg.text);
     }
   }
-  const total = added + removed + caseChanged;
   return {
     added,
     removed,
     caseChanged,
-    total,
+    moved: moves.size,
+    total: flagged,
     addedChars,
     removedChars,
     caseChangedChars,
-    formattingOnly: total === 0 && original !== modified,
+    movedChars,
+    formattingOnly: flagged === 0 && original !== modified,
   };
 };

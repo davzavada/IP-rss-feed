@@ -1,4 +1,4 @@
-import { ChangeType, DiffSegment } from '../types';
+import { ChangeType, DiffSegment, isSourceOnly, isTargetOnly } from '../types';
 
 // Where each segment of a redline sits in each of the two documents.
 //
@@ -19,11 +19,11 @@ export interface SegmentRange {
 
 /** The text a segment contributes to the source document. */
 export const sourceTextOf = (segment: DiffSegment): string =>
-  segment.type === ChangeType.ADDED ? '' : segment.originalText ?? segment.text;
+  isTargetOnly(segment.type) ? '' : segment.originalText ?? segment.text;
 
 /** The text a segment contributes to the target document. */
 export const targetTextOf = (segment: DiffSegment): string =>
-  segment.type === ChangeType.REMOVED ? '' : segment.text;
+  isSourceOnly(segment.type) ? '' : segment.text;
 
 export const segmentRanges = (segments: DiffSegment[]): SegmentRange[] => {
   let source = 0;
@@ -46,13 +46,14 @@ export const segmentRanges = (segments: DiffSegment[]): SegmentRange[] => {
 export type DocumentSide = 'source' | 'target';
 
 /**
- * The changes worth marking on one side: what was struck out only exists in the
- * source, what was inserted only in the target, and a re-cased word is on both.
+ * The changes worth marking on one side: what was struck out or moved away only
+ * exists in the source, what was inserted or moved in only in the target, and a
+ * re-cased word is on both.
  */
 export const changesOnSide = (ranges: SegmentRange[], side: DocumentSide): SegmentRange[] =>
   ranges.filter(({ segment }) => {
     if (segment.type === ChangeType.CASE_CHANGED) return true;
-    return segment.type === (side === 'source' ? ChangeType.REMOVED : ChangeType.ADDED);
+    return side === 'source' ? isSourceOnly(segment.type) : isTargetOnly(segment.type);
   });
 
 export const rangeOn = (range: SegmentRange, side: DocumentSide) =>

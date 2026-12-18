@@ -1,4 +1,4 @@
-import { ChangeType, DiffSegment } from '../types';
+import { ChangeType, DiffSegment, isSourceOnly } from '../types';
 import { escapeHtml } from './html';
 import {
   BOLD,
@@ -57,7 +57,7 @@ export const formatSegments = (
   let target = 0;
   return segments.map(segment => {
     const pieces =
-      segment.type === ChangeType.REMOVED
+      isSourceOnly(segment.type)
         ? styledPieces(segment.text, sourceRuns, source)
         : styledPieces(segment.text, targetRuns, target);
     source += sourceTextOf(segment).length;
@@ -134,7 +134,7 @@ export const buildRows = (
   for (const segment of segments) {
     const inSource = sourceTextOf(segment);
     const inTarget = targetTextOf(segment);
-    const removed = segment.type === ChangeType.REMOVED;
+    const removed = isSourceOnly(segment.type);
     const runs = removed ? source.runs : target.runs;
     const base = removed ? sourcePos : targetPos;
     const text = segment.text;
@@ -230,6 +230,9 @@ const MARK_STYLES: Partial<Record<ChangeType, string>> = {
   // Same word, different case: underlined in the body colour so it does not read
   // as new wording, dotted where the receiving program knows how.
   [ChangeType.CASE_CHANGED]: 'text-decoration:underline;text-decoration-style:dotted;text-underline:dotted',
+  // Moved wording: green, doubled lines, as Word marks a move.
+  [ChangeType.MOVED_FROM]: 'color:#059669;text-decoration:line-through;text-decoration-style:double',
+  [ChangeType.MOVED_TO]: 'color:#059669;text-decoration:underline;text-decoration-style:double;text-underline:double',
 };
 
 /**
@@ -344,6 +347,8 @@ const PLAIN_MARKS: Partial<Record<ChangeType, [string, string]>> = {
   [ChangeType.ADDED]: ['[+', '+]'],
   [ChangeType.REMOVED]: ['[-', '-]'],
   [ChangeType.CASE_CHANGED]: ['[~', '~]'],
+  [ChangeType.MOVED_FROM]: ['[«', '«]'],
+  [ChangeType.MOVED_TO]: ['[»', '»]'],
 };
 
 const redlineLine = (pieces: readonly RedlinePiece[]): string => {
