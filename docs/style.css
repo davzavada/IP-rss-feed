@@ -513,6 +513,21 @@ a.digest-source:hover { border-color: var(--faint); text-decoration: none; }
   border: 1px solid var(--border); border-radius: 8px; padding: 0 10px; font-variant-numeric: tabular-nums;
 }
 .lh input[type="number"] { width: 72px; flex: none; }
+/* Den: psané pole s ikonkou kalendáře uvnitř. Pole type=date je vidět jen
+   pro prohlížeč (kotva jeho kalendáře), ne pro člověka. */
+.lh-den { position: relative; display: flex; }
+.lh-den input[type="text"] { flex: 1; padding-right: 38px; }
+.lh-den-kalendar {
+  position: absolute; right: 3px; top: 3px; width: 30px; height: 30px; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 0; border-radius: 6px; background: none; color: var(--muted-foreground); cursor: pointer;
+}
+.lh-den-kalendar:hover { background: var(--accent); color: var(--foreground); }
+.lh-den-kalendar .nav-ico { width: 16px; height: 16px; }
+.lh-den input[type="date"] {
+  position: absolute; right: 0; bottom: 0; width: 1px; height: 1px; padding: 0; border: 0;
+  opacity: 0; pointer-events: none;
+}
 .lh .sled-select { flex: 1; min-width: 0; }
 .lh .sled-select select { width: 100%; }
 .lh-napoveda, .lh-predvolba-popis { margin: 0; font-size: 13px; line-height: 1.5; color: var(--muted-foreground); }
@@ -561,7 +576,7 @@ a.digest-source:hover { border-color: var(--faint); text-decoration: none; }
   .lh { grid-template-columns: minmax(0, 1fr); }
   .lh-zadani, .lh-vysledek { padding: 16px; }
   .lh-pole { grid-template-columns: minmax(0, 1fr); }
-  .lh-pole > .lh-polozka:not(label) { order: 1; }
+  .lh-polozka-delka { order: 1; }
   .lh input[type="number"] { width: 88px; }
   .lh-vysledek { border-left: 0; border-top: 1px solid var(--border); }
   .lh-v-den { font-size: 22px; }

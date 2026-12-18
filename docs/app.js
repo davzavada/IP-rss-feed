@@ -3187,11 +3187,24 @@ function lhKroky(v) {
   return kroky;
 }
 
+// Přepíše obsah jen při změně – stejné HTML nechá být, ať se tlačítka pod
+// myší (předvolby, Kopírovat) zbytečně nevyměňují za nová.
+const lhHtml = new WeakMap();
+function lhNastavHtml(el, html) {
+  if (lhHtml.get(el) === html) return;
+  lhHtml.set(el, html);
+  el.innerHTML = html;
+}
+
+// denText a pocetText = co je v polích napsáno; start = den jako ISO (nebo
+// null, když ho z textu nejde přečíst).
 function lhVstupy() {
-  const pocet = document.getElementById("lh-pocet").value.trim();
+  const denText = document.getElementById("lh-den").value.trim();
+  const pocetText = document.getElementById("lh-pocet").value.trim();
   return {
-    start: document.getElementById("lh-den").value,
-    pocet: /^\d+$/.test(pocet) ? Number(pocet) : NaN,
+    denText, pocetText,
+    start: Lhuty.ctiDatum(denText),
+    pocet: /^\d+$/.test(pocetText) ? Number(pocetText) : NaN,
     jednotka: document.getElementById("lh-jednotka").value
   };
 }
@@ -3200,15 +3213,17 @@ function lhVykresliVysledek() {
   const el = document.getElementById("lh-vysledek");
   const vstup = lhVstupy();
   const p = Lhuty.predpis(lhPredpis);
-  const r = Lhuty.spocitej(vstup.start, vstup.pocet, vstup.jednotka);
+  const r = !vstup.denText && !vstup.pocetText ? { chyba: "Zadejte den rozhodné skutečnosti a délku lhůty." }
+    : vstup.denText && !vstup.start ? { chyba: "Den napište jako 18. 12. 2026." }
+    : Lhuty.spocitej(vstup.start, vstup.pocet, vstup.jednotka);
   if (r.chyba) {
     lhVysledek = null;
-    el.innerHTML = '<p class="lh-v-prazdno">' + esc(r.chyba) + "</p>";
+    lhNastavHtml(el, '<p class="lh-v-prazdno">' + esc(r.chyba) + "</p>");
     return;
   }
   const v = lhVysledek = Object.assign({ predpis: p }, vstup, r);
   const po = Lhuty.pridejDny(v.konec, 1);
-  el.innerHTML =
+  lhNastavHtml(el,
     '<p class="lh-v-stitek">Poslední den lhůty</p>' +
     '<p class="lh-v-den">' + esc(lhDenSlovy(v.konec)) + "</p>" +
     '<p class="lh-v-za">' + esc(lhZaKolik(v.konec)) + "</p>" +
@@ -3217,7 +3232,7 @@ function lhVykresliVysledek() {
       + " a lhůta uplyne všem, nabývá rozhodnutí právní moci následující den: " + esc(lhDen(po)) + ".</p>" : "") +
     '<div class="lh-v-akce">' +
       '<button type="button" class="btn" id="lh-kopie">Kopírovat</button>' +
-    "</div>";
+    "</div>");
 }
 
 // Text výsledku do schránky (s obyčejnými mezerami):
@@ -3234,21 +3249,22 @@ function lhParagraf(p) {
   return p.par + " " + p.zkratka;
 }
 
-// Předvolba je vybraná, dokud jí odpovídá délka lhůty ve formuláři. Dvě mohou
-// mít stejnou délku (odvolání a odpor, 15 dnů): drží se ta, na kterou uživatel
-// klikl, jinak první.
+// Předvolba je jen pomůcka: vybraná je ta, na kterou uživatel klikl, a jen
+// dokud jí odpovídá délka lhůty ve formuláři (druhé kliknutí ji zase zruší).
+// Sama od sebe se nevybírá, ani když lhůtě odpovídá.
 let lhKliknuta = null;
 
 function lhVykresliPredvolby() {
   const p = Lhuty.predpis(lhPredpis);
   const vstup = lhVstupy();
   const sedi = v => v.pocet === vstup.pocet && v.jednotka === vstup.jednotka;
-  const vybrana = lhVybrana = lhKliknuta && sedi(lhKliknuta) ? lhKliknuta : p.predvolby.find(sedi) || null;
+  if (lhKliknuta && !sedi(lhKliknuta)) lhKliknuta = null;
+  const vybrana = lhVybrana = lhKliknuta;
   const el = document.getElementById("lh-predvolby");
   el.hidden = !p.predvolby.length;
-  el.innerHTML = p.predvolby.map((v, i) =>
+  lhNastavHtml(el, p.predvolby.map((v, i) =>
     '<button type="button" class="lh-predvolba" data-lh-predvolba="' + i + '" aria-pressed="' + (v === vybrana) + '">'
-      + esc(v.nazev) + '<span class="lh-predvolba-delka">' + esc(lhDelka(v.pocet, v.jednotka)) + "</span></button>").join("");
+      + esc(v.nazev) + '<span class="lh-predvolba-delka">' + esc(lhDelka(v.pocet, v.jednotka)) + "</span></button>").join(""));
   const popis = document.getElementById("lh-predvolba-popis");
   popis.hidden = !vybrana;
   if (vybrana) {
@@ -3292,14 +3308,10 @@ function initLhuty() {
     '<button type="button" data-lh-predpis="' + p.id + '" title="' + esc(p.nazev) + '">' + esc(p.zkratka) + "</button>").join("");
   jednotka.innerHTML = Lhuty.JEDNOTKY.map(j =>
     '<option value="' + j + '">' + esc(LH_JEDNOTKY[j].volba) + "</option>").join("");
-  den.min = Lhuty.MIN_DEN;
-  den.max = Lhuty.MAX_DEN;
-
-  // Výchozí zadání ukáže hned výsledek: dnešek a první předvolba (odvolání).
-  const prvni = Lhuty.predpis(lhPredpis).predvolby[0];
-  den.value = isoOf(new Date());
-  pocet.value = prvni.pocet;
-  jednotka.value = prvni.jednotka;
+  const vyber = document.getElementById("lh-den-vyber");
+  vyber.min = Lhuty.MIN_DEN;
+  vyber.max = Lhuty.MAX_DEN;
+  // Formulář začíná prázdný – den, lhůtu i případnou předvolbu volí uživatel.
 
   stranka.addEventListener("click", e => {
     const b = e.target.closest("button");
@@ -3311,10 +3323,20 @@ function initLhuty() {
       lhPrekresli();
     } else if (b.dataset.lhPredvolba) {
       const v = Lhuty.predpis(lhPredpis).predvolby[Number(b.dataset.lhPredvolba)];
-      lhKliknuta = v;
-      pocet.value = v.pocet;
-      jednotka.value = v.jednotka;
+      if (lhKliknuta === v) {
+        lhKliknuta = null;
+        pocet.value = "";
+      } else {
+        lhKliknuta = v;
+        pocet.value = v.pocet;
+        jednotka.value = v.jednotka;
+      }
       lhPrekresli();
+    } else if (b.id === "lh-den-kalendar") {
+      // Kalendář prohlížeče otevřený na napsaném dni; bez showPicker (starší
+      // prohlížeče) zůstává psaní.
+      vyber.value = Lhuty.ctiDatum(den.value) || "";
+      try { vyber.showPicker(); } catch (err) { den.focus(); }
     } else if (b.id === "lh-kopie" && lhVysledek && navigator.clipboard) {
       navigator.clipboard.writeText(lhText(lhVysledek)).then(() => {
         b.textContent = "Zkopírováno";
@@ -3322,9 +3344,20 @@ function initLhuty() {
       }).catch(() => {});
     }
   });
-  [den, pocet, jednotka].forEach(pole => {
-    pole.addEventListener("input", lhPrekresli);
-    pole.addEventListener("change", lhPrekresli);
+  // Jen input, ne change: change přichází až s opuštěním pole, tedy uprostřed
+  // kliknutí na předvolbu nebo Kopírovat, a překreslení by tlačítko pod myší
+  // vyměnilo za nové (kliknutí by se ztratilo).
+  [den, pocet, jednotka].forEach(pole => pole.addEventListener("input", lhPrekresli));
+  // Den z kalendáře se propíše do pole; napsaný se po opuštění pole srovná
+  // do jednoho tvaru (18.12.2026 → 18. 12. 2026).
+  vyber.addEventListener("change", () => {
+    if (!vyber.value) return;
+    den.value = Lhuty.pisDatum(vyber.value);
+    lhPrekresli();
+  });
+  den.addEventListener("blur", () => {
+    const iso = Lhuty.ctiDatum(den.value);
+    if (iso) den.value = Lhuty.pisDatum(iso);
   });
 
   lhVykresliPredpis();
