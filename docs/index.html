@@ -114,6 +114,9 @@
   <symbol id="icon-hourglass" viewBox="0 0 24 24">
     <path d="M5 22h14M5 2h14M17 22v-4.17a2 2 0 0 0-.59-1.42L12 12l-4.41 4.41A2 2 0 0 0 7 17.83V22M7 2v4.17a2 2 0 0 0 .59 1.42L12 12l4.41-4.41A2 2 0 0 0 17 6.17V2"></path>
   </symbol>
+  <symbol id="icon-redline" viewBox="0 0 24 24">
+    <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path><path d="M14 2v6h6M9 10h6M12 13V7M9 17h6"></path>
+  </symbol>
   <symbol id="icon-info" viewBox="0 0 24 24">
     <circle cx="12" cy="12" r="9"></circle><path d="M12 11v5M12 8h.01"></path>
   </symbol>
@@ -154,6 +157,7 @@
   <div class="nav-group">
     <span class="nav-label">Nástroje</span>
     <a href="#lhuty" title="Kalkulačka lhůt"><svg class="nav-ico" aria-hidden="true"><use href="#icon-hourglass"></use></svg><span>Kalkulačka lhůt</span></a>
+    <a href="#redline" title="Redline"><svg class="nav-ico" aria-hidden="true"><use href="#icon-redline"></use></svg><span>Redline</span></a>
   </div>
 </nav>
 
@@ -333,6 +337,17 @@
     <summary><svg class="nav-ico" aria-hidden="true"><use href="#icon-chevron"></use></svg><span id="lh-pravidla-nadpis"></span></summary>
     <div class="lh-pravidla-telo" id="lh-pravidla-telo"></div>
   </details>
+</section>
+
+<!-- Redline je samostatná aplikace (zdroj v redline/, sestavená v
+     docs/redline/). Tady je vložená v rámu, aby se její styly nepraly se
+     styly Owl; adresu rám dostane až při prvním otevření stránky. -->
+<section class="page" id="redline" hidden>
+  <div class="page-head">
+    <h2 class="page-title">Redline</h2>
+    <p class="page-desc"><span class="jen-d">Porovná dvě verze textu a vyznačí, co přibylo a co ubylo. Text vložte, nebo načtěte z Wordu či PDF. Počítá se ve vašem prohlížeči, nikam se nic neodesílá.</span><span class="jen-m">Porovná dvě verze textu a vyznačí změny.</span></p>
+  </div>
+  <iframe class="redline-okno" id="redline-okno" title="Redline: porovnání dvou verzí textu" data-src="redline/"></iframe>
 </section>
 
 </div><!-- /.obsah -->

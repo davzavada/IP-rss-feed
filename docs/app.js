@@ -3378,7 +3378,8 @@ const PAGES = [
   { id: "casopisy", sections: [] },
   { id: "kalendar", sections: ["jednani"] },
   { id: "akce",     sections: [] },
-  { id: "lhuty",    sections: [] }
+  { id: "lhuty",    sections: [] },
+  { id: "redline",  sections: [] }
 ];
 // Kotvy z uložených odkazů: dřív byly všechny zdroje na jedné stránce
 // „Všechno nové" a SDEU se jmenoval cjeu. Můj výběr byl stránkou #nastaveni –
@@ -3415,6 +3416,11 @@ function navigate(hash, push) {
     const el = document.getElementById(p.id);
     if (el) el.hidden = (p !== page);
   });
+  // Redline se načte až při prvním otevření své stránky, ne s každým Owl.
+  if (page.id === "redline") {
+    const okno = document.getElementById("redline-okno");
+    if (okno && !okno.getAttribute("src")) okno.src = okno.dataset.src;
+  }
 
   // Skok bez animace (html má scroll-behavior: smooth) – jinak by se nová
   // stránka ukázala na pozici té staré a teprve pak odrolovala nahoru.
