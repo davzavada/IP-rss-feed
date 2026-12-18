@@ -3092,6 +3092,271 @@ function initNastaveni() {
   });
 }
 
+/* ========== Kalkulačka lhůt ========== */
+// Počítá docs/lhuty.js (window.Lhuty) – tady je jen formulář a rozpis výsledku.
+// Stránka je pro všechny a nic neukládá ani neposílá.
+
+const LH_JEDNOTKY = {
+  dny:      { volba: "dnů",            tvary: ["den", "dny", "dnů"],                               gen: ["dne", "dnů"] },
+  pracovni: { volba: "pracovních dnů", tvary: ["pracovní den", "pracovní dny", "pracovních dnů"], gen: ["pracovního dne", "pracovních dnů"] },
+  tydny:    { volba: "týdnů",          tvary: ["týden", "týdny", "týdnů"],                         gen: ["týdne", "týdnů"] },
+  mesice:   { volba: "měsíců",         tvary: ["měsíc", "měsíce", "měsíců"],                       gen: ["měsíce", "měsíců"] },
+  roky:     { volba: "let",            tvary: ["rok", "roky", "let"],                              gen: ["roku", "let"] }
+};
+const LH_MESICE_V = ["lednu", "únoru", "březnu", "dubnu", "květnu", "červnu", "červenci",
+                     "srpnu", "září", "říjnu", "listopadu", "prosinci"];
+
+let lhPredpis = "osr";
+let lhVysledek = null;   // poslední platný výsledek (pro kalendář a kopírování)
+let lhVybrana = null;    // předvolba, které odpovídá zadaná lhůta
+
+// „15 dnů", „2 měsíce"
+function lhDelka(pocet, jednotka) {
+  const t = LH_JEDNOTKY[jednotka].tvary;
+  return tvar(pocet, t[0], t[1], t[2]);
+}
+
+// „pátek 18. 12. 2026"; bez roku „pátek 18. 12.". Uvnitř data jsou pevné
+// mezery, ať se na konci řádku neroztrhne.
+function lhDen(iso, bezRoku) {
+  const d = dateOf(iso);
+  return DNY[d.getDay()].toLowerCase() + " " + d.getDate() + ".\u00a0" + (d.getMonth() + 1) + "."
+    + (bezRoku ? "" : "\u00a0" + d.getFullYear());
+}
+
+// „pondělí 4. ledna 2027"
+function lhDenSlovy(iso) {
+  const d = dateOf(iso);
+  return DNY[d.getDay()].toLowerCase() + " " + d.getDate() + ".\u00a0" + MESICE[d.getMonth()] + " " + d.getFullYear();
+}
+
+// Den s předložkou: „v pátek 18. 12. 2026", „ve středu…", „od soboty…"
+function lhVDen(iso) {
+  const i = dateOf(iso).getDay();
+  const tvary = ["v neděli", "v pondělí", "v úterý", "ve středu", "ve čtvrtek", "v pátek", "v sobotu"];
+  return tvary[i] + lhDen(iso).slice(DNY[i].length);
+}
+function lhOdDne(iso) {
+  const i = dateOf(iso).getDay();
+  const tvary = ["od neděle", "od pondělí", "od úterý", "od středy", "od čtvrtka", "od pátku", "od soboty"];
+  return tvary[i] + lhDen(iso).slice(DNY[i].length);
+}
+
+function lhVelke(s) {
+  return s.charAt(0).toUpperCase() + s.slice(1);
+}
+
+// „a, b a c"
+function lhVycet(casti) {
+  if (casti.length < 2) return casti.join("");
+  return casti.slice(0, -1).join(", ") + " a " + casti[casti.length - 1];
+}
+
+// „dnes", „zítra", „za 17 dní", „uplynula včera", „uplynula před 5 dny"
+function lhZaKolik(iso) {
+  const dny = Lhuty.dniMezi(isoOf(new Date()), iso);
+  if (dny >= 0) return "Lhůta končí " + zaKolik(iso) + ".";
+  if (dny === -1) return "Lhůta uplynula včera.";
+  return "Lhůta uplynula před " + (-dny) + " dny.";
+}
+
+// Věty, jak se k výsledku došlo.
+function lhKroky(v) {
+  const j = LH_JEDNOTKY[v.jednotka];
+  const kroky = ["Rozhodná skutečnost nastala " + lhVDen(v.start) + ". Tento den se nepočítá, lhůta běží "
+    + lhOdDne(v.prvni) + "."];
+  if (v.jednotka === "dny") {
+    kroky.push(v.pocet + ". den lhůty je " + lhDen(v.nominalni) + ".");
+  } else if (v.jednotka === "pracovni") {
+    kroky.push(v.pocet + ". pracovní den je " + lhDen(v.nominalni) + ". Soboty, neděle a svátky se nepočítají.");
+  } else if (v.chybi) {
+    const d = dateOf(v.nominalni);
+    kroky.push("V " + LH_MESICE_V[d.getMonth()] + " " + d.getFullYear() + " není den s číslem "
+      + dateOf(v.start).getDate() + ", lhůta proto končí posledním dnem měsíce: " + lhDen(v.nominalni) + ".");
+  } else {
+    kroky.push("Lhůta " + v.pocet + " " + j.gen[v.pocet === 1 ? 0 : 1]
+      + " končí dnem, který se označením shoduje se dnem rozhodné skutečnosti: " + lhDen(v.nominalni) + ".");
+  }
+  if (v.preskoceno.length) {
+    const dny = v.preskoceno.map(p => lhDen(p.den, true)
+      + (p.duvod === "sobota" || p.duvod === "neděle" ? "" : " (" + p.duvod + ")"));
+    kroky.push(lhVelke(lhVycet(dny)) + (dny.length === 1 ? " není pracovní den" : " nejsou pracovní dny")
+      + ", posledním dnem lhůty je proto nejbližší pracovní den: " + lhDen(v.konec) + "."
+      + (v.predpis.id === "oz" ? " U doby se konec neposouvá, § 607 mluví jen o lhůtě." : ""));
+  }
+  return kroky;
+}
+
+function lhVstupy() {
+  const pocet = document.getElementById("lh-pocet").value.trim();
+  return {
+    start: document.getElementById("lh-den").value,
+    pocet: /^\d+$/.test(pocet) ? Number(pocet) : NaN,
+    jednotka: document.getElementById("lh-jednotka").value
+  };
+}
+
+function lhVykresliVysledek() {
+  const el = document.getElementById("lh-vysledek");
+  const vstup = lhVstupy();
+  const p = Lhuty.predpis(lhPredpis);
+  const r = Lhuty.spocitej(vstup.start, vstup.pocet, vstup.jednotka);
+  if (r.chyba) {
+    lhVysledek = null;
+    el.innerHTML = '<p class="lh-v-prazdno">' + esc(r.chyba) + "</p>";
+    return;
+  }
+  const v = lhVysledek = Object.assign({ predpis: p }, vstup, r);
+  const po = Lhuty.pridejDny(v.konec, 1);
+  el.innerHTML =
+    '<p class="lh-v-stitek">Poslední den lhůty</p>' +
+    '<p class="lh-v-den">' + esc(lhDenSlovy(v.konec)) + "</p>" +
+    '<p class="lh-v-za">' + esc(lhZaKolik(v.konec)) + "</p>" +
+    '<ol class="lh-kroky">' + lhKroky(v).map(k => "<li>" + esc(k) + "</li>").join("") + "</ol>" +
+    (lhVybrana && lhVybrana.pm ? '<p class="lh-v-pm">Nepodá-li nikdo z oprávněných ' + esc(lhVybrana.pm)
+      + " a lhůta uplyne všem, nabývá rozhodnutí právní moci následující den: " + esc(lhDen(po)) + ".</p>" : "") +
+    '<div class="lh-v-akce">' +
+      '<button type="button" class="btn" id="lh-ics">Přidat do kalendáře</button>' +
+      '<button type="button" class="btn" id="lh-kopie">Kopírovat</button>' +
+    "</div>";
+}
+
+// Text výsledku do schránky a do kalendáře (s obyčejnými mezerami):
+// „Lhůta 15 dnů od 18. 12. 2026 končí v pondělí 4. 1. 2027 (§ 57 OSŘ)."
+function lhText(v) {
+  const d = dateOf(v.start);
+  return ("Lhůta " + v.pocet + " " + LH_JEDNOTKY[v.jednotka].gen[v.pocet === 1 ? 0 : 1] + " od "
+    + d.getDate() + ". " + (d.getMonth() + 1) + ". " + d.getFullYear() + " končí " + lhVDen(v.konec)
+    + " (" + lhParagraf(v.predpis) + ").").replace(/\u00a0/g, " ");
+}
+
+// „§ 57 OSŘ", „§ 605 až 607 OZ"
+function lhParagraf(p) {
+  return p.par + " " + p.zkratka;
+}
+
+// Celodenní událost na poslední den lhůty.
+function lhStahniIcs(v) {
+  const bez = iso => iso.replace(/-/g, "");
+  const ted = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
+  const radky = [
+    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Owl//Kalkulacka lhut//CS", "BEGIN:VEVENT",
+    "UID:lhuta-" + bez(v.start) + "-" + v.pocet + v.jednotka + "-" + v.predpis.id + "@owl.davidzavada.cz",
+    "DTSTAMP:" + ted,
+    "DTSTART;VALUE=DATE:" + bez(v.konec),
+    "DTEND;VALUE=DATE:" + bez(Lhuty.pridejDny(v.konec, 1)),
+    "SUMMARY:Konec lhůty (" + lhDelka(v.pocet, v.jednotka) + ")",
+    "DESCRIPTION:" + lhText(v).replace(/([,;\\])/g, "\\$1"),
+    "END:VEVENT", "END:VCALENDAR"
+  ];
+  const url = URL.createObjectURL(new Blob([radky.join("\r\n") + "\r\n"], { type: "text/calendar;charset=utf-8" }));
+  const odkaz = document.createElement("a");
+  odkaz.href = url;
+  odkaz.download = "lhuta-" + v.konec + ".ics";
+  document.body.appendChild(odkaz);
+  odkaz.click();
+  odkaz.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+
+// Předvolba je vybraná, dokud jí odpovídá délka lhůty ve formuláři. Dvě mohou
+// mít stejnou délku (odvolání a odpor, 15 dnů): drží se ta, na kterou uživatel
+// klikl, jinak první.
+let lhKliknuta = null;
+
+function lhVykresliPredvolby() {
+  const p = Lhuty.predpis(lhPredpis);
+  const vstup = lhVstupy();
+  const sedi = v => v.pocet === vstup.pocet && v.jednotka === vstup.jednotka;
+  const vybrana = lhVybrana = lhKliknuta && sedi(lhKliknuta) ? lhKliknuta : p.predvolby.find(sedi) || null;
+  const el = document.getElementById("lh-predvolby");
+  el.hidden = !p.predvolby.length;
+  el.innerHTML = p.predvolby.map((v, i) =>
+    '<button type="button" class="lh-predvolba" data-lh-predvolba="' + i + '" aria-pressed="' + (v === vybrana) + '">'
+      + esc(v.nazev) + '<span class="lh-predvolba-delka">' + esc(lhDelka(v.pocet, v.jednotka)) + "</span></button>").join("");
+  const popis = document.getElementById("lh-predvolba-popis");
+  popis.hidden = !vybrana;
+  if (vybrana) {
+    popis.textContent = vybrana.nazev + ": " + lhDelka(vybrana.pocet, vybrana.jednotka) + " "
+      + vybrana.od + " (" + vybrana.par + ").";
+  }
+}
+
+function lhVykresliPredpis() {
+  const p = Lhuty.predpis(lhPredpis);
+  Array.from(document.getElementById("lh-predpis").children).forEach(b =>
+    b.setAttribute("aria-pressed", String(b.dataset.lhPredpis === p.id)));
+  const odkaz = '<a href="' + safeHref(p.odkaz) + '" target="_blank" rel="noopener">' + esc(p.par + " " + nazevPredpisu2p(p)) + "</a>";
+  document.getElementById("lh-pravidla").innerHTML =
+    '<h3 class="lh-pravidla-nadpis">Jak se počítá podle ' + odkaz + "</h3>" +
+    "<ul>" + p.pravidla.map(([veta, odst]) =>
+      "<li>" + esc(veta) + ' <span class="lh-odst">' + esc(odst) + "</span></li>").join("") + "</ul>" +
+    '<p class="lh-pravidla-pozn">Svátky podle § 1 a 2 zákona č. 245/2000 Sb. Lhůty určené podle hodin kalkulačka nepočítá. Výsledek je pomůcka: nezohledňuje stavení ani přerušení lhůty a den rozhodné skutečnosti (například doručení fikcí) musíte určit sami.</p>';
+}
+
+// Název předpisu ve 2. pádě pro nadpis „Jak se počítá podle § 57 občanského soudního řádu".
+function nazevPredpisu2p(p) {
+  return { osr: "občanského soudního řádu", srs: "soudního řádu správního", sr: "správního řádu",
+           tr: "trestního řádu", dr: "daňového řádu", oz: "občanského zákoníku" }[p.id] || p.nazev;
+}
+
+function lhPrekresli() {
+  lhVykresliPredvolby();
+  lhVykresliVysledek();
+}
+
+function initLhuty() {
+  const stranka = document.getElementById("lhuty");
+  if (!stranka || typeof Lhuty === "undefined") return;
+  const den = document.getElementById("lh-den");
+  const pocet = document.getElementById("lh-pocet");
+  const jednotka = document.getElementById("lh-jednotka");
+
+  document.getElementById("lh-predpis").innerHTML = Lhuty.PREDPISY.map(p =>
+    '<button type="button" data-lh-predpis="' + p.id + '" title="' + esc(p.nazev) + '">' + esc(p.zkratka) + "</button>").join("");
+  jednotka.innerHTML = Lhuty.JEDNOTKY.map(j =>
+    '<option value="' + j + '">' + esc(LH_JEDNOTKY[j].volba) + "</option>").join("");
+  den.min = Lhuty.MIN_DEN;
+  den.max = Lhuty.MAX_DEN;
+
+  // Výchozí zadání ukáže hned výsledek: dnešek a první předvolba (odvolání).
+  const prvni = Lhuty.predpis(lhPredpis).predvolby[0];
+  den.value = isoOf(new Date());
+  pocet.value = prvni.pocet;
+  jednotka.value = prvni.jednotka;
+
+  stranka.addEventListener("click", e => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    if (b.dataset.lhPredpis) {
+      lhPredpis = b.dataset.lhPredpis;
+      lhKliknuta = null;
+      lhVykresliPredpis();
+      lhPrekresli();
+    } else if (b.dataset.lhPredvolba) {
+      const v = Lhuty.predpis(lhPredpis).predvolby[Number(b.dataset.lhPredvolba)];
+      lhKliknuta = v;
+      pocet.value = v.pocet;
+      jednotka.value = v.jednotka;
+      lhPrekresli();
+    } else if (b.id === "lh-ics" && lhVysledek) {
+      lhStahniIcs(lhVysledek);
+    } else if (b.id === "lh-kopie" && lhVysledek && navigator.clipboard) {
+      navigator.clipboard.writeText(lhText(lhVysledek)).then(() => {
+        b.textContent = "Zkopírováno";
+        setTimeout(() => { b.textContent = "Kopírovat"; }, 1500);
+      }).catch(() => {});
+    }
+  });
+  [den, pocet, jednotka].forEach(pole => {
+    pole.addEventListener("input", lhPrekresli);
+    pole.addEventListener("change", lhPrekresli);
+  });
+
+  lhVykresliPredpis();
+  lhPrekresli();
+}
+
 /* ========== Stránky a navigace ========== */
 // Obsah je rozdělený na stránky; přepíná se podle adresy (#kotva).
 // Kotvy sekcí zůstávají platné – odkaz na #dnesni otevře Novinky.
@@ -3105,7 +3370,8 @@ const PAGES = [
   { id: "sdeu",     sections: [] },
   { id: "casopisy", sections: [] },
   { id: "kalendar", sections: ["jednani"] },
-  { id: "akce",     sections: [] }
+  { id: "akce",     sections: [] },
+  { id: "lhuty",    sections: [] }
 ];
 // Kotvy z uložených odkazů: dřív byly všechny zdroje na jedné stránce
 // „Všechno nové" a SDEU se jmenoval cjeu. Můj výběr byl stránkou #nastaveni –
@@ -3271,6 +3537,7 @@ function initApp() {
   initArchivPrepinac();
   initFiltrOblasti();
   initNastaveni();
+  initLhuty();
 
   // Vykreslíme až všechny feedy dorazí (stahují se paralelně, jsou ze
   // stejného původu). Jedno překreslení místo tří – stránka při načítání
