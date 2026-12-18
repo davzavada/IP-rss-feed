@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-17T11:17:36+00:00",
+  "generated": "2026-12-18T04:14:40+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
       "zkratka": "ČAK",
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
-      "pocet": 8,
-      "stazeno": "2026-12-17T11:16:57+00:00",
+      "pocet": 18,
+      "stazeno": "2026-12-18T04:12:31+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -18,7 +18,7 @@
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
       "pocet": 4,
-      "stazeno": "2026-12-17T11:16:58+00:00",
+      "stazeno": "2026-12-18T04:12:32+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "3eca147729f90889"
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 5,
-      "stazeno": "2026-12-17T11:17:02+00:00",
+      "stazeno": "2026-12-18T04:12:39+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "a13f364789dc9970"
+      "otisk": "66ae04668de16582"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -42,7 +42,7 @@
       "pocet": 0,
       "stazeno": "2026-12-17T11:17:03+00:00",
       "cesta": "ai",
-      "chyba": null,
+      "chyba": "HTTPSConnectionPool(host='www.alai.cz', port=443): Max retries exceeded with url: /index.php?up (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.alai.cz', port=443) at 0x7620d5133bc0>, 'Connection to www.alai.cz timed out. (connect timeout=60)'))",
       "otisk": "57b5ed01a3e1e8c5"
     },
     "UPV": {
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-17T11:17:03+00:00",
+      "stazeno": "2026-12-18T04:13:40+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -102,36 +102,6 @@
       "detail_pokusy": 1,
       "oblasti": [],
       "oblasti_klic": "0081288c8db5"
-    },
-    {
-      "id": "3409552d57112ef13828",
-      "poradatel": "PFUK",
-      "datum": "2026-11-02",
-      "zacatek": "",
-      "konec": "",
-      "nazev": "IV. soirée kosmického práva – Ve znamení luny: Měsíc a právo",
-      "misto": "místnost č. 38, Právnická fakulta Univerzity Karlovy",
-      "forma": "prezencne",
-      "lektori": [
-        "Bohumil Doboš",
-        "Petra Malečková",
-        "Michal Reinöhl",
-        "Martin Švec",
-        "Jan Horník",
-        "Václav Kobera",
-        "Jakub Handrlica"
-      ],
-      "cena": "",
-      "anotace": "Soirée kosmického práva na Právnické fakultě Univerzity Karlovy bude tentokrát zaměřeno na právní otázky související s využíváním Měsíce.",
-      "url": "https://www.prf.cuni.cz/aktuality/iv-soiree-kosmickeho-prava-ve-znameni-luny-mesic-a-pravo",
-      "detail_pokusy": 2,
-      "z_detailu": [
-        "misto"
-      ],
-      "oblasti": [
-        "spravni"
-      ],
-      "oblasti_klic": "b6f142812084"
     },
     {
       "id": "d7e70b8c955d24aeda6b",
@@ -1968,6 +1938,50 @@
       "detail_pokusy": 2
     },
     {
+      "id": "3069558d1892993bf3d4",
+      "poradatel": "CAK",
+      "datum": "2027-01-06",
+      "zacatek": "10:00",
+      "konec": "14:00",
+      "nazev": "Jak ne/spáchat přestupek proti AML zákonu",
+      "misto": "Brno, Kleinův palác - IV. poschodí, přednášková místnost",
+      "forma": "prezencne",
+      "lektori": [
+        "JUDr. Irena Schejbalová",
+        "Mgr. Michal Zahnáš"
+      ],
+      "cena": "1.392,- Kč včetně DPH",
+      "anotace": "Seminář pro advokáty zaměřený na předcházení přestupkům proti AML zákonu, sledovanou činnost, podezřelé obchody a řešení situací při kontrole.",
+      "url": "https://www.cak.cz/akce/1492",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "finance"
+      ],
+      "oblasti_klic": "e6097ac224ae"
+    },
+    {
+      "id": "e079764f36000608cbd3",
+      "poradatel": "CAK",
+      "datum": "2027-01-12",
+      "zacatek": "09:00",
+      "konec": "16:00",
+      "nazev": "Civilní soudní řízení - soudcovské rady pro advokáty",
+      "misto": "Brno, hybridní forma (prezenčně v Kleinově paláci / online v aplikaci Cisco Webex)",
+      "forma": "hybridne",
+      "lektori": [
+        "JUDr. Jaromír Jirsa"
+      ],
+      "cena": "1.936,- Kč včetně DPH",
+      "anotace": "Přednáška bude zaměřena zejména na poslední novely občanského soudního řádu, zákona o zvláštních řízeních soudních a na komentáře k aktuální judikatuře Ústavního soudu týkající se civilního procesu.",
+      "url": "https://www.cak.cz/akce/1494",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "civilni_proces",
+        "ustavni"
+      ],
+      "oblasti_klic": "311f1068aaaa"
+    },
+    {
       "id": "6d2fc5962370a1710ae8",
       "poradatel": "PFUK",
       "datum": "2027-01-13",
@@ -1991,12 +2005,32 @@
       "oblasti_klic": "52d2185379be"
     },
     {
+      "id": "f11627daae65b71100e7",
+      "poradatel": "CAK",
+      "datum": "2027-01-14",
+      "zacatek": "09:00",
+      "konec": "15:00",
+      "nazev": "Přesvědčivé právní psaní: Jak si získat čtenáře na svou stranu?",
+      "misto": "Praha 1, Národní 10, palác Dunaj",
+      "forma": "prezencne",
+      "lektori": [
+        "Mgr. Štěpán Janků",
+        "Mgr. Marek Zima"
+      ],
+      "cena": "1.936,- Kč včetně DPH",
+      "anotace": "Soudci i psychologové se shodují, že při přesvědčování nezáleží jen na síle argumentů, ale i na tom, jak je umíme podat. Seminář ukazuje, jak psát srozumitelně, stručně a přesvědčivě.",
+      "url": "https://www.cak.cz/akce/1474",
+      "detail_pokusy": 2,
+      "oblasti": [],
+      "oblasti_klic": "5a3b30b66882"
+    },
+    {
       "id": "4aebcd6444f579eb495c",
       "poradatel": "EPRAVO",
       "datum": "2027-01-14",
       "zacatek": "09:00",
       "konec": "12:00",
-      "nazev": "EU regulace a retail (online - živé vysílání) - 14.1.2027",
+      "nazev": "EU regulace a retail (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2011,10 +2045,31 @@
         "misto"
       ],
       "oblasti": [
-        "spravni",
-        "spotrebitel"
+        "spotrebitel",
+        "it"
       ],
-      "oblasti_klic": "0d7d9e431bd6"
+      "oblasti_klic": "860deb36402e"
+    },
+    {
+      "id": "729467a7770dcfa9d926",
+      "poradatel": "CAK",
+      "datum": "2027-01-15",
+      "zacatek": "09:00",
+      "konec": "16:00",
+      "nazev": "Ukládání trestů a restorativní principy v trestním řízení",
+      "misto": "České Budějovice, Vysoká škola technická a ekonomická",
+      "forma": "prezencne",
+      "lektori": [
+        "Mgr. Ondřej Kubů"
+      ],
+      "cena": "1.936,- Kč včetně DPH",
+      "anotace": "Seminář pro advokáty zaměřený na ukládání trestů (souhrnných, úhrnných, společných, u konsenzuálních způsobů a mladistvých) a restorativní principy v trestním řízení.",
+      "url": "https://www.cak.cz/akce/1495",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "trestni"
+      ],
+      "oblasti_klic": "5f22d74e2874"
     },
     {
       "id": "28dc84eb4a9315f8c700",
@@ -2042,12 +2097,33 @@
       "oblasti_klic": "12e5a4e67b26"
     },
     {
+      "id": "0a958bb8e0f73fc55bd0",
+      "poradatel": "CAK",
+      "datum": "2027-01-19",
+      "zacatek": "09:00",
+      "konec": "16:00",
+      "nazev": "Společné jmění manželů 2027 - aktuálně - č. 1",
+      "misto": "Brno, přednášková sál Veřejného ochránce práv",
+      "forma": "prezencne",
+      "lektori": [
+        "Mgr. Michal Králík, Ph.D."
+      ],
+      "cena": "1.936,- Kč včetně DPH",
+      "anotace": "Cyklus čtyř přednášek v roce 2027 navazuje na dřívější projekt přednášek ke společnému jmění manželů podrobnějším rozborem vybraných témat s využitím nové judikatury Nejvyššího a Ústavního soudu ČR.",
+      "url": "https://www.cak.cz/akce/1496",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "rodina_dedictvi"
+      ],
+      "oblasti_klic": "191b36117e05"
+    },
+    {
       "id": "568581d5d35db9d98ea8",
       "poradatel": "EPRAVO",
       "datum": "2027-01-19",
       "zacatek": "10:00",
       "konec": "12:00",
-      "nazev": "AI Act v praxi: Jak zvládnout požadavky na AI gramotnost a transparentnost (online - živé vysílání) - 19.1.2027",
+      "nazev": "AI Act v praxi: Jak zvládnout požadavky na AI gramotnost a transparentnost (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2064,7 +2140,7 @@
       "oblasti": [
         "it"
       ],
-      "oblasti_klic": "ac7940850e23"
+      "oblasti_klic": "30d6e3fb7234"
     },
     {
       "id": "232ed304842da04f2808",
@@ -2072,7 +2148,7 @@
       "datum": "2027-01-19",
       "zacatek": "13:00",
       "konec": "14:30",
-      "nazev": "Územní plánování z pohledu investora po velké novele (online - živé vysílání) - 19.1.2027",
+      "nazev": "Územní plánování z pohledu investora po velké novele (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2086,10 +2162,9 @@
         "misto"
       ],
       "oblasti": [
-        "stavebni_zp",
-        "vecna_prava"
+        "stavebni_zp"
       ],
-      "oblasti_klic": "220a176be851"
+      "oblasti_klic": "3a0dce64f7ca"
     },
     {
       "id": "1693abd49c1f3200ada6",
@@ -2097,7 +2172,7 @@
       "datum": "2027-01-20",
       "zacatek": "09:00",
       "konec": "11:00",
-      "nazev": "Problematické instituty ZZVZ (online - živé vysílání) - 20.1.2027",
+      "nazev": "Problematické instituty ZZVZ (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2113,7 +2188,7 @@
       "oblasti": [
         "verejne_zakazky"
       ],
-      "oblasti_klic": "d2739d8b4a51"
+      "oblasti_klic": "d92f8967c3bf"
     },
     {
       "id": "93e3229345d38babc307",
@@ -2142,7 +2217,7 @@
       "datum": "2027-01-21",
       "zacatek": "10:00",
       "konec": "12:00",
-      "nazev": "PPP pro municipality aneb dotace nejsou jediná cesta, jak maximalizovat finanční páku investičních peněz obcí a krajů (online - živé vysílání) - 21.1.2027",
+      "nazev": "PPP pro municipality aneb dotace nejsou jediná cesta, jak maximalizovat finanční páku investičních peněz obcí a krajů (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2157,10 +2232,9 @@
         "misto"
       ],
       "oblasti": [
-        "verejne_zakazky",
-        "spravni"
+        "verejne_zakazky"
       ],
-      "oblasti_klic": "ca8ddaa5b887"
+      "oblasti_klic": "2a220d1ccba5"
     },
     {
       "id": "33852083b2f841522057",
@@ -2207,6 +2281,28 @@
       "oblasti_klic": "58ade23b7e75"
     },
     {
+      "id": "afc53d80acbe5674bacd",
+      "poradatel": "CAK",
+      "datum": "2027-02-02",
+      "zacatek": "09:00",
+      "konec": "16:00",
+      "nazev": "Podstatné změny trestněprávních předpisů účinné od 1.1.2027 se zaměřením na činnost advokáta v trestním řízení",
+      "misto": "Brno, hybridní forma (prezenčně v Kleinově paláci / online v aplikaci Cisco Webex)",
+      "forma": "hybridne",
+      "lektori": [
+        "JUDr. Tomáš Durdík",
+        "JUDr. Pavel Zelenka"
+      ],
+      "cena": "1.936,- Kč",
+      "anotace": "Seminář zaměřený na podstatné změny trestněprávních předpisů účinných od 1. 1. 2027 a jejich dopad na činnost advokáta v trestním řízení.",
+      "url": "https://www.cak.cz/akce/1499",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "trestni"
+      ],
+      "oblasti_klic": "de7e00e553c7"
+    },
+    {
       "id": "7b19443aac667a3c8905",
       "poradatel": "CAK",
       "datum": "2027-02-02",
@@ -2226,6 +2322,27 @@
         "skoda"
       ],
       "oblasti_klic": "b16e13d3c041"
+    },
+    {
+      "id": "334449d4fe50d403e372",
+      "poradatel": "CAK",
+      "datum": "2027-02-09",
+      "zacatek": "09:00",
+      "konec": "16:00",
+      "nazev": "Stavební zákon v aktuálním znění, včetně informací o projednávané novele (sněmovní tisk č. 67) se zaměřením na stavební řád (povolování staveb, kolaudace, odstraňování staveb)",
+      "misto": "Brno, hybridní forma (prezenčně v Kleinově paláci / online v aplikaci Cisco Webex)",
+      "forma": "hybridne",
+      "lektori": [
+        "JUDr. Alena Kliková, Ph.D."
+      ],
+      "cena": "1.936,- Kč včetně DPH",
+      "anotace": "Seminář se věnuje aktuální úpravě nového stavebního zákona, jeho prováděcích předpisů a projednávané novele (sněmovní tisk č. 67) se zaměřením na stavební řád, povolování staveb, kolaudace a odstraňování staveb.",
+      "url": "https://www.cak.cz/akce/1500",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "stavebni_zp"
+      ],
+      "oblasti_klic": "4f9be465bde1"
     },
     {
       "id": "b74fc0060fdc0617d07e",
@@ -2290,6 +2407,107 @@
         "vecna_prava"
       ],
       "oblasti_klic": "deeddd350af9"
+    },
+    {
+      "id": "3f4c1d1541d48450a63d",
+      "poradatel": "CAK",
+      "datum": "2027-03-03",
+      "zacatek": "09:00",
+      "konec": "13:00",
+      "nazev": "Oběti násilí v blízkých vztazích: praktická advokacie v trestním řízení",
+      "misto": "Praha 1, Národní 10, palác Dunaj",
+      "forma": "prezencne",
+      "lektori": [
+        "Mgr. Pavlína Komedová, LL.M."
+      ],
+      "cena": "1.392,- Kč včetně DPH",
+      "anotace": "Seminář se zaměří na specifika advokátní práce s oběťmi násilí v blízkých vztazích, zejména domácího a sexualizovaného násilí, včetně dětí. Nabídne praktické tipy, jak citlivě a účinně provázet dospělé i nezletilé oběti trestním procesem.",
+      "url": "https://www.cak.cz/akce/1482",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "trestni"
+      ],
+      "oblasti_klic": "13e5d81590dc"
+    },
+    {
+      "id": "df6b9facd7e1c0a12636",
+      "poradatel": "CAK",
+      "datum": "2027-03-16",
+      "zacatek": "09:00",
+      "konec": "13:00",
+      "nazev": "Právo stavby v Občanském zákoníku",
+      "misto": "Praha 1, Národní 10, palác Dunaj",
+      "forma": "prezencne",
+      "lektori": [
+        "JUDr. Petr Bezouška, Ph.D."
+      ],
+      "cena": "1.392,- Kč",
+      "anotace": "Seminář k právu stavby podává ucelený výklad práva stavby jako věcného práva k cizí věci, které občanský zákoník zavedl v návaznosti na obnovenou zásadu, že stavba je součástí pozemku. Pozornost je věnována vzniku, obsahu, zániku práva stavby a vzájemným právům a povinnostem stavebníka a vlastníka pozemku.",
+      "url": "https://www.cak.cz/akce/1490",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "vecna_prava"
+      ],
+      "oblasti_klic": "f7d1ca249b5b"
+    },
+    {
+      "id": "ab94367ab654f7d01a00",
+      "poradatel": "CAK",
+      "datum": "2027-03-18",
+      "zacatek": "13:00",
+      "konec": "17:00",
+      "nazev": "Rétorika pro právníky: praktický workshop",
+      "misto": "Praha 1, Národní 10, palác Dunaj",
+      "forma": "prezencne",
+      "lektori": [
+        "Mgr. Monika Hanych, Ph.D. LL.M."
+      ],
+      "cena": "1.392,- Kč včetně DPH",
+      "anotace": "Praktický workshop zaměřený na nácvik rétorických dovedností pro právníky, včetně přípravy na ústní vystoupení a práce s trémou.",
+      "url": "https://www.cak.cz/akce/1493",
+      "detail_pokusy": 2,
+      "oblasti": [],
+      "oblasti_klic": "176025541cab"
+    },
+    {
+      "id": "f5762d5cc9ef266ba40b",
+      "poradatel": "CAK",
+      "datum": "2027-03-23",
+      "zacatek": "09:00",
+      "konec": "16:00",
+      "nazev": "Psychologie přesvědčování a argumentace v advokacii",
+      "misto": "Praha 1, Národní 10, palác Dunaj",
+      "forma": "prezencne",
+      "lektori": [
+        "PhDr. Miloslav Hrubý"
+      ],
+      "cena": "1.936,- Kč včetně DPH",
+      "anotace": "Proč některé argumenty přesvědčují a jiné nikoliv? Jak funguje rozhodování člověka, emoce, důvěra, autorita a první dojem.",
+      "url": "https://www.cak.cz/akce/1498",
+      "detail_pokusy": 2,
+      "oblasti": [],
+      "oblasti_klic": "cab6b7f31400"
+    },
+    {
+      "id": "e2168d776271aaa37d79",
+      "poradatel": "CAK",
+      "datum": "2027-03-31",
+      "zacatek": "09:00",
+      "konec": "16:00",
+      "nazev": "Aktuální otázky trestní odpovědnosti právnických osob a řízení proti nim",
+      "misto": "Praha 1, Národní 10, palác Dunaj",
+      "forma": "prezencne",
+      "lektori": [
+        "JUDr. Pavel Zelenka"
+      ],
+      "cena": "1.936,- Kč včetně DPH",
+      "anotace": "Seminář je primárně věnován změnám zákona o trestní odpovědnosti právnických osob a řízení proti nim, ke kterým došlo v souvislosti se změnami trestního zákoníku, trestního řádu a dalších zákonů.",
+      "url": "https://www.cak.cz/akce/1497",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "trestni"
+      ],
+      "oblasti_klic": "39eb6b4ec190"
     },
     {
       "id": "7b4f0b55b330cfbfcab1",
