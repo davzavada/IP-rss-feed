@@ -1,8 +1,90 @@
 {
- "generated": "2026-12-17T06:05:21Z",
+ "generated": "2026-12-18T04:01:01Z",
  "soud": "us",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "us:3-972-25_1",
+   "spz": "III. ÚS 972/25",
+   "ecli": "ECLI:CZ:US:2026:3.US.972.25.1",
+   "druh": "nález",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-26",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-18T04:01:01Z",
+   "nazev": "Posuzování nemajetnosti obviněného pro nárok na bezplatnou obhajobu",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-972-25_1",
+   "soudce": "Jan Svatoň",
+   "heslo": "Posouzení nemajetnosti obviněného pro bezplatnou obhajobu",
+   "shrnuti": "Stěžovatel napadal rozhodnutí soudů o nepřiznání nároku na bezplatnou obhajobu. Ústavní soud shledal porušení práva na soudní ochranu a právo na obhajobu, protože obecné soudy nedostatečně posoudily aktuální majetkové poměry stěžovatele a absenci reálné schopnosti hradit náklady obhajoby.",
+   "oblasti": [
+    "civilni_proces",
+    "ustavni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:3-2830-26_1",
+   "spz": "III. ÚS 2830/26",
+   "ecli": "ECLI:CZ:US:2026:3.US.2830.26.1",
+   "druh": "nález",
+   "rejstrik": "ÚS",
+   "datum": "2026-12-03",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-18T04:01:01Z",
+   "nazev": "Odůvodnění předběžného opatření ke kolizi práva na ochranu soukromí a svobody projevu",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2830-26_1",
+   "soudce": "Daniela Zemanová",
+   "heslo": "Předběžné opatření při kolizi soukromí a svobody projevu",
+   "shrnuti": "Stěžovatelé napadli usnesení odvolacího soudu, kterým byl zamítnut jejich návrh na nařízení předběžného opatření směřujícího proti zveřejnění dokumentární minisérie o tragické události. Ústavní soud shledal porušení práva na soudní ochranu, protože odvolací soud své závěry řádně neodůvodnil, nevypořádal se se všemi relevantními námitkami stěžovatelů a opomněl zohlednit kritéria pro posouzení kolize práva na ochranu soukromí a svobody projevu.",
+   "oblasti": [
+    "civilni_proces",
+    "osobnost_media",
+    "ustavni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:3-1729-26_2",
+   "spz": "III. ÚS 1729/26",
+   "ecli": "ECLI:CZ:US:2026:3.US.1729.26.2",
+   "druh": "nález",
+   "rejstrik": "ÚS",
+   "datum": "2026-12-03",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-18T04:01:01Z",
+   "nazev": "Náležité odůvodnění soudního rozhodnutí o snížení výživného",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-1729-26_2",
+   "soudce": "Jan Svatoň",
+   "heslo": "Náležité odůvodnění snížení výživného",
+   "shrnuti": "Stěžovatelka napadala rozhodnutí odvolacího soudu o snížení výživného pro porušení práva na spravedlivý proces. Ústavní soud shledal porušení čl. 36 odst. 1 Listiny základních práv a svobod, protože odvolací soud se řádně nevypořádal s nosnými zjištěními soudu prvního stupně ohledně příjmů otce a jeho podnikatelské činnosti.",
+   "oblasti": [
+    "rodina_dedictvi",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:2-1230-26_1",
+   "spz": "II. ÚS 1230/26",
+   "ecli": "ECLI:CZ:US:2026:2.US.1230.26.1",
+   "druh": "nález",
+   "rejstrik": "ÚS",
+   "datum": "2026-12-02",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-18T04:01:01Z",
+   "nazev": "Právo vyjádřit se k odlišnému právnímu posouzení věci dovolacím soudem",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-1230-26_1",
+   "soudce": "Martin Smolek",
+   "heslo": "Předvídatelnost rozhodnutí Nejvyššího soudu a právo vyjádřit se",
+   "shrnuti": "Stěžovatel napadal usnesení Nejvyššího soudu, kterým bylo odmítnuto jeho dovolání na základě odlišného právního posouzení povahy orgánu spolku, aniž mu byla dána možnost se k němu vyjádřit. Ústavní soud shledal porušení práva na soudní ochranu a práva být slyšen podle Listiny základních práv a svobod. Z tohoto důvodu usnesení Nejvyššího soudu zrušil a ve zbývající části ústavní stížnost odmítl jako předčasnou.",
+   "oblasti": [
+    "civilni_proces",
+    "korporace",
+    "ustavni"
+   ],
+   "procesni": false
+  },
   {
    "id": "us:Pl-15-25_1",
    "spz": "Pl. ÚS 15/25",
