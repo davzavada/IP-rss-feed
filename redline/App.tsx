@@ -27,6 +27,8 @@ interface Settings {
   keepFormatting?: boolean;
   /** Table export: a row per paragraph rather than everything in one row. On unless switched off. */
   tablePerParagraph?: boolean;
+  /** Mark longer passages that moved elsewhere as moves. On unless switched off. */
+  detectMoves?: boolean;
 }
 
 const DEFAULT_SETTINGS: Settings = {
@@ -200,7 +202,7 @@ const App: React.FC = () => {
         const source = prepareText(leftDoc.text, leftDoc.runs, options);
         const target = prepareText(rightDoc.text, rightDoc.runs, options);
 
-        const segments = generateSmartDiff(source.text, target.text);
+        const segments = generateSmartDiff(source.text, target.text, { detectMoves: settings.detectMoves !== false });
         setDiffSegments(segments);
         setDiffStats(summarizeDiff(segments, source.text, target.text));
         setCompared({ source, target });
@@ -208,7 +210,7 @@ const App: React.FC = () => {
       }
     }, 200);
     return () => clearTimeout(handler);
-  }, [leftDoc, rightDoc, settings.removeLineBreaks, settings.removeExtraSpaces]);
+  }, [leftDoc, rightDoc, settings.removeLineBreaks, settings.removeExtraSpaces, settings.detectMoves]);
 
   // Synchronized Scrolling Logic
   const handleScroll = (e: React.UIEvent<HTMLElement>) => {
@@ -324,6 +326,7 @@ const App: React.FC = () => {
   const shownAdded = countsChars ? diffStats.addedChars : addedCount;
   const shownRemoved = countsChars ? diffStats.removedChars : removedCount;
   const shownCase = countsChars ? diffStats.caseChangedChars : caseCount;
+  const shownMoved = countsChars ? diffStats.movedChars : diffStats.moved;
   const changedChars = diffStats.addedChars + diffStats.removedChars + diffStats.caseChangedChars;
   const formatChars = (n: number) => `${n.toLocaleString('cs-CZ')} ${plural(n, 'znak', 'znaky', 'znaků')}`;
 
@@ -360,6 +363,10 @@ const App: React.FC = () => {
     ['bg-add', 'Přidáno', shownAdded, undefined],
     ['bg-del', 'Smazáno', shownRemoved, undefined],
     ['bg-case', 'Velikost', shownCase, 'Stejné slovo, jiná velikost písmen: jen podtrženo'],
+    // Only when something moved, so the row stays short in a narrow column.
+    ...(shownMoved > 0
+      ? ([['bg-move', 'Přesunuto', shownMoved, 'Delší pasáž přesunutá jinam: kliknutím na ni ukážete druhý konec']] as const)
+      : []),
   ] as const;
 
   return (
@@ -397,6 +404,13 @@ const App: React.FC = () => {
           title="Zachová tučné písmo, kurzívu, podtržení a horní a dolní index z textu vloženého z Wordu nebo načteného z .docx. Ukáže se ve změnách a v exportu."
         >
           Zachovat formátování
+        </Toggle>
+        <Toggle
+          pressed={settings.detectMoves !== false}
+          onChange={value => setSettings(s => ({ ...s, detectMoves: value }))}
+          title="Delší pasáž, která se jen přesunula jinam (aspoň čtyři slova), vyznačí zeleně jako přesun místo smazání a přidání"
+        >
+          Hledat přesuny
         </Toggle>
 
         <div className="ml-auto flex items-center gap-1">
@@ -575,7 +589,7 @@ const App: React.FC = () => {
           <div className="flex h-7 shrink-0 items-center justify-between gap-3 border-t border-border px-3 text-xs text-muted-foreground">
             <span className="truncate">
               {changesCount === 0
-                ? (diffStats.formattingOnly ? 'Beze změn, liší se jen zalomení a mezery' : 'Beze změn')
+                ? (diffStats.formattingOnly ? 'Beze změn, liší se jen mezery, zalomení nebo uvozovky a pomlčky' : 'Beze změn')
                 : `${changesCount.toLocaleString('cs-CZ')} ${plural(changesCount, 'změna', 'změny', 'změn')}`}
             </span>
             {changesCount > 0 && (

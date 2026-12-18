@@ -32,6 +32,9 @@
   --del-soft: #fef2f2;
   --del-line: rgb(248 113 113 / 0.55);
   --case: #f59e0b;
+  --move: #047857;
+  --move-soft: #d1fae5;
+  --move-line: #34d399;
   --ok: #059669;
 }
 
@@ -60,6 +63,9 @@
     --del-soft: rgb(239 68 68 / 0.12);
     --del-line: rgb(239 68 68 / 0.5);
     --case: rgb(251 191 36 / 0.85);
+    --move: #6ee7b7;
+    --move-soft: rgb(16 185 129 / 0.18);
+    --move-line: rgb(16 185 129 / 0.6);
     --ok: #34d399;
   }
 }
@@ -90,6 +96,9 @@
   --color-del-soft: var(--del-soft);
   --color-del-line: var(--del-line);
   --color-case: var(--case);
+  --color-move: var(--move);
+  --color-move-soft: var(--move-soft);
+  --color-move-line: var(--move-line);
   --color-ok: var(--ok);
 }
 

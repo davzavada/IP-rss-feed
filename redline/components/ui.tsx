@@ -18,6 +18,12 @@ export const MARK_CLASS: Record<ChangeType, string> = {
   // The same word written differently: keep the body colour — it is not new
   // wording — and mark it with a dotted underline only.
   [ChangeType.CASE_CHANGED]: 'underline decoration-case decoration-2 underline-offset-2 decoration-dotted',
+  // Wording that moved: green, struck through twice where it left and
+  // underlined twice where it arrived.
+  [ChangeType.MOVED_FROM]:
+    'bg-move-soft text-move line-through decoration-move-line decoration-double rounded-sm px-0.5 opacity-80',
+  [ChangeType.MOVED_TO]:
+    'bg-move-soft text-move underline decoration-move-line decoration-double underline-offset-2 rounded-sm px-0.5',
 };
 
 const formatClass = (style: number): string =>

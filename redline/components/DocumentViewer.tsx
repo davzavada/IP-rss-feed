@@ -62,6 +62,12 @@ const markClasses = (type: ChangeType): string => {
   if (type === ChangeType.REMOVED) {
     return 'bg-del-soft text-del line-through decoration-del-line decoration-2';
   }
+  if (type === ChangeType.MOVED_FROM) {
+    return 'bg-move-soft text-move line-through decoration-move-line decoration-double';
+  }
+  if (type === ChangeType.MOVED_TO) {
+    return 'bg-move-soft text-move underline decoration-move-line decoration-double underline-offset-2';
+  }
   return 'underline decoration-dotted decoration-case decoration-2 underline-offset-2';
 };
 
@@ -78,6 +84,9 @@ const pageMarkStyle = (type: ChangeType): React.CSSProperties => {
       backgroundColor: 'rgba(239, 68, 68, 0.26)',
       backgroundImage: 'linear-gradient(transparent 45%, #ef4444 45%, #ef4444 58%, transparent 58%)',
     };
+  }
+  if (type === ChangeType.MOVED_FROM || type === ChangeType.MOVED_TO) {
+    return { backgroundColor: 'rgba(16, 185, 129, 0.24)', boxShadow: 'inset 0 -3px 0 -1px #10b981' };
   }
   return { boxShadow: 'inset 0 -2px 0 #f59e0b' };
 };

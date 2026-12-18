@@ -1,6 +1,6 @@
 import { expect, it } from 'vitest';
 import { DiffOptions, generateSmartDiff, summarizeDiff } from './diffEngine';
-import { ChangeType, DiffSegment } from '../types';
+import { ChangeType, DiffSegment, isSourceOnly, isTargetOnly } from '../types';
 
 // Property-based companion to diffEngine.test.ts. The examples there pin down what
 // a good redline looks like; this file asserts the properties that must hold for
@@ -11,13 +11,13 @@ import { ChangeType, DiffSegment } from '../types';
 
 const rebuildSource = (segments: DiffSegment[]) =>
   segments
-    .filter(s => s.type !== ChangeType.ADDED)
+    .filter(s => !isTargetOnly(s.type))
     .map(s => s.originalText ?? s.text)
     .join('');
 
 const rebuildTarget = (segments: DiffSegment[]) =>
   segments
-    .filter(s => s.type !== ChangeType.REMOVED)
+    .filter(s => !isSourceOnly(s.type))
     .map(s => s.text)
     .join('');
 
@@ -35,7 +35,7 @@ const check = (a: string, b: string, options?: DiffOptions): DiffSegment[] => {
 
   segments.forEach((seg, i) => {
     if (!seg.text && !seg.originalText) problems.push(`empty segment at ${i}`);
-    if (i > 0 && segments[i - 1].type === seg.type) {
+    if (i > 0 && segments[i - 1].type === seg.type && segments[i - 1].moveId === seg.moveId) {
       problems.push(`two ${seg.type} segments in a row at ${i}`);
     }
     if (seg.type === ChangeType.ADDED && segments[i + 1]?.type === ChangeType.REMOVED) {
