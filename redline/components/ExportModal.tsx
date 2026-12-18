@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { X, Copy, Check } from 'lucide-react';
 import { DiffSegment } from '../types';
 import {
@@ -85,6 +85,10 @@ const ExportModal: React.FC<ExportModalProps> = ({
   hasFormatting,
 }) => {
   const [copied, setCopied] = useState(false);
+  // The parent passes a new function on every render; the frame messaging below
+  // should not be torn down and set up again each time.
+  const closeRef = useRef(onClose);
+  closeRef.current = onClose;
   const rows = useMemo(
     () => (isOpen ? buildRows(segments, source, target) : []),
     [isOpen, segments, source, target]
@@ -99,6 +103,31 @@ const ExportModal: React.FC<ExportModalProps> = ({
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [isOpen, onClose]);
+
+  // Inside Owl the backdrop below only covers this frame. Owl dims the rest of
+  // its page while the dialog is open, and asks for it to close when that
+  // dimmed part is clicked.
+  useEffect(() => {
+    if (!isOpen || window.parent === window) return;
+    const tell = (open: boolean) => {
+      try {
+        window.parent.postMessage({ typ: 'redline-dialog', otevreno: open }, window.location.origin);
+      } catch {
+        // A parent on another origin gets nothing.
+      }
+    };
+    const onMessage = (e: MessageEvent) => {
+      if (e.source === window.parent && e.origin === window.location.origin && e.data?.typ === 'redline-zavrit') {
+        closeRef.current();
+      }
+    };
+    tell(true);
+    window.addEventListener('message', onMessage);
+    return () => {
+      tell(false);
+      window.removeEventListener('message', onMessage);
+    };
+  }, [isOpen]);
 
   if (!isOpen) return null;
 

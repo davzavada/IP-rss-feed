@@ -395,3 +395,9 @@ main:has(#redline:not([hidden])) { padding: 24px 24px 16px; }
   main:has(#redline:not([hidden])) { padding: 16px 12px 12px; }
   #redline:not([hidden]) { height: calc(100dvh - var(--head-h) - 28px); gap: 12px; }
 }
+/* Clona pod dialogem Redline: rám zůstává nad ní a ztmaví se sám, stejným
+   odstínem, takže to vypadá jako jedna clona přes celou stránku. Na jiné
+   stránce Owl se clona neukazuje, i kdyby dialog v rámu zůstal otevřený. */
+.redline-clona { position: fixed; inset: 0; z-index: 70; background: rgb(0 0 0 / 0.4); }
+.redline-clona[hidden], body:has(#redline[hidden]) .redline-clona { display: none; }
+.redline-okno.nad-clonou { position: relative; z-index: 71; }
