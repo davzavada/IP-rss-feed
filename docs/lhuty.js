@@ -29,6 +29,27 @@ function naIso(d) {
     + "-" + String(d.getUTCDate()).padStart(2, "0");
 }
 
+// Den, jak ho píše člověk: „18. 12. 2026", „18.12.2026", „18/12/2026",
+// „18-12-2026", „18 12 2026", „18,12,2026" (číselná klávesnice telefonu někdy
+// tečku nemá), „18122026" nebo ISO „2026-12-18". Rok vždy čtyřmi číslicemi –
+// jinak by se při psaní „1. 1. 20…" na chvíli počítalo s rokem 20. Vrací ISO,
+// nebo null.
+function ctiDatum(text) {
+  const t = String(text || "").trim();
+  let m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(t);
+  if (m) m = [null, m[3], m[2], m[1]];
+  else m = /^(\d{1,2})\s*[.,\/\- ]\s*(\d{1,2})\s*[.,\/\- ]\s*(\d{4})$/.exec(t) || /^(\d{2})(\d{2})(\d{4})$/.exec(t);
+  if (!m) return null;
+  const iso = m[3] + "-" + m[2].padStart(2, "0") + "-" + m[1].padStart(2, "0");
+  return zIso(iso) ? iso : null;
+}
+
+// „18. 12. 2026"
+function pisDatum(iso) {
+  const d = zIso(iso);
+  return d.getUTCDate() + ". " + (d.getUTCMonth() + 1) + ". " + d.getUTCFullYear();
+}
+
 function pridejDny(iso, n) {
   const d = zIso(iso);
   d.setUTCDate(d.getUTCDate() + n);
@@ -274,7 +295,7 @@ function predpis(id) {
 }
 
 const api = {
-  spocitej, svatek, nepracovni, velikonocniNedele, svatkyRoku, pridejDny, denTydne, dniMezi, zIso,
+  spocitej, svatek, nepracovni, velikonocniNedele, svatkyRoku, pridejDny, denTydne, dniMezi, zIso, ctiDatum, pisDatum,
   predpis, PREDPISY, JEDNOTKY, MAX_POCET, MIN_DEN, MAX_DEN
 };
 if (typeof module !== "undefined" && module.exports) module.exports = api;

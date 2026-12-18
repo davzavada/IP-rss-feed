@@ -304,18 +304,24 @@
         <div class="segment" id="lh-predpis" role="group" aria-labelledby="lh-predpis-stitek"></div>
       </div>
       <div class="lh-pole">
-        <label class="lh-polozka">
-          <span class="lh-stitek">Den rozhodné skutečnosti</span>
-          <input type="date" id="lh-den" required>
-        </label>
+        <!-- Den se píše (18. 12. 2026) nebo vybere v kalendáři prohlížeče:
+             ikonka otevře skryté pole type=date a to hodnotu přepíše sem. -->
         <div class="lh-polozka">
+          <label class="lh-stitek" for="lh-den">Den rozhodné skutečnosti</label>
+          <div class="lh-den">
+            <input type="text" id="lh-den" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="d. m. rrrr">
+            <button type="button" class="lh-den-kalendar" id="lh-den-kalendar" title="Vybrat v kalendáři" aria-label="Vybrat v kalendáři"><svg class="nav-ico" aria-hidden="true"><use href="#icon-calendar"></use></svg></button>
+            <input type="date" id="lh-den-vyber" tabindex="-1" aria-hidden="true">
+          </div>
+        </div>
+        <div class="lh-polozka lh-polozka-delka">
           <span class="lh-stitek" id="lh-delka-stitek">Lhůta</span>
           <div class="lh-delka" role="group" aria-labelledby="lh-delka-stitek">
             <input type="number" id="lh-pocet" min="1" step="1" inputmode="numeric" aria-label="Délka lhůty">
             <span class="sled-select"><select id="lh-jednotka" aria-label="Jednotka lhůty"></select></span>
           </div>
         </div>
-        <p class="lh-napoveda">Den rozhodné skutečnosti je typicky den doručení. Do lhůty se nepočítá.</p>
+        <p class="lh-napoveda">Typicky den doručení. Do lhůty se nepočítá.</p>
       </div>
       <div class="lh-predvolby" id="lh-predvolby" role="group" aria-label="Typické lhůty"></div>
       <p class="lh-predvolba-popis" id="lh-predvolba-popis" hidden></p>

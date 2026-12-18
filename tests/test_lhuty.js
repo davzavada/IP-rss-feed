@@ -129,6 +129,22 @@ test("pracovní dny: přeskakují víkendy a svátky", () => {
   assert.equal(konec("2026-12-19", 1, "pracovni"), "2026-12-21");
 });
 
+test("psané datum: české tvary a ISO", () => {
+  for (const t of ["18. 12. 2026", "18.12.2026", " 18 . 12 . 2026 ", "18/12/2026", "18-12-2026",
+                   "18 12 2026", "18,12,2026", "18122026", "2026-12-18"]) {
+    assert.equal(L.ctiDatum(t), "2026-12-18", t);
+  }
+  assert.equal(L.ctiDatum("1. 2. 2027"), "2027-02-01");
+  assert.equal(L.ctiDatum("01.02.2027"), "2027-02-01");
+  // rozepsané, nesmyslné a americké pořadí
+  for (const t of ["", "18.", "18. 12.", "18. 12. 20", "18. 12. 202", "31. 2. 2026", "12/18/2026",
+                   "0. 1. 2026", "1. 13. 2026", "abc", "18. 12. 2026 x", "1812026"]) {
+    assert.equal(L.ctiDatum(t), null, t);
+  }
+  assert.equal(L.pisDatum("2026-12-18"), "18. 12. 2026");
+  assert.equal(L.pisDatum("2027-02-01"), "1. 2. 2027");
+});
+
 test("chybné vstupy vrací text chyby", () => {
   assert.ok(L.spocitej("", 15, "dny").chyba);
   assert.ok(L.spocitej("2026-02-31", 15, "dny").chyba);
