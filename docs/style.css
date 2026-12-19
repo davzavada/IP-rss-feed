@@ -513,8 +513,11 @@ a.digest-source:hover { border-color: var(--faint); text-decoration: none; }
   border: 1px solid var(--border); border-radius: 8px; padding: 0 10px; font-variant-numeric: tabular-nums;
 }
 .lh input[type="number"] { width: 72px; flex: none; }
-/* Den: psané pole s ikonkou kalendáře uvnitř. Pole type=date je vidět jen
-   pro prohlížeč (kotva jeho kalendáře), ne pro člověka. */
+/* iPhone přibližuje stránku při klepnutí do pole s písmem pod 16 px. */
+@media (pointer: coarse) { .lh input, .lh select { font-size: 16px; } }
+/* Den: psané pole s ikonkou kalendáře uvnitř. Průhledné pole type=date leží
+   přesně nad ikonkou: klepnutí na telefonu jde rovnou do něj a otevře
+   kalendář systému. */
 .lh-den { position: relative; display: flex; }
 .lh-den input[type="text"] { flex: 1; padding-right: 38px; }
 .lh-den-kalendar {
@@ -522,11 +525,11 @@ a.digest-source:hover { border-color: var(--faint); text-decoration: none; }
   display: inline-flex; align-items: center; justify-content: center;
   border: 0; border-radius: 6px; background: none; color: var(--muted-foreground); cursor: pointer;
 }
-.lh-den-kalendar:hover { background: var(--accent); color: var(--foreground); }
+.lh-den-kalendar:hover, .lh-den:has(input[type="date"]:hover) .lh-den-kalendar { background: var(--accent); color: var(--foreground); }
 .lh-den-kalendar .nav-ico { width: 16px; height: 16px; }
-.lh-den input[type="date"] {
-  position: absolute; right: 0; bottom: 0; width: 1px; height: 1px; padding: 0; border: 0;
-  opacity: 0; pointer-events: none;
+.lh .lh-den input[type="date"] {
+  position: absolute; right: 3px; top: 3px; width: 30px; height: 30px; min-width: 0; padding: 0; margin: 0; border: 0;
+  opacity: 0; cursor: pointer; -webkit-appearance: none; appearance: none; font-size: 16px;
 }
 .lh .sled-select { flex: 1; min-width: 0; }
 .lh .sled-select select { width: 100%; }

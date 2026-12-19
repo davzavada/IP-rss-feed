@@ -3333,10 +3333,8 @@ function initLhuty() {
       }
       lhPrekresli();
     } else if (b.id === "lh-den-kalendar") {
-      // Kalendář prohlížeče otevřený na napsaném dni; bez showPicker (starší
-      // prohlížeče) zůstává psaní.
-      vyber.value = Lhuty.ctiDatum(den.value) || "";
-      try { vyber.showPicker(); } catch (err) { den.focus(); }
+      // Sem se dojde jen z klávesnice (myš i prst trefí pole nad ikonkou).
+      otevriKalendar();
     } else if (b.id === "lh-kopie" && lhVysledek && navigator.clipboard) {
       navigator.clipboard.writeText(lhText(lhVysledek)).then(() => {
         b.textContent = "Zkopírováno";
@@ -3350,10 +3348,26 @@ function initLhuty() {
   [den, pocet, jednotka].forEach(pole => pole.addEventListener("input", lhPrekresli));
   // Den z kalendáře se propíše do pole; napsaný se po opuštění pole srovná
   // do jednoho tvaru (18.12.2026 → 18. 12. 2026).
-  vyber.addEventListener("change", () => {
+  const prevezmi = () => {
     if (!vyber.value) return;
     den.value = Lhuty.pisDatum(vyber.value);
     lhPrekresli();
+  };
+  vyber.addEventListener("change", prevezmi);
+  vyber.addEventListener("input", prevezmi);
+  // Kalendář se otevře na napsaném dni. Na telefonu ho otevře samo klepnutí
+  // do pole; počítač s myší potřebuje showPicker (Chrome jinak jen označí
+  // část data). Bez showPicker zůstává psaní.
+  const naplnVyber = () => { vyber.value = Lhuty.ctiDatum(den.value) || ""; };
+  const otevriKalendar = () => {
+    naplnVyber();
+    try { vyber.showPicker(); } catch (err) { den.focus(); }
+  };
+  vyber.addEventListener("pointerdown", naplnVyber);
+  vyber.addEventListener("click", e => {
+    if (!matchMedia("(pointer: fine)").matches) return;
+    e.preventDefault();
+    otevriKalendar();
   });
   den.addEventListener("blur", () => {
     const iso = Lhuty.ctiDatum(den.value);
