@@ -1,8 +1,48 @@
 {
- "generated": "2026-12-18T04:01:01Z",
+ "generated": "2026-12-19T04:01:05Z",
  "soud": "us",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "us:2-2571-26_1",
+   "spz": "II. ÚS 2571/26",
+   "ecli": "ECLI:CZ:US:2026:2.US.2571.26.1",
+   "druh": "nález",
+   "rejstrik": "ÚS",
+   "datum": "2026-11-25",
+   "zverejneno": "2026-12-18",
+   "first_seen": "2026-12-19T04:01:05Z",
+   "nazev": "Opatření předsedy krajského soudu o určení insolvenčního správce mimo stanovené pořadí podle § 25 insolvenčního zákona",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-2571-26_1",
+   "soudce": "Pavel Šámal",
+   "heslo": "Určení insolvenčního správce mimo pořadí vyžaduje odůvodnění",
+   "shrnuti": "Stěžovatelé napadli opatření místopředsedkyně Krajského soudu v Ostravě o určení insolvenčního správce mimo zákonné pořadí. Ústavní soud shledal porušení práva na soudní ochranu a na zákonného soudce, protože opatření nebylo vydáno za splnění zákonných podmínek pro povolení reorganizace a postrádalo řádné odůvodnění. Opatření proto zrušil.",
+   "oblasti": [
+    "insolvence"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "us:1-343-25_4",
+   "spz": "I. ÚS 343/25",
+   "ecli": "ECLI:CZ:US:2026:1.US.343.25.4",
+   "druh": "nález",
+   "rejstrik": "ÚS",
+   "datum": "2026-12-02",
+   "zverejneno": "2026-12-18",
+   "first_seen": "2026-12-19T04:01:05Z",
+   "nazev": "Nepřípustné snížení náhrady úmyslně způsobené nemajetkové újmy",
+   "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-343-25_4",
+   "soudce": "Kateřina Ronovská",
+   "heslo": "Snizeni nahrady nemajetkove ujmy z duvodu likvidacnosti",
+   "shrnuti": "Stěžovatelé napadli rozhodnutí obecných soudů, jimiž jim byla v trestním řízení přiznána pouze část náhrady nemajetkové újmy za úmyslné trestné činy a se zbytkem byli odkázáni na občanskoprávní řízení z důvodu likvidačních dopadů do majetkové sféry obviněného. Ústavní soud shledal porušení práva na soudní ochranu, neboť podle stanoviska pléna je snížení náhrady nemajetkové újmy způsobené úmyslně z důvodu likvidačnosti nepřípustné. Ve zbytku byla ústavní stížnost odmítnuta jako nepřípustná.",
+   "oblasti": [
+    "skoda",
+    "trestni",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
   {
    "id": "us:3-972-25_1",
    "spz": "III. ÚS 972/25",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T04:01:01Z",
+ "generated": "2026-12-19T04:01:05Z",
  "soud": "sdeu",
  "okno_od": "2026-11-01",
  "polozky": [
@@ -500,6 +500,25 @@
    "procesni": false
   },
   {
+   "id": "sdeu:62025TO0868",
+   "spz": "T-868/25",
+   "ecli": "ECLI:EU:T:2026:874",
+   "druh": "usnesení",
+   "rejstrik": "T",
+   "datum": "2026-12-16",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-19T04:01:05Z",
+   "nazev": "PB v. Frontex",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62025TO0868",
+   "heslo": "Lhůta pro stížnost zaměstnance začíná přístupností dat v aplikaci",
+   "shrnuti": "Tribunál posuzoval přípustnost žaloby dočasného zaměstnance podané proti rozhodnutí o datu účinnosti jeho přeřazení. Dospěl k závěru, že tříměsíční lhůta pro podání stížnosti začala běžet dnem, kdy se mohl s obsahem rozhodnutí užitečně seznámit v personální aplikaci Sysper, a protože byla stížnost podána po jejím uplynutí, žalobu odmítl jako nepřípustnou.",
+   "oblasti": [
+    "pracovni",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
    "id": "sdeu:62025TC0689",
    "spz": "T-689/25",
    "ecli": "ECLI:EU:T:2026:860",
@@ -765,6 +784,25 @@
     "stavebni_zp"
    ],
    "procesni": false
+  },
+  {
+   "id": "sdeu:62026TO0159",
+   "spz": "T-159/26",
+   "ecli": "ECLI:EU:T:2026:859",
+   "druh": "usnesení",
+   "rejstrik": "T",
+   "datum": "2026-12-15",
+   "zverejneno": "2026-12-15",
+   "first_seen": "2026-12-19T04:01:05Z",
+   "nazev": "RG v. Komise",
+   "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62026TO0159",
+   "heslo": "Nedodržení předběžného řízení vyneslo odmítnutí žaloby",
+   "shrnuti": "Tribunál rozhodoval o žalobě podané úřednicí proti Evropské komisi, kterou se domáhala zrušení rozhodnutí o umístění do úředního volna a invalidity, náhrady škody a nákladů řízení. Soud žalobu odmítl jako částečně nepřípustnou a částečně zjevně nepřípustnou, neboť žalobkyně řádně nedodržela předběžnou správní proceduru a lhůty podle služebního řádu a její návrhy trpěly nedostatkem přesnosti.",
+   "oblasti": [
+    "pracovni",
+    "civilni_proces"
+   ],
+   "procesni": true
   },
   {
    "id": "sdeu:62024CJ0553",
