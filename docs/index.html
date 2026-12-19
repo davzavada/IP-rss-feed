@@ -309,11 +309,14 @@
       </div>
       <div class="lh-pole">
         <!-- Den se píše (18. 12. 2026) nebo vybere v kalendáři prohlížeče:
-             ikonka otevře skryté pole type=date a to hodnotu přepíše sem. -->
+             nad ikonkou leží průhledné pole type=date, takže klepnutí na
+             telefonu otevře kalendář přímo (iOS na showPicker nereaguje);
+             vybraný den se přepíše sem. inputmode=decimal: číselná
+             klávesnice s čárkou nebo tečkou (numeric na iPhonu nemá ani jedno). -->
         <div class="lh-polozka">
           <label class="lh-stitek" for="lh-den">Den rozhodné skutečnosti</label>
           <div class="lh-den">
-            <input type="text" id="lh-den" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="d. m. rrrr">
+            <input type="text" id="lh-den" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="d. m. rrrr">
             <button type="button" class="lh-den-kalendar" id="lh-den-kalendar" title="Vybrat v kalendáři" aria-label="Vybrat v kalendáři"><svg class="nav-ico" aria-hidden="true"><use href="#icon-calendar"></use></svg></button>
             <input type="date" id="lh-den-vyber" tabindex="-1" aria-hidden="true">
           </div>
