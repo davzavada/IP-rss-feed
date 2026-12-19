@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-18T04:14:40+00:00",
+  "generated": "2026-12-19T04:10:55+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
       "zkratka": "ČAK",
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
-      "pocet": 18,
-      "stazeno": "2026-12-18T04:12:31+00:00",
+      "pocet": 19,
+      "stazeno": "2026-12-19T04:10:43+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -18,7 +18,7 @@
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
       "pocet": 4,
-      "stazeno": "2026-12-18T04:12:32+00:00",
+      "stazeno": "2026-12-19T04:10:44+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "3eca147729f90889"
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 5,
-      "stazeno": "2026-12-18T04:12:39+00:00",
+      "stazeno": "2026-12-19T04:10:47+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "66ae04668de16582"
+      "otisk": "1de5ed6a3b4920db"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,9 +40,9 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 0,
-      "stazeno": "2026-12-17T11:17:03+00:00",
+      "stazeno": "2026-12-19T04:10:48+00:00",
       "cesta": "ai",
-      "chyba": "HTTPSConnectionPool(host='www.alai.cz', port=443): Max retries exceeded with url: /index.php?up (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.alai.cz', port=443) at 0x7620d5133bc0>, 'Connection to www.alai.cz timed out. (connect timeout=60)'))",
+      "chyba": null,
       "otisk": "57b5ed01a3e1e8c5"
     },
     "UPV": {
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-18T04:13:40+00:00",
+      "stazeno": "2026-12-19T04:10:48+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -125,46 +125,6 @@
       ],
       "oblasti": [],
       "oblasti_klic": "516ac4f26f30"
-    },
-    {
-      "id": "a78bf6a336f262f521a2",
-      "poradatel": "CAK",
-      "datum": "2026-11-03",
-      "zacatek": "09:00",
-      "konec": "13:00",
-      "nazev": "Využití umělé inteligence v advokátní praxi, od základů až po takřka plnohodnotného právního asistenta",
-      "misto": "Praha, ONLINE SEMINÁŘ",
-      "forma": "online",
-      "lektori": [
-        "JUDr. Daniel Pospíšil, Ph.D."
-      ],
-      "cena": "650,- Kč včetně DPH",
-      "anotace": "Seminář představuje konkrétní způsoby, jak lze umělou inteligenci efektivně, bezpečně a v souladu s právními předpisy integrovat do každodenních pracovních procesů v advokátní praxi.",
-      "url": "https://www.cak.cz/akce/1172",
-      "oblasti": [
-        "it"
-      ],
-      "oblasti_klic": "255e475b25e8",
-      "detail_pokusy": 1
-    },
-    {
-      "id": "a5f115cdc51b009e2efa",
-      "poradatel": "EPRAVO",
-      "datum": "2026-11-03",
-      "zacatek": "09:30",
-      "konec": "14:30",
-      "nazev": "Vybrané otázky společného jmění manželů v aktuální rozhodovací praxi Nejvyššího soudu ČR a Ústavního soudu ČR",
-      "misto": "",
-      "forma": "",
-      "lektori": [],
-      "cena": "",
-      "anotace": "Vzdělávací akce pořádaná Jednotou českých právníků zaměřená na vybrané otázky společného jmění manželů.",
-      "url": "https://www.epravo.cz/top/aktualne/vybrane-otazky-spolecneho-jmeni-manzelu-v-aktualni-rozhodovaci-praxi-nejvyssiho-soudu-cr-a-ustavniho-soudu-cr-121773.html",
-      "oblasti": [
-        "rodina_dedictvi",
-        "ustavni"
-      ],
-      "oblasti_klic": "63041bad0cef"
     },
     {
       "id": "d999e57cb77f9ed40a01",
@@ -2428,6 +2388,27 @@
         "trestni"
       ],
       "oblasti_klic": "13e5d81590dc"
+    },
+    {
+      "id": "a3735598f0de15069be1",
+      "poradatel": "CAK",
+      "datum": "2027-03-04",
+      "zacatek": "09:00",
+      "konec": "13:00",
+      "nazev": "Využití umělé inteligence v advokátní praxi, od základů až po takřka plnohodnotného právního asistenta",
+      "misto": "Praha, ONLINE SEMINÁŘ",
+      "forma": "online",
+      "lektori": [
+        "JUDr. Daniel Pospíšil, Ph.D."
+      ],
+      "cena": "1.392,- Kč",
+      "anotace": "Seminář představuje konkrétní způsoby, jak efektivně, bezpečně a v souladu s předpisy integrovat umělou inteligenci do každodenní advokátní praxe. Zaměřuje se na práci s rozsáhlými právními texty, přípravu podání, analýzu judikatury a automatizaci procesů.",
+      "url": "https://www.cak.cz/akce/1501",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "it"
+      ],
+      "oblasti_klic": "ee5ef795be39"
     },
     {
       "id": "df6b9facd7e1c0a12636",
