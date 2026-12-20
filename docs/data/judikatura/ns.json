@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-19T04:01:05Z",
+ "generated": "2026-12-20T04:01:11Z",
  "soud": "ns",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "ns:DDAC7113A4F528FBC1258ED20052972F",
+   "spz": "24 Cdo 2591/2026",
+   "ecli": "ECLI:CZ:NS:2026:24.CDO.2591.2026.1",
+   "druh": "rozsudek",
+   "senat": 24,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-18",
+   "zverejneno": "2026-12-19",
+   "first_seen": "2026-12-09T11:40:31Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/DDAC7113A4F528FBC1258ED20052972F?openDocument",
+   "heslo": "Správce pozůstalosti musí poskytnout informace účastníku řízení",
+   "shrnuti": "Žalobce jako vnuk zůstavitelky se domáhal po správci pozůstalosti poskytnutí informací o stavu pozůstalosti a její správě. Nejvyšší soud řešil, zda má právo na informace osoba, jejíž dědické právo dosud nebylo vyřešeno, a uzavřel, že taková osoba je oprávněným beneficientem, pokud její účast v pozůstalostním řízení trvá.",
+   "oblasti": [
+    "zavazky",
+    "civilni_proces",
+    "rodina_dedictvi"
+   ],
+   "procesni": false
+  },
   {
    "id": "ns:F543C2B7A9EB3A6DC1258ED10052AE87",
    "spz": "20 Nd 595/2026",
@@ -14,6 +34,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/F543C2B7A9EB3A6DC1258ED10052AE87?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/F24720190148F389C1258ED200210B18/$file/20%20Nd%20595_2026.pdf?openElement",
    "heslo": "Určení místní příslušnosti soudu v exekučním řízení",
    "shrnuti": "Společnost Telpyn podala exekuční návrh proti povinnému u Okresního soudu v Mladé Boleslavi, který však vyslovil svou nepříslušnost a věc předložil Nejvyššímu soudu k určení příslušnosti. Nejvyšší soud řešil, který soud má věc projednat v situaci, kdy povinný nemá v ČR pobyt ani nebyl zjištěn jeho majetek. Rozhodl, že věc projedná a rozhodne Okresní soud v Mladé Boleslavi s ohledem na hospodárnost řízení a již provedené úkony.",
    "oblasti": [
@@ -32,6 +53,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/F15A8CF686BB3040C1258ED10052AE62?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/678F0DB4CDF65E08C1258ED2002146CD/$file/29%20Nd%20628_2026.pdf?openElement",
    "heslo": "Určení místní příslušnosti Nejvyšším soudem",
    "shrnuti": "V exekučním řízení navrhla Česká kancelář pojistitelů provedení exekuce na majetek povinného. Nejvyšší soud řešil otázku určení místně příslušného soudu podle § 11 odst. 3 o. s. ř. a rozhodl, že věc projedná Okresní soud Praha-západ.",
    "oblasti": [
@@ -50,6 +72,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/D33F39456ED8F381C1258ED10052AE79?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/EE6D6F3CC44166D4C1258ED20020FDC8/$file/20%20Cdo%202638_2026.pdf?openElement",
    "heslo": "Zastavení dovolacího řízení pro absenci zastoupení",
    "shrnuti": "V exekučním řízení se oprávněná Česká spořitelna a povinní soudili o pohledávku, přičemž povinný podal dovolání bez povinného právního zastoupení. Nejvyšší soud řešil otázku přípustnosti dovolání směřujícího proti usnesení o zastavení dovolacího řízení pro neodstranění nedostatku zastoupení. Dovolací soud dospěl k závěru, že dovolání není přípustné, neboť odvolací soud postupoval v souladu s ustálenou judikaturou a předpoklady pro zastavení řízení byly splněny.",
    "oblasti": [
@@ -68,6 +91,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/C8B00543BB9B0522C1258ED10052AE2E?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/24BA0E99417E187EC1258ED2002140C0/$file/27%20Nd%20551_2026.pdf?openElement",
    "heslo": "Místní příslušnost při dodání zboží v mezinárodním styku",
    "shrnuti": "Žalobkyně se žalobou domáhala zaplacení kupní ceny za zboží proti žalované a současně navrhla určení místně příslušného soudu podle § 11 odst. 3 o. s. ř. Nejvyšší soud řešil otázku, zda jsou splněny podmínky pro takové určení v situaci, kdy je mezinárodní i místní příslušnost dána přímo na základě evropského práva. Dospěl k závěru, že návrh zamítl, protože podmínky místní příslušnosti nechybí a lze je zjistit podle nařízení Brusel I bis.",
    "oblasti": [
@@ -88,6 +112,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/C32F9F0AAF8301E4C1258ED10052AE3B?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/63EE450BF9913857C1258ED20021272C/$file/24%20Nd%20522_2026.pdf?openElement",
    "heslo": "Legislativní opomenutí obce v zákoně o soudech nezakládá nepříslušnost",
    "shrnuti": "Dopravní podniku hl. m. Prahy vedl exekuční řízení proti povinnému, přičemž Okresní soud v Mladé Boleslavi se vyslovil místně nepříslušným kvůli absenci obce trvalého pobytu povinného v příloze zákona o soudech a soudcích. Nejvyšší soud řešil, zda takové legislativní opomenutí znamená nedostatek podmínek místní příslušnosti vyžadující její určení. Rozhodl, že věc projedná Okresní soud v Mladé Boleslavi, neboť územní příslušnost lze dovodit teleologickým a systematickým výkladem z historického vývoje obce.",
    "oblasti": [
@@ -106,6 +131,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/B40CB08660F8147CC1258ED10052AE23?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/B209A167C3C4DE55C1258ED200213A34/$file/27%20Cdo%201581_2026.pdf?openElement",
    "heslo": "Důvody neplatnosti usnesení valné hromady a výklad protestu",
    "shrnuti": "Navrhovatel se jako akcionář společnosti BIOPHARM, Výzkumný ústav biofarmacie a veterinárních léčiv domáhal vyslovení neplatnosti usnesení valné hromady. Nejvyšší soud řešil otázku včasného uplatnění důvodů neplatnosti v návrhu a určitosti protestu proti usnesení valné hromady. Dospěl k závěru, že k uplatnění důvodů neplatnosti postačuje řádné vylíčení skutkových okolností v návrhu a že protest nelze označit za neurčitý bez provedení řádného výkladu se zohledněním všech okolností.",
    "oblasti": [
@@ -125,6 +151,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/A77BCFC28399A9FBC1258ED10052AE75?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/1183106C2C376681C1258ED20020FA95/$file/20%20Cdo%202630_2026.pdf?openElement",
    "heslo": "Vady nalézacího řízení nezpůsobují nepřípustnost exekuce",
    "shrnuti": "Povinný se domáhal zastavení exekuce a částečného zastavení exekuce prodejem nemovitostí s odkazem na vady nalézacího řízení a údajnou nepřiměřenost způsobu exekuce. Nejvyšší soud dovolání povinného odmítl, neboť dovolatel řádně nevymezil přípustnost dovolání a vady předchozího řízení se do exekučního řízení nepřenášejí.",
    "oblasti": [
@@ -143,6 +170,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/A703D9508798B1A7C1258ED10052AE47?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/47DAD037FC5E033AC1258ED20021338A/$file/26%20Cdo%202563_2026.pdf?openElement",
    "heslo": "Náležitosti vymezení přípustnosti dovolání v bytovém spoluvlastnictví",
    "shrnuti": "Navrhovatelka se domáhala neplatnosti usnesení shromáždění vlastníků jednotek vůči Společenství vlastníků domu XY. Nejvyšší soud řešil otázku řádného vymezení přípustnosti dovolání podle § 237 o. s. ř. Dovolání odmítl, neboť navrhovatelka pouze citovala zákon, aniž vymezila konkrétní právní otázku a předpoklady přípustnosti.",
    "oblasti": [
@@ -162,6 +190,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/A50A1D457C19E521C1258ED10052AE54?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/032DD084FA2B0234C1258ED200210D12/$file/20%20Nd%20597_2026.pdf?openElement",
    "heslo": "Určení místní příslušnosti při absenci pobytu",
    "shrnuti": "Česká podnikatelská pojišťovna se žalobou domáhala po žalovaném zaplacení regresního nároku z pojištění odpovědnosti z provozu vozidla. Okresní soud Praha-západ vyslovil svou místní nepříslušnost a předložil věc Nejvyššímu soudu, protože žalovaný nemá na území České republiky hlášený pobyt. Nejvyšší soud rozhodl podle zásady hospodárnosti řízení, že věc projedná a rozhodne Okresní soud Praha-západ.",
    "oblasti": [
@@ -180,6 +209,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/8C1F624DC033E304C1258ED10052AE4A?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/67F647690137B3B0C1258ED200213580/$file/27%20Cdo%201360_2026.pdf?openElement",
    "heslo": "Účastníkem neplatnosti valné hromady není každý společník",
    "shrnuti": "Společník společnosti PLESOLAR se domáhal vstupu do řízení o vyslovení neplatnosti usnesení valné hromady jako účastník či vedlejší účastník, přičemž soudy nižších stupňů jeho účast odmítly. Nejvyšší soud řešil otázku přípustnosti vstupu jiné osoby než společnosti a navrhovatele do tohoto statusového nesporného řízení. Dovolání odmítl s tím, že účastníkem takového řízení může být vedle navrhovatele pouze dotčená společnost a vedlejší účastenství je v tomto nesporném řízení vyloučeno.",
    "oblasti": [
@@ -199,6 +229,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/8760A75092A9CC47C1258ED10052AE38?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/8C68F91424EDA641C1258ED2002144E7/$file/29%20Nd%20587_2026.pdf?openElement",
    "heslo": "Určení místní příslušnosti Nejvyšším soudem",
    "shrnuti": "Společnost Bohemia Faktoring se domáhala exekuce vůči povinnému, přičemž Okresní soud v Hodoníně se vyslovil pro svou místní nepříslušnost a věc předložil Nejvyššímu soudu. Nejvyšší soud řešil určení místně příslušného soudu podle ustanovení § 11 odst. 3 o. s. ř. Věc přikázal k projednání a rozhodnutí Okresnímu soudu v Hodoníně s ohledem na zásadu hospodárnosti řízení.",
    "oblasti": [
@@ -217,6 +248,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/7A4EDC18B021C112C1258ED10052AE84?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/AD02B99D625F0276C1258ED20020FFE0/$file/20%20Cdo%202650_2026.pdf?openElement",
    "heslo": "Dovolání proti zrušujícímu usnesení je nepřípustné",
    "shrnuti": "Povinný podal dovolání proti usnesení Krajského soudu v Praze, kterým bylo zrušeno rozhodnutí soudu prvního stupně v exekučním řízení vedeném Československou obchodní bankou. Nejvyšší soud dovolání odmítl pro nepřípustnost podle § 238 odst. 1 písm. k) o. s. ř., neboť směřuje proti rozhodnutí, jímž odvolací soud vrátil věc k dalšímu řízení. Oprávněná vystupovala jako exekuční věřitel.",
    "oblasti": [
@@ -235,6 +267,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/77510B5C2F931733C1258ED10052AE7E?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/0336AC574D48D703C1258ED20020F794/$file/20%20Cdo%201743_2026.pdf?openElement",
    "heslo": "Zastavení exekuce pro změnu poměrů způsobenou povinným",
    "shrnuti": "Oprávnění se domáhali v exekučním řízení splnění povinnosti spočívající v umožnění provedení prací a výkonu na pozemku povinných. Povinní navrhli zastavení exekuce s odkazem na to, že po vydání exekučního titulu postavili na svém pozemku zeď, která plnění brání. Nejvyšší soud řešil otázku přípustnosti dovolání proti usnesení o zamítnutí návrhu na zastavení exekuce, přičemž dospěl k závěru, že povinní nemohou těžit ze změny skutkových poměrů, kterou sami svévolně vyvolali po vydání exekučního titulu.",
    "oblasti": [
@@ -253,6 +286,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/727FF8D3D1D646B3C1258ED10052AE33?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/E912C20E8F0A7C6FC1258ED2002142F7/$file/29%20Nd%20584_2026.pdf?openElement",
    "heslo": "Určení místní příslušnosti exekučního soudu",
    "shrnuti": "Generali Česká pojišťovna podala exekuční návrh proti povinnému na základě rozsudku Okresního soudu v Mladé Boleslavi. Nejvyšší soud řešil určení místní příslušnosti soudu podle § 11 odst. 3 o. s. ř. v situaci, kdy chyběly jednoznačné podmínky místní příslušnosti. Rozhodl, že věc projedná a rozhodne Okresní soud v Mladé Boleslavi, který vydal exekuční titul.",
    "oblasti": [
@@ -271,6 +305,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/55247E03EC9D2981C1258ED10052AE4F?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/6E2560164B72B435C1258ED2002137C1/$file/27%20Cdo%201365_2026.pdf?openElement",
    "heslo": "Nezrušitelnost zápisu přeměny a přípustnost dovolání",
    "shrnuti": "Institut pro řešení úpadku se jako insolvenční správkyně domáhal po společnostech Raeder & Falge - Bahnbau a DJP Group nahrazení souhlasu s vydáním peněz z úschovy. Nejvyšší soud řešil přípustnost dovolání proti rozhodnutí o zaměření žaloby ve spojení s otázkou platnosti projektu přeměny a shledal dovolání nepřípustným, neboť závěry odvolacího soudu jsou v souladu s ustálenou judikaturou a napadené otázky buď nenapadají rozhodné závěry, nebo vycházejí z jiného než zjištěného skutkového stavu.",
    "oblasti": [
@@ -290,6 +325,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/463D0F3DC643F8A2C1258ED10052AE58?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/F8E6C6AD23411523C1258ED2002101F3/$file/20%20Cdo%202667_2026.pdf?openElement",
    "heslo": "Zastavení exekuce při složení zálohy",
    "shrnuti": "Oprávněná Belet a povinný se soudili o zastavení exekuce trvající téměř 19 let pro nemajetnost a bezvýslednost. Nejvyšší soud řešil, zda složení zálohy na další vedení exekuce brání zastavení a zda byla exekuce šikanózní, přičemž dospěl k závěru, že dovolání povinného není přípustné, neboť soudy postupovaly v souladu s ustálenou judikaturou a podmínky pro zastavení exekuce nebyly splněny.",
    "oblasti": [
@@ -308,6 +344,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/44317632B03CF661C1258ED10052AE2B?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/D8DA0D1699B7A65BC1258ED200213E55/$file/27%20Cdo%202255_2025.pdf?openElement",
    "heslo": "Vypořádací podíl v bytovém družstvu a tržní hodnota",
    "shrnuti": "Žalobkyně se domáhala po Stavebním bytovém družstvu POKROK zaplacení vypořádacího podílu po zániku svého členství v družstvu. Nejvyšší soud řešil otázku stanovení výše vypořádacího podílu a přípustnosti dovolání, přičemž potvrdil, že při výpočtu se vychází ze skutečné tržní hodnoty členského podílu a dovolání žalovaného odmítl jako nepřípustné.",
    "oblasti": [
@@ -327,6 +364,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-19T04:01:05Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/15EE547B35F1A4FAC1258ED10052AE5F?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/4B71F6FF2562C5B0C1258ED2002108D9/$file/20%20Cdo%202702_2026.pdf?openElement",
    "heslo": "Exekuční návrh vyžaduje předložení vykonatelného exekučního titulu",
    "shrnuti": "Oprávněný se domáhal nařízení exekuce proti České republice - Ministerstvu spravedlnosti na základě rozhodnutí, která však neobsahovala povinnost k zaplacení požadované částky. Nejvyšší soud řešil přípustnost dovolání a dospěl k závěru, že nepředložení řádného exekučního titulu je důvodem pro zamítnutí exekučního návrhu.",
    "oblasti": [
@@ -345,6 +383,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-04T01:12:31Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/143151C0FCB7B543C1258ED10052AE67?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/74422363B3EA6692C1258ED200210F34/$file/24%20Cdo%202842_2026.pdf?openElement",
    "heslo": "Rozsah omezení svéprávnosti a výběr opatrovníka",
    "shrnuti": "Posuzovaná podala dovolání proti rozsudku odvolacího soudu, kterým bylo potvrzeno omezení její svéprávnosti a jmenování opatrovníka. Nejvyšší soud řešil otázku určitosti vymezení rozsahu omezení v majetkové oblasti a postup při výběru opatrovníka. Dospěl k závěru, že rozsah omezení nelze vázat na proměnlivý příjem bez konkrétní částky a že soudy musí řádně prověřit možnost jmenování soukromého opatrovníka před ustanovením veřejného.",
    "oblasti": [
@@ -364,6 +403,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-12-02T21:42:19Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/A925AD179AED44EDC1258ED10052AE6D?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/DA26924C6AF0CE0FC1258ED2002119E3/$file/24%20Cdo%20985_2026.pdf?openElement",
    "heslo": "Dědická nezpůsobilost vyžaduje čin povahy trestného činu",
    "shrnuti": "Žalobce se soudil se žalovanou o určení, že není dědičkou ze závěti a že je závěť neplatná z důvodu její dědické nezpůsobilosti. Nejvyšší soud řešil, zda je pro posouzení dědické nezpůsobilosti nutné hodnotit materiální znak trestného činu. Rozhodl, že při zkoumání činu povahy úmyslného trestného činu je třeba vycházet z formálního pojetí a zohlednit zásadu subsidiarity trestní represe.",
    "oblasti": [
@@ -384,6 +424,7 @@
    "zverejneno": "2026-12-18",
    "first_seen": "2026-11-29T07:40:39Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/CEFC60CD235511ADC1258ED10052AE3F?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/69791B322449FA87C1258ED200212979/$file/26%20Cdo%202246_2026.pdf?openElement",
    "heslo": "Bezdůvodné obohacení z neplatné smlouvy",
    "shrnuti": "Stavební bytové družstvo Svatopluk se žalobou domáhalo po žalované zaplacení bezdůvodného obohacení za užívání bytových jednotek. Nejvyšší soud řešil otázku časové působnosti občanského zákoníku na nároky z bezdůvodného obohacení vyvolaného plněním na základě absolutně neplatné nájemní smlouvy uzavřené do 31. 12. 2013. Dovolací soud uzavřel, že na takové vztahy se aplikuje starý občanský zákoník z roku 1964.",
    "oblasti": [
@@ -4938,26 +4979,6 @@
     "zavazky",
     "spotrebitel",
     "civilni_proces"
-   ],
-   "procesni": false
-  },
-  {
-   "id": "ns:deska:24cdo2591/2026",
-   "spz": "24 Cdo 2591/2026",
-   "druh": "rozsudek",
-   "senat": 24,
-   "rejstrik": "Cdo",
-   "datum": "2026-11-30",
-   "zverejneno": "2026-11-30",
-   "first_seen": "2026-12-09T11:40:31Z",
-   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_24_Cdo_2591_2026.pdf",
-   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_24_Cdo_2591_2026.pdf",
-   "heslo": "Správce pozůstalosti musí poskytnout informace účastníku řízení",
-   "shrnuti": "Žalobce jako vnuk zůstavitelky se domáhal po správci pozůstalosti poskytnutí informací o stavu pozůstalosti a její správě. Nejvyšší soud řešil, zda má právo na informace osoba, jejíž dědické právo dosud nebylo vyřešeno, a uzavřel, že taková osoba je oprávněným beneficientem, pokud její účast v pozůstalostním řízení trvá.",
-   "oblasti": [
-    "zavazky",
-    "civilni_proces",
-    "rodina_dedictvi"
    ],
    "procesni": false
   },
