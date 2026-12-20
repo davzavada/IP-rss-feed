@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T04:10:55+00:00",
+  "generated": "2026-12-20T04:08:30+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
@@ -7,7 +7,7 @@
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
       "pocet": 19,
-      "stazeno": "2026-12-19T04:10:43+00:00",
+      "stazeno": "2026-12-20T04:08:25+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -18,7 +18,7 @@
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
       "pocet": 4,
-      "stazeno": "2026-12-19T04:10:44+00:00",
+      "stazeno": "2026-12-20T04:08:26+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "3eca147729f90889"
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 5,
-      "stazeno": "2026-12-19T04:10:47+00:00",
+      "stazeno": "2026-12-20T04:08:28+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "1de5ed6a3b4920db"
+      "otisk": "38b3a6d932791dad"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 0,
-      "stazeno": "2026-12-19T04:10:48+00:00",
+      "stazeno": "2026-12-20T04:08:30+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "57b5ed01a3e1e8c5"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-19T04:10:48+00:00",
+      "stazeno": "2026-12-20T04:08:30+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -102,115 +102,6 @@
       "detail_pokusy": 1,
       "oblasti": [],
       "oblasti_klic": "0081288c8db5"
-    },
-    {
-      "id": "d7e70b8c955d24aeda6b",
-      "poradatel": "PFUK",
-      "datum": "2026-11-02",
-      "zacatek": "",
-      "konec": "",
-      "nazev": "Noc fakulty 2026",
-      "misto": "Právnická fakulta Univerzity Karlovy, náměstí Curieových 7, Praha 1",
-      "forma": "prezencne",
-      "lektori": [
-        "Klára Tichá"
-      ],
-      "cena": "zdarma",
-      "anotace": "Největší studentský multižánrový festival v České republice proměňuje budovu Právnické fakulty UK v centrum vědění, kultury a zábavy. Nabízí odborný program plný přednášek a workshopů i kulturní a společenský program včetně koncertů a divadla.",
-      "url": "https://www.prf.cuni.cz/aktuality/noc-fakulty-2026",
-      "datum_do": "2026-11-04",
-      "detail_pokusy": 2,
-      "z_detailu": [
-        "misto"
-      ],
-      "oblasti": [],
-      "oblasti_klic": "516ac4f26f30"
-    },
-    {
-      "id": "d999e57cb77f9ed40a01",
-      "poradatel": "CAK",
-      "datum": "2026-11-04",
-      "zacatek": "09:00",
-      "konec": "11:00",
-      "nazev": "Advokátní úschovy po novele 2025: nové povinnosti, kontrolní mechanismy a bezpečný postup advokáta",
-      "misto": "Praha 1, Národní 10, palác Dunaj",
-      "forma": "prezencne",
-      "lektori": [
-        "JUDr. Monika Novotná",
-        "JUDr. Robert Němec, LL.M."
-      ],
-      "cena": "zdarma",
-      "anotace": "Seminář se zabývá dopady novely zákona o advokacii č. 73/2025 Sb. na advokátní úschovy, novými povinnostmi, kontrolními mechanismy a fungováním Garančního fondu ČAK. Cílem je poskytnout advokátům praktický návod pro bezpečné nastavení úschov v praxi.",
-      "url": "https://www.cak.cz/akce/1343",
-      "detail_pokusy": 2,
-      "oblasti": [
-        "zavazky",
-        "finance"
-      ],
-      "oblasti_klic": "7496062c580f"
-    },
-    {
-      "id": "4237a1f311147eeeba9f",
-      "poradatel": "CAK",
-      "datum": "2026-11-04",
-      "zacatek": "09:00",
-      "konec": "16:00",
-      "nazev": "Katastr nemovitostí: komplexní přehled pro advokátní praxi",
-      "misto": "Brno, ONLINE SEMINÁŘ",
-      "forma": "online",
-      "lektori": [
-        "JUDr. Daniela Šustrová, LL.M."
-      ],
-      "cena": "900,- Kč včetně DPH",
-      "anotace": "Online seminář poskytuje komplexní přehled o katastru nemovitostí pro advokátní praxi, včetně právního rámce, připravované novely, revizí, geometrických plánů a vkladového řízení.",
-      "url": "https://www.cak.cz/akce/1308",
-      "oblasti": [
-        "vecna_prava"
-      ],
-      "oblasti_klic": "aa9fab8c88fb",
-      "detail_pokusy": 1
-    },
-    {
-      "id": "83d0a1eef4d4f643a4b6",
-      "poradatel": "PFUK",
-      "datum": "2026-11-04",
-      "zacatek": "11:00",
-      "konec": "14:00",
-      "nazev": "Veletrh odborných praxí na Právnické fakultě UK",
-      "misto": "v bazénu",
-      "forma": "prezencne",
-      "lektori": [],
-      "cena": "zdarma",
-      "anotace": "Přijďte objevit možnosti odborné praxe na veletrh, kde se představí poskytovatelé z různých oblastí práva, ministerstev, soudů či neziskových organizací. Akce je určena studentům všech ročníků pro získání praktických zkušeností.",
-      "url": "https://www.prf.cuni.cz/aktuality/veletrh-odbornych-praxi-na-pravnicke-fakulte-uk",
-      "detail_pokusy": 2,
-      "z_detailu": [
-        "misto"
-      ],
-      "oblasti": [],
-      "oblasti_klic": "f1b0487ebe07"
-    },
-    {
-      "id": "0876313aa4dd8481e24f",
-      "poradatel": "CAK",
-      "datum": "2026-11-04",
-      "zacatek": "15:00",
-      "konec": "18:00",
-      "nazev": "Setkání advokátů nejen z Klatovska s diskusí nad problematikou advokacie a AML",
-      "misto": "Klatovy, Hotel ROZVOJ",
-      "forma": "prezencne",
-      "lektori": [
-        "Mgr. Illia Antonov",
-        "Mgr. Jaroslav Liška"
-      ],
-      "cena": "zdarma",
-      "anotace": "Setkání zaměřené na aktuální témata České advokátní komory, novinky z oblasti AML a vzdělávání. Účastníci se mohou podělit o své zkušenosti z praxe a diskutovat o změnách na poli AML.",
-      "url": "https://www.cak.cz/akce/1346",
-      "detail_pokusy": 2,
-      "oblasti": [
-        "finance"
-      ],
-      "oblasti_klic": "5da820844ae0"
     },
     {
       "id": "2a7910afd16d5370cccc",
