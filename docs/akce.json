@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T04:08:30+00:00",
+  "generated": "2026-12-21T04:05:28+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
@@ -7,7 +7,7 @@
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
       "pocet": 19,
-      "stazeno": "2026-12-20T04:08:25+00:00",
+      "stazeno": "2026-12-21T04:05:22+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -18,7 +18,7 @@
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
       "pocet": 4,
-      "stazeno": "2026-12-20T04:08:26+00:00",
+      "stazeno": "2026-12-21T04:05:23+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "3eca147729f90889"
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 5,
-      "stazeno": "2026-12-20T04:08:28+00:00",
+      "stazeno": "2026-12-21T04:05:26+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "38b3a6d932791dad"
+      "otisk": "a06612732582722a"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 0,
-      "stazeno": "2026-12-20T04:08:30+00:00",
+      "stazeno": "2026-12-21T04:05:27+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "57b5ed01a3e1e8c5"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-20T04:08:30+00:00",
+      "stazeno": "2026-12-21T04:05:28+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -102,67 +102,6 @@
       "detail_pokusy": 1,
       "oblasti": [],
       "oblasti_klic": "0081288c8db5"
-    },
-    {
-      "id": "2a7910afd16d5370cccc",
-      "poradatel": "PFUK",
-      "datum": "2026-11-05",
-      "zacatek": "",
-      "konec": "",
-      "nazev": "Jak (ne)používat AI ve studiu",
-      "misto": "",
-      "forma": "prezencne",
-      "lektori": [
-        "Michal Urban"
-      ],
-      "cena": "",
-      "anotace": "Setkání nabídne praktický pohled na využití AI při vyhledávání informací, práci s odbornými texty, přípravě na semináře a zkoušky nebo při psaní seminárních a kvalifikačních prací. Půjde o besedu vyučujícího s jedním až dvěma studujícími.",
-      "url": "https://www.prf.cuni.cz/aktuality/jak-nepouzivat-ai-ve-studiu",
-      "detail_pokusy": 2,
-      "oblasti": [],
-      "oblasti_klic": "169687125631"
-    },
-    {
-      "id": "112ae55fa8739d4fd099",
-      "poradatel": "CAK",
-      "datum": "2026-11-05",
-      "zacatek": "09:00",
-      "konec": "13:00",
-      "nazev": "Advokátní tarif a jiné způsoby odměňování - aplikace v advokátní praxi, judikatura, kárné řízení",
-      "misto": "Pardubice, Krajský úřad Pardubice",
-      "forma": "prezencne",
-      "lektori": [
-        "JUDr. Kateřina Koberová"
-      ],
-      "cena": "zdarma",
-      "anotace": "Seminář pro advokáty zaměřený na právní rámec odměňování, aplikaci novely advokátního tarifu, smlouvy o poskytování právních služeb, kárnou praxi a příslušnou judikaturu.",
-      "url": "https://www.cak.cz/akce/1342",
-      "detail_pokusy": 2,
-      "oblasti": [
-        "civilni_proces"
-      ],
-      "oblasti_klic": "c8a8e78ff7bc"
-    },
-    {
-      "id": "bec74046b63f7ec0a4b0",
-      "poradatel": "CAK",
-      "datum": "2026-11-05",
-      "zacatek": "09:00",
-      "konec": "16:00",
-      "nazev": "Jak se rozvodová novela projevila v praxi (téměř) rok po její účinnosti a dosavadní zkušenosti s aplikační praxí opatrovnických soudů",
-      "misto": "Praha 1, Národní 10, palác Dunaj",
-      "forma": "prezencne",
-      "lektori": [
-        "JUDr. Jaromír Jirsa"
-      ],
-      "cena": "1.100,- Kč včetně DPH",
-      "anotace": "Seminář se zabývá tím, jak se rozvodová novela projevila v praxi téměř rok po její účinnosti, a přináší dosavadní zkušenosti s aplikační praxí opatrovnických soudů včetně změn v řízení o rozvodu a péči o nezletilé.",
-      "url": "https://www.cak.cz/akce/1246",
-      "oblasti": [
-        "rodina_dedictvi"
-      ],
-      "oblasti_klic": "5a4ec849fef8",
-      "detail_pokusy": 1
     },
     {
       "id": "1d17c2f67e16cb8efb3e",
