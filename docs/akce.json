@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T04:05:28+00:00",
+  "generated": "2026-12-22T04:15:17+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
@@ -7,7 +7,7 @@
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
       "pocet": 19,
-      "stazeno": "2026-12-21T04:05:22+00:00",
+      "stazeno": "2026-12-22T04:15:10+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -18,7 +18,7 @@
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
       "pocet": 4,
-      "stazeno": "2026-12-21T04:05:23+00:00",
+      "stazeno": "2026-12-22T04:15:11+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "3eca147729f90889"
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 5,
-      "stazeno": "2026-12-21T04:05:26+00:00",
+      "stazeno": "2026-12-22T04:15:15+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "a06612732582722a"
+      "otisk": "76281a7abef4a764"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 0,
-      "stazeno": "2026-12-21T04:05:27+00:00",
+      "stazeno": "2026-12-22T04:15:15+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "57b5ed01a3e1e8c5"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-21T04:05:28+00:00",
+      "stazeno": "2026-12-22T04:15:16+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -102,31 +102,6 @@
       "detail_pokusy": 1,
       "oblasti": [],
       "oblasti_klic": "0081288c8db5"
-    },
-    {
-      "id": "1d17c2f67e16cb8efb3e",
-      "poradatel": "PFUK",
-      "datum": "2026-11-06",
-      "zacatek": "10:00",
-      "konec": "",
-      "nazev": "Kišiněvský proces a jeho možný dopad na migrační právo (Jens Vedsted-Hansen)",
-      "misto": "místnost č. 117, Právnická fakulta UK",
-      "forma": "prezencne",
-      "lektori": [
-        "Jens Vedsted-Hansen"
-      ],
-      "cena": "",
-      "anotace": "Přednáška představí Kišiněvskou deklaraci přijatou Radou Evropy a její možné dopady na ochranu migrantů, žadatelů o azyl a uprchlíků v Evropě. Zaměří se také na to, jak může tento vývoj ovlivnit podobu migračního a azylového práva.",
-      "url": "https://www.prf.cuni.cz/aktuality/kisinevsky-proces-a-jeho-mozny-dopad-na-migracni-pravo-jens-vedsted-hansen",
-      "detail_pokusy": 2,
-      "z_detailu": [
-        "misto"
-      ],
-      "oblasti": [
-        "socialni_cizinci",
-        "ustavni"
-      ],
-      "oblasti_klic": "381754d69775"
     },
     {
       "id": "07d098081d52fc885a7d",
@@ -1820,7 +1795,7 @@
       "datum": "2027-01-14",
       "zacatek": "09:00",
       "konec": "12:00",
-      "nazev": "EU regulace a retail (online - živé vysílání)",
+      "nazev": "EU regulace a retail",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1835,10 +1810,11 @@
         "misto"
       ],
       "oblasti": [
+        "it",
         "spotrebitel",
-        "it"
+        "spravni"
       ],
-      "oblasti_klic": "860deb36402e"
+      "oblasti_klic": "d3d7de3bec6d"
     },
     {
       "id": "729467a7770dcfa9d926",
@@ -1913,7 +1889,7 @@
       "datum": "2027-01-19",
       "zacatek": "10:00",
       "konec": "12:00",
-      "nazev": "AI Act v praxi: Jak zvládnout požadavky na AI gramotnost a transparentnost (online - živé vysílání)",
+      "nazev": "AI Act v praxi: Jak zvládnout požadavky na AI gramotnost a transparentnost",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1930,7 +1906,7 @@
       "oblasti": [
         "it"
       ],
-      "oblasti_klic": "30d6e3fb7234"
+      "oblasti_klic": "67310a8b6452"
     },
     {
       "id": "232ed304842da04f2808",
@@ -1938,7 +1914,7 @@
       "datum": "2027-01-19",
       "zacatek": "13:00",
       "konec": "14:30",
-      "nazev": "Územní plánování z pohledu investora po velké novele (online - živé vysílání)",
+      "nazev": "Územní plánování z pohledu investora po velké novele",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1952,9 +1928,10 @@
         "misto"
       ],
       "oblasti": [
-        "stavebni_zp"
+        "stavebni_zp",
+        "vecna_prava"
       ],
-      "oblasti_klic": "3a0dce64f7ca"
+      "oblasti_klic": "f661fccff7c3"
     },
     {
       "id": "1693abd49c1f3200ada6",
@@ -1962,7 +1939,7 @@
       "datum": "2027-01-20",
       "zacatek": "09:00",
       "konec": "11:00",
-      "nazev": "Problematické instituty ZZVZ (online - živé vysílání)",
+      "nazev": "Problematické instituty ZZVZ",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1978,7 +1955,7 @@
       "oblasti": [
         "verejne_zakazky"
       ],
-      "oblasti_klic": "d92f8967c3bf"
+      "oblasti_klic": "d4f8abee950a"
     },
     {
       "id": "93e3229345d38babc307",
@@ -2007,7 +1984,7 @@
       "datum": "2027-01-21",
       "zacatek": "10:00",
       "konec": "12:00",
-      "nazev": "PPP pro municipality aneb dotace nejsou jediná cesta, jak maximalizovat finanční páku investičních peněz obcí a krajů (online - živé vysílání)",
+      "nazev": "PPP pro municipality aneb dotace nejsou jediná cesta, jak maximalizovat finanční páku investičních peněz obcí a krajů",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2022,9 +1999,10 @@
         "misto"
       ],
       "oblasti": [
-        "verejne_zakazky"
+        "verejne_zakazky",
+        "spravni"
       ],
-      "oblasti_klic": "2a220d1ccba5"
+      "oblasti_klic": "e0c007acd396"
     },
     {
       "id": "33852083b2f841522057",
