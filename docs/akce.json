@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-22T04:15:17+00:00",
+  "generated": "2026-12-23T04:08:54+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
       "zkratka": "ČAK",
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
-      "pocet": 19,
-      "stazeno": "2026-12-22T04:15:10+00:00",
+      "pocet": 21,
+      "stazeno": "2026-12-23T04:08:38+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -18,7 +18,7 @@
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
       "pocet": 4,
-      "stazeno": "2026-12-22T04:15:11+00:00",
+      "stazeno": "2026-12-23T04:08:39+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "3eca147729f90889"
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 5,
-      "stazeno": "2026-12-22T04:15:15+00:00",
+      "stazeno": "2026-12-23T04:08:42+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "76281a7abef4a764"
+      "otisk": "db6ef1acfa2777b2"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 0,
-      "stazeno": "2026-12-22T04:15:15+00:00",
+      "stazeno": "2026-12-23T04:08:43+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "57b5ed01a3e1e8c5"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-22T04:15:16+00:00",
+      "stazeno": "2026-12-23T04:08:43+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -1725,6 +1725,28 @@
       "oblasti_klic": "e6097ac224ae"
     },
     {
+      "id": "3c3366f780cf3ab25367",
+      "poradatel": "CAK",
+      "datum": "2027-01-07",
+      "zacatek": "09:00",
+      "konec": "13:00",
+      "nazev": "Elektronická evidence tržeb 2.0",
+      "misto": "Brno, hybridní forma (prezenčně v Kleinově paláci / online v aplikaci Cisco Webex)",
+      "forma": "hybridne",
+      "lektori": [
+        "MVDr. Milan Vodička"
+      ],
+      "cena": "1.392,- Kč včetně DPH",
+      "anotace": "Seminář se poodbývá aktuálním stavem přípravy EET od r. 2027 a seznámí posluchače se základními principy evidence tržeb, legislativou a praktickým postupem.",
+      "url": "https://www.cak.cz/akce/1591",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "dane",
+        "spravni"
+      ],
+      "oblasti_klic": "ccc2f0a6af4f"
+    },
+    {
       "id": "e079764f36000608cbd3",
       "poradatel": "CAK",
       "datum": "2027-01-12",
@@ -1745,6 +1767,29 @@
         "ustavni"
       ],
       "oblasti_klic": "311f1068aaaa"
+    },
+    {
+      "id": "e4d01826a8c2e1e25a26",
+      "poradatel": "CAK",
+      "datum": "2027-01-12",
+      "zacatek": "09:00",
+      "konec": "16:45",
+      "nazev": "Střet insolvence a exekuce (pořádá Exekutorská komora ČR)",
+      "misto": "Brno, přednáškový sál Veřejného ochránce práv",
+      "forma": "prezencne",
+      "lektori": [
+        "Mgr. Rostislav Krhut",
+        "Mgr. Jaroslav Kocinec, LL.M."
+      ],
+      "cena": "",
+      "anotace": "Seminář se zabývá střetem insolvence a exekuce, časovou osou insolvence, účinky na jednotlivé způsoby exekuce, zánikem účinků, dražbami a přihlašováním pohledávek soudního exekutora.",
+      "url": "https://www.cak.cz/akce/1590",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "insolvence",
+        "civilni_proces"
+      ],
+      "oblasti_klic": "90adeb4a7627"
     },
     {
       "id": "6d2fc5962370a1710ae8",
@@ -1795,7 +1840,7 @@
       "datum": "2027-01-14",
       "zacatek": "09:00",
       "konec": "12:00",
-      "nazev": "EU regulace a retail",
+      "nazev": "EU regulace a retail (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1810,11 +1855,10 @@
         "misto"
       ],
       "oblasti": [
-        "it",
-        "spotrebitel",
-        "spravni"
+        "spravni",
+        "spotrebitel"
       ],
-      "oblasti_klic": "d3d7de3bec6d"
+      "oblasti_klic": "860deb36402e"
     },
     {
       "id": "729467a7770dcfa9d926",
@@ -1889,7 +1933,7 @@
       "datum": "2027-01-19",
       "zacatek": "10:00",
       "konec": "12:00",
-      "nazev": "AI Act v praxi: Jak zvládnout požadavky na AI gramotnost a transparentnost",
+      "nazev": "AI Act v praxi: Jak zvládnout požadavky na AI gramotnost a transparentnost (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1906,7 +1950,7 @@
       "oblasti": [
         "it"
       ],
-      "oblasti_klic": "67310a8b6452"
+      "oblasti_klic": "30d6e3fb7234"
     },
     {
       "id": "232ed304842da04f2808",
@@ -1914,7 +1958,7 @@
       "datum": "2027-01-19",
       "zacatek": "13:00",
       "konec": "14:30",
-      "nazev": "Územní plánování z pohledu investora po velké novele",
+      "nazev": "Územní plánování z pohledu investora po velké novele (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1928,10 +1972,9 @@
         "misto"
       ],
       "oblasti": [
-        "stavebni_zp",
-        "vecna_prava"
+        "stavebni_zp"
       ],
-      "oblasti_klic": "f661fccff7c3"
+      "oblasti_klic": "3a0dce64f7ca"
     },
     {
       "id": "1693abd49c1f3200ada6",
@@ -1939,7 +1982,7 @@
       "datum": "2027-01-20",
       "zacatek": "09:00",
       "konec": "11:00",
-      "nazev": "Problematické instituty ZZVZ",
+      "nazev": "Problematické instituty ZZVZ (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1955,7 +1998,7 @@
       "oblasti": [
         "verejne_zakazky"
       ],
-      "oblasti_klic": "d4f8abee950a"
+      "oblasti_klic": "d92f8967c3bf"
     },
     {
       "id": "93e3229345d38babc307",
@@ -1984,7 +2027,7 @@
       "datum": "2027-01-21",
       "zacatek": "10:00",
       "konec": "12:00",
-      "nazev": "PPP pro municipality aneb dotace nejsou jediná cesta, jak maximalizovat finanční páku investičních peněz obcí a krajů",
+      "nazev": "PPP pro municipality aneb dotace nejsou jediná cesta, jak maximalizovat finanční páku investičních peněz obcí a krajů (online - živé vysílání)",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2000,9 +2043,9 @@
       ],
       "oblasti": [
         "verejne_zakazky",
-        "spravni"
+        "zavazky"
       ],
-      "oblasti_klic": "e0c007acd396"
+      "oblasti_klic": "2a220d1ccba5"
     },
     {
       "id": "33852083b2f841522057",
