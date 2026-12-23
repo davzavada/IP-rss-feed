@@ -3297,6 +3297,33 @@ function lhPrekresli() {
   lhVykresliVysledek();
 }
 
+// Redline běží v rámu, takže jeho dialog (export do tabulky) ztmaví jen
+// plochu rámu. Rám o otevřeném dialogu dá vědět zprávou a Owl ztmaví
+// zbytek stránky stejným odstínem; klepnutí do ztmavené plochy nebo Esc
+// dialog zavře.
+function initRedlineRam() {
+  const okno = document.getElementById("redline-okno");
+  if (!okno) return;
+  const clona = document.createElement("div");
+  clona.className = "redline-clona";
+  clona.hidden = true;
+  document.body.appendChild(clona);
+  const zavri = () => {
+    if (okno.contentWindow) okno.contentWindow.postMessage({ typ: "redline-zavrit" }, location.origin);
+  };
+  clona.addEventListener("click", zavri);
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && !clona.hidden) zavri();
+  });
+  window.addEventListener("message", e => {
+    if (e.origin !== location.origin || e.source !== okno.contentWindow) return;
+    const zprava = e.data;
+    if (!zprava || zprava.typ !== "redline-dialog") return;
+    clona.hidden = !zprava.otevreno;
+    okno.classList.toggle("nad-clonou", Boolean(zprava.otevreno));
+  });
+}
+
 function initLhuty() {
   const stranka = document.getElementById("lhuty");
   if (!stranka || typeof Lhuty === "undefined") return;
@@ -3565,6 +3592,7 @@ function initApp() {
   initFiltrOblasti();
   initNastaveni();
   initLhuty();
+  initRedlineRam();
 
   // Vykreslíme až všechny feedy dorazí (stahují se paralelně, jsou ze
   // stejného původu). Jedno překreslení místo tří – stránka při načítání
