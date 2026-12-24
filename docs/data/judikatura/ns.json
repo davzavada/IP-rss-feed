@@ -1,8 +1,937 @@
 {
- "generated": "2026-12-23T04:00:48Z",
+ "generated": "2026-12-24T04:00:48Z",
  "soud": "ns",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "ns:F6734E6C5C3A0D9EC1258ED6005293D8",
+   "spz": "21 Cdo 2682/2026",
+   "ecli": "ECLI:CZ:NS:2026:21.CDO.2682.2026.1",
+   "druh": "usnesení",
+   "senat": 21,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-16",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/F6734E6C5C3A0D9EC1258ED6005293D8?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/C453E7234B583344C1258ED60052F3B6/$file/21%20Cdo%202682_2026.pdf?openElement",
+   "heslo": "Vymezení přípustnosti dovolání obecnou kritikou závěrů",
+   "shrnuti": "Statutární město Plzeň a povinný vedli exekuční řízení, v němž soudy zamítly žalobu na obnovu řízení a pro zmatečnost. Nejvyšší soud se zabýval přípustností dovolání povinného a dospěl k závěru, že dovolatel řádně nevymezil předpoklady přípustnosti podle ustanovení § 237 občanského soudního řádu. Dovolání proto podle § 243c odst. 1 občanského soudního řádu odmítl.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:ED24117D80EC8D13C1258ED600529379",
+   "spz": "11 Tdo 901/2026",
+   "ecli": "ECLI:CZ:NS:2026:11.TDO.901.2026.1",
+   "druh": "usnesení",
+   "senat": 11,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-03",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/ED24117D80EC8D13C1258ED600529379?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/38453460CD3A0213C1258ED60052CED9/$file/11%20Tdo%20901_2026.pdf?openElement",
+   "heslo": "Dovolání v trestním řízení a přezkum skutkových zjištění",
+   "shrnuti": "Obvinění podali dovolání proti odsuzujícímu rozsudku za drogovou trestnou činnost spáchanou v organizované zločinecké skupině, v němž namítali zejména vadné hodnocení důkazů, porušení práva na obhajobu a nepřiměřenost trestů. Nejvyšší soud dovolání odmítl, neboť uplatněné námitky buďto neodpovídaly zvoleným dovolacím důvodům, představovaly nepřípustnou recyklaci dříve uplatněných výhrad, nebo byly zjevně neopodstatněné.",
+   "oblasti": [
+    "trestni",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:EC88D6B7AFFDB2C8C1258ED6005293BC",
+   "spz": "21 Nd 557/2026",
+   "ecli": "ECLI:CZ:NS:2026:21.ND.557.2026.1",
+   "druh": "usnesení",
+   "senat": 21,
+   "rejstrik": "Nd",
+   "datum": "2026-11-12",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/EC88D6B7AFFDB2C8C1258ED6005293BC?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/8D900ED71C75B7D9C1258ED600530CDC/$file/21%20Nd%20557_2026.pdf?openElement",
+   "heslo": "Určení místní příslušnosti při absenci vymezení obvodu soudu",
+   "shrnuti": "Společnost Bohemia Faktoring podala návrh na nařízení exekuce proti povinné u Okresního soudu v Mladé Boleslavi. Soud vyslovil místní nepříslušnost, protože obec trvalého pobytu povinné nebyla uvedena v obvodu žádného soudu, a věc předložil Nejvyššímu soudu. Nejvyšší soud rozhodl, že věc projedná a rozhodne Okresní soud v Mladé Boleslavi.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:EC506D1D3C228CA1C1258ED6005293B5",
+   "spz": "8 Tdo 906/2026",
+   "ecli": "ECLI:CZ:NS:2026:8.TDO.906.2026.1",
+   "druh": "usnesení",
+   "senat": 8,
+   "rejstrik": "Tdo",
+   "datum": "2026-10-27",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/EC506D1D3C228CA1C1258ED6005293B5?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/EAEF6152933ADBF3C1258ED60053CD06/$file/8%20Tdo%20906_2026.pdf?openElement",
+   "heslo": "Výše náhrady duševních útrap při sexuálním zneužití dětí",
+   "shrnuti": "Mladistvá podala dovolání proti výroku o náhradě nemajetkové újmy v trestní věci týkající se provinění znásilnění a dalších trestných činů spáchaných na nezletilém bratrovi. Nejvyšší soud řešil otázku přiměřenosti náhrady nemajetkové újmy za duševní útrapy podle občanského zákoníku ve srovnání s judikaturou a dospěl k závěru, že odvolací soud dostatečně neodůvodnil přiznání částky přesahující dobrovolné plnění poskytnuté spoluobviněným.",
+   "oblasti": [
+    "skoda",
+    "civilni_proces",
+    "trestni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:E3E2E16E1BF2A7EBC1258ED6005292DE",
+   "spz": "8 Tdo 985/2026",
+   "ecli": "ECLI:CZ:NS:2026:8.TDO.985.2026.1",
+   "druh": "usnesení",
+   "senat": 8,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-11",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/E3E2E16E1BF2A7EBC1258ED6005292DE?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/E262217CCB731049C1258ED6005408A8/$file/8%20Tdo%20985_2026.pdf?openElement",
+   "heslo": "Dovolání proti odsouzení za krádež a poškození cizí věci",
+   "shrnuti": "Obviněný podal dovolání proti usnesení odvolacího soudu, kterým bylo zamítnuto jeho odvolání proti odsuzujícímu rozsudku za krádež a poškození cizí věci ve spolupachatelství. Nejvyšší soud řešil otázku posouzení důkazní situace a použití výpovědi nepřítomného spoluobviněného, přičemž dospěl k závěru, že dovolání je zjevně neopodstatněné, a proto je odmítl.",
+   "oblasti": [
+    "trestni",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:E32EF8366025CC42C1258ED600529333",
+   "spz": "4 Tdo 1064/2026",
+   "ecli": "ECLI:CZ:NS:2026:4.TDO.1064.2026.1",
+   "druh": "usnesení",
+   "senat": 4,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-25",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/E32EF8366025CC42C1258ED600529333?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/9CA6F8F019906A95C1258ED60053523C/$file/4%20Tdo%201064_2026.pdf?openElement",
+   "heslo": "Přípustnost dovolání a přezkum skutkových zjištění v trestním řízení",
+   "shrnuti": "Obviněný podal dovolání proti usnesení Městského soudu v Praze, kterým bylo zamítnuto jeho odvolání proti odsuzujícímu rozsudku za přečin ublížení na zdraví. Nejvyšší soud řešil, zda lze v dovolání úspěšně zpochybňovat skutková zjištění a hodnocení důkazů soudy nižších stupňů. Dovolání odmítl jako podané z jiného důvodu, neboť uplatněné námitky směřovaly výhradně proti skutkovému stavu a hodnocení důkazů, nikoliv proti hmotnému právu.",
+   "oblasti": [
+    "trestni",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:CDEB774475F57E1BC1258ED60052940F",
+   "spz": "22 Cdo 2678/2026",
+   "ecli": "ECLI:CZ:NS:2026:22.CDO.2678.2026.1",
+   "druh": "usnesení",
+   "senat": 22,
+   "rejstrik": "Cdo",
+   "datum": "2026-10-27",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/CDEB774475F57E1BC1258ED60052940F?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/BA2FE0986469DF6DC1258ED6005328BF/$file/22%20Cdo%202678_2026.pdf?openElement",
+   "heslo": "Vydání bytu vyžaduje prokázání vlastnického práva",
+   "shrnuti": "Žalobkyně se domáhala vydání bytu po žalovaných, přičemž soudy obou stupňů její žalobu zamítly a dovolání odmítly. Nejvyšší soud řešil otázku přípustnosti dovolání a posouzení aktivní věcné legitimace v reivindikačním sporu a uzavřel, že žalobkyně neprokázala své vlastnické právo k předmětnému bytu.",
+   "oblasti": [
+    "vecna_prava",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:BCA959167D57FAE6C1258ED60052939C",
+   "spz": "8 Tdo 953/2026",
+   "ecli": "ECLI:CZ:NS:2026:8.TDO.953.2026.1",
+   "druh": "usnesení",
+   "senat": 8,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-11",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/BCA959167D57FAE6C1258ED60052939C?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/1BDFF04E18BBCA86C1258ED60053EB74/$file/8%20Tdo%20953_2026.pdf?openElement",
+   "heslo": "Pokračování v trestném činu podvodu při obdobném způsobu provedení",
+   "shrnuti": "Obviněný se dovoláním domáhal rozdělení pokračujícího zločinu podvodu na samostatné skutky s tvrzením, že dílčí útoky neměly stejný nebo podobný způsob provedení. Nejvyšší soud konstatoval, že odlišnosti v realizaci jednotlivých útoků nevylučují závěr o pokračování v trestném činu, pokud jsou spojeny jednotným záměrem a rámcovou shodou modus operandi. Dovolání proto jako zjevně neopodstatněné odmítl.",
+   "oblasti": [
+    "trestni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:BC996BD669DA4B80C1258ED6005293A3",
+   "spz": "8 Tdo 870/2026",
+   "ecli": "ECLI:CZ:NS:2026:8.TDO.870.2026.1",
+   "druh": "usnesení",
+   "senat": 8,
+   "rejstrik": "Tdo",
+   "datum": "2026-10-27",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/BC996BD669DA4B80C1258ED6005293A3?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/7255D3ED2D16E657C1258ED60053A534/$file/8%20Tdo%20870_2026.pdf?openElement",
+   "heslo": "Způsobení těžké újmy útěkem před vydíráním",
+   "shrnuti": "Dva obvinění podali dovolání proti usnesení odvolacího soudu, kterým byla zamítnuta jejich odvolání proti rozsudku o vině zločinem vydírání a o trestech. Nejvyšší soud řešil otázku naplnění znaků spolupachatelství a přičitatelnosti těžké újmy na zdraví v důsledku skoku poškozeného z okna před útočníky. Dovolání shledal zjevně neopodstatněnými a odmítl je.",
+   "oblasti": [
+    "trestni",
+    "skoda"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:B8CBF3762F8E807EC1258ED6005293C1",
+   "spz": "24 Cdo 2693/2026 - II.",
+   "ecli": "ECLI:CZ:NS:2026:24.CDO.2693.2026.3",
+   "druh": "usnesení",
+   "senat": 24,
+   "rejstrik": "Cdo",
+   "datum": "2026-12-08",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/B8CBF3762F8E807EC1258ED6005293C1?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/03F1AF34198D0EF6C1258ED6005332CA/$file/24%20Cdo%202693_2026.pdf?openElement",
+   "heslo": "Oprava zjevné nesprávnosti v záhlaví rozhodnutí",
+   "shrnuti": "Žalobce P. B. se soudil se žalovanou L. B. o stanovení výživného. Nejvyšší soud vydal opravné usnesení, kterým podle § 164 a § 243b občanského soudního řádu opravil zjevnou nesprávnost v záhlaví svého dřívějšího usnesení týkající se jména žalobce.",
+   "oblasti": [
+    "civilni_proces",
+    "rodina_dedictvi"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:B8044ECC25118448C1258ED60052935D",
+   "spz": "4 Tdo 945/2026",
+   "ecli": "ECLI:CZ:NS:2026:4.TDO.945.2026.1",
+   "druh": "usnesení",
+   "senat": 4,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-11",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/B8044ECC25118448C1258ED60052935D?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/A32734FD971ADBCFC1258ED600536C0D/$file/4%20Tdo%20945_2026.pdf?openElement",
+   "heslo": "Dovolací přezkum týrání zvířat a krajní nouze",
+   "shrnuti": "Obviněný se domáhal zrušení odsuzujícího rozhodnutí za týrání zvířat s odkazem na krajní nouzi a nesprávné hodnocení důkazů. Nejvyšší soud konstatoval, že námitky směřující proti skutkovým zjištěním a hodnocení důkazů neodpovídají uplatněnému dovolacímu důvodu, a dovolání odmítl.",
+   "oblasti": [
+    "trestni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:B6E113E7A85648FBC1258ED6005293DD",
+   "spz": "21 Cdo 2251/2026",
+   "ecli": "ECLI:CZ:NS:2026:21.CDO.2251.2026.1",
+   "druh": "usnesení",
+   "senat": 21,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-11",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/B6E113E7A85648FBC1258ED6005293DD?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/33EA5C23262CAD54C1258ED60052EE9D/$file/21%20Cdo%202251_2026.pdf?openElement",
+   "heslo": "Pracovní úraz při psychickém poškození zdraví",
+   "shrnuti": "Žalobkyně se domáhala náhrady škody za pracovní úraz spočívající v psychickém poškození zdraví v důsledku jednání nadřízeného, který jí určil dobu čerpání dovolené. Nejvyšší soud řešil otázku, zda běžná pracovní komunikace a spor o režim nepřítomnosti mohou naplnit znaky pracovního úrazu ve smyslu § 271k zákoníku práce. Dovolací soud uzavřel, že rozhodující je objektivní povaha události a že běžný projev řízení práce bez mimořádných a extrémních prvků nenaplňuje znaky úrazového děje.",
+   "oblasti": [
+    "pracovni",
+    "skoda"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:B2BC79F339A647B1C1258ED600529323",
+   "spz": "8 Tdo 995/2026",
+   "ecli": "ECLI:CZ:NS:2026:8.TDO.995.2026.1",
+   "druh": "usnesení",
+   "senat": 8,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-11",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/B2BC79F339A647B1C1258ED600529323?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/8B7B520076DF20E9C1258ED600540E34/$file/8%20Tdo%20995_2026.pdf?openElement",
+   "heslo": "Kratkodobý pobyt v místě zákazu naplňuje maření úředního rozhodnutí",
+   "shrnuti": "Obviněný podal dovolání proti usnesení odvolacího soudu, kterým bylo potvrzeno jeho odsouzení za přečin maření výkonu úředního rozhodnutí a vykázání podle § 337 odst. 1 písm. c) tr. zákoníku. Nejvyšší soud řešil, zda krátkodobý pobyt na zakázaném území z důvodu vyřízení osobní záležitosti a za snížené příčetnosti vlivem alkoholu naplňuje znaky uvedeného trestného činu. Dovolací soud uzavřel, že i krátkodobý pobyt porušuje zákaz a obviněný si byl vědom protiprávnosti svého jednání, proto dovolání odmítl.",
+   "oblasti": [
+    "trestni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:B141BC656101FBBEC1258ED6005293E8",
+   "spz": "21 Cdo 2327/2026",
+   "ecli": "ECLI:CZ:NS:2026:21.CDO.2327.2026.1",
+   "druh": "usnesení",
+   "senat": 21,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-10",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/B141BC656101FBBEC1258ED6005293E8?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/CEBCCEF71B4132DDC1258ED60052F193/$file/21%20Cdo%202327_2026.pdf?openElement",
+   "heslo": "Přidělování práce při sporu o platnost výpovědi",
+   "shrnuti": "Žalobce se domáhal po Střední škole Brno, Charbulova zaplacení peněžitého nároku v souvislosti s neplatným rozvázáním pracovního poměru. Nejvyšší soud řešil otázku přípustnosti dovolání ohledně povinnosti zaměstnavatele přidělovat práci v průběhu sporu o neplatnost výpovědi a dospěl k závěru, že dovolání není přípustné, neboť tato otázka je v rozhodovací praxi již ustálena.",
+   "oblasti": [
+    "pracovni",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:AAE70C3A9CF6640AC1258ED6005292F4",
+   "spz": "8 Tdo 928/2026",
+   "ecli": "ECLI:CZ:NS:2026:8.TDO.928.2026.1",
+   "druh": "usnesení",
+   "senat": 8,
+   "rejstrik": "Tdo",
+   "datum": "2026-10-27",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/AAE70C3A9CF6640AC1258ED6005292F4?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/FCA6FF035D5CB642C1258ED60053DD36/$file/8%20Tdo%20928_2026.pdf?openElement",
+   "heslo": "Subsidiarita trestní represe u pohlavního zneužití",
+   "shrnuti": "Obviněný podal dovolání proti odsuzujícímu rozsudku za mravnostní trestné činy a týrání, v němž namítal porušení práva na spravedlivý proces, nesprávné hodnocení důkazů a absenci společenské škodlivosti. Nejvyšší soud shledal dovolání zjevně neopodstatněným, neboť soudy nižších stupňů řádně a vyčerpávajícím způsobem provedly dokazování a s obhajobou se vypořádaly. Věkový rozdíl a opakovanost jednání vylučují aplikaci zásady subsidiarity trestní represe.",
+   "oblasti": [
+    "trestni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:A09EE41EB0999B0BC1258ED600529362",
+   "spz": "4 Tdo 993/2026",
+   "ecli": "ECLI:CZ:NS:2026:4.TDO.993.2026.1",
+   "druh": "usnesení",
+   "senat": 4,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-11",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/A09EE41EB0999B0BC1258ED600529362?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/CDA7AFECFF64226BC1258ED600538CEB/$file/4%20Tdo%20993_2026.pdf?openElement",
+   "heslo": "Daňové penále a trestní postih",
+   "shrnuti": "Obviněný se soudil o vinu z přečinu zkrácení daně, poplatku a podobné povinné platby, kterého se dopustil uplatněním fiktivních daňových odpočtů. Nejvyšší soud řešil otázku naplnění zásady ne bis in idem při souběžném vedení daňového a trestního řízení a dospěl k závěru, že daňové penále a trestní sankce nevytvářejí nedovolený dvojí postih, pokud mezi řízeními existuje věcná a časová souvislost a dřívější sankce byla zohledněna v trestu.",
+   "oblasti": [
+    "trestni",
+    "dane"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:9CA08C8677D7DB69C1258ED60052934F",
+   "spz": "4 Tdo 965/2026",
+   "ecli": "ECLI:CZ:NS:2026:4.TDO.965.2026.1",
+   "druh": "usnesení",
+   "senat": 4,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-11",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/9CA08C8677D7DB69C1258ED60052934F?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/A86DB2E80A6A5110C1258ED600536F82/$file/4%20Tdo%20965_2026.pdf?openElement",
+   "heslo": "Posouzení úmyslu a nutné obrany při pokusu vraždy",
+   "shrnuti": "Obviněný podal dovolání proti usnesení odvolacího soudu, kterým bylo potvrzeno jeho odsouzení za pokus zvlášť závažného zločinu vraždy. Nejvyšší soud řešil otázku naplnění subjektivní stránky trestného činu a podmínek nutné obrany, přičemž dospěl k závěru, že dovolání je zjevně neopodstatněné a dovolací důvody nebyly naplněny. Dovolání proto podle § 265i odst. 1 písm. e) tr. ř. odmítl.",
+   "oblasti": [
+    "trestni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:9849236DB9965090C1258ED6005293E3",
+   "spz": "21 Cdo 1088/2026",
+   "ecli": "ECLI:CZ:NS:2026:21.CDO.1088.2026.1",
+   "druh": "usnesení",
+   "senat": 21,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-12",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/9849236DB9965090C1258ED6005293E3?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/25BDE5CEDDF8BE06C1258ED60052EBFC/$file/21%20Cdo%201088_2026.pdf?openElement",
+   "heslo": "Přenesení důkazního břemene u diskriminace při zaměstnávání",
+   "shrnuti": "Žalobce se domáhal přiměřeného zadostiučinění po žalované VIAGEM kvůli diskriminačnímu pracovnímu inzerátu. Nejvyšší soud dovolání žalobce odmítl s tím, že napadené rozhodnutí nezávisí na předestřených otázkách a žalobce nezpochybnil závěr o svém nepoctivém jednání.",
+   "oblasti": [
+    "pracovni",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:92785277FBBBADCEC1258ED6005292C7",
+   "spz": "8 Tdo 1020/2026",
+   "ecli": "ECLI:CZ:NS:2026:8.TDO.1020.2026.1",
+   "druh": "usnesení",
+   "senat": 8,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-24",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/92785277FBBBADCEC1258ED6005292C7?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/097A7D82D5F82CD7C1258ED600539C84/$file/8%20Tdo%201020_2026.pdf?openElement",
+   "heslo": "Znásilnění a zneužití bezbrannosti v dovolacím řízení",
+   "shrnuti": "Obviněný se dovoláním domáhal přezkoumání odsouzení za zločin znásilnění a zneužití bezbrannosti, přičemž namítal nesprávné hodnocení důkazů, věrohodnosti poškozené a biologických stop. Nejvyšší soud konstatoval, že námitky směřující proti skutkovým zjištěním a hodnocení důkazů nenaplňují uplatněný dovolací důvod, a proto dovolání odmítl.",
+   "oblasti": [
+    "trestni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:92033FEB5BC127E4C1258ED600529404",
+   "spz": "24 Cdo 2075/2026",
+   "ecli": "ECLI:CZ:NS:2026:24.CDO.2075.2026.1",
+   "druh": "usnesení",
+   "senat": 24,
+   "rejstrik": "Cdo",
+   "datum": "2026-10-27",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/92033FEB5BC127E4C1258ED600529404?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/F65515A18E530EB6C1258ED600533040/$file/24%20Cdo%202075_2026.pdf?openElement",
+   "heslo": "Předpoklady společné domácnosti pro dědění",
+   "shrnuti": "Žalobkyně se s žalovanými soudila o určení dědického práva ve třetí třídě zákonných dědiců. Nejvyšší soud řešil otázku přípustnosti dovolání a posouzení podmínek pro existenci společné domácnosti se zůstavitelem. Dovolání odmítl s tím, že dovolatelka uplatnila nepřípustné skutkové námitky a napadené rozhodnutí je v souladu s ustálenou judikaturou.",
+   "oblasti": [
+    "rodina_dedictvi",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:8C6F361479F87C57C1258ED6005293AD",
+   "spz": "8 Tdo 922/2026",
+   "ecli": "ECLI:CZ:NS:2026:8.TDO.922.2026.1",
+   "druh": "usnesení",
+   "senat": 8,
+   "rejstrik": "Tdo",
+   "datum": "2026-10-27",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/8C6F361479F87C57C1258ED6005293AD?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/20351E7CF2715629C1258ED60053D42F/$file/8%20Tdo%20922_2026.pdf?openElement",
+   "heslo": "Zavinění u zpronevěry a podvodu při nesplnění závazků",
+   "shrnuti": "Obviněný podal dovolání proti usnesení Městského soudu v Praze, kterým bylo zamítnuto jeho odvolání proti odsuzujícímu rozsudku za přečiny zpronevěry a podvodu. Nejvyšší soud řešil otázku naplnění subjektivní stránky těchto trestných činů v situaci, kdy obviněný namítal absenci úmyslu a zhoršení své finanční situace. Dovolání odmítl jako zjevně neopodstatněné, neboť soudy nižších stupňů řádně zjistily a odůvodnily, že obviněný jednal přinejmenším v nepřímém úmyslu.",
+   "oblasti": [
+    "trestni",
+    "zavazky"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:89BA2B02599EBEC5C1258ED600529349",
+   "spz": "8 Tdo 1045/2026",
+   "ecli": "ECLI:CZ:NS:2026:8.TDO.1045.2026.1",
+   "druh": "usnesení",
+   "senat": 8,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-24",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/89BA2B02599EBEC5C1258ED600529349?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/C01A425E9BB13111C1258ED60053A1C6/$file/8%20Tdo%201045_2026.pdf?openElement",
+   "heslo": "Nepřípustnost dovolání po prohlášení viny",
+   "shrnuti": "Obviněný podal dovolání proti rozsudku odvolacího soudu, kterým byl uznán vinným a odsouzen za více trestných činů včetně zločinu loupeže. Nejvyšší soud řešil přípustnost dovolání s ohledem na dřívější prohlášení viny obviněného a uplatněné dovolací důvody. Dovolání odmítnul jako nepřípustné a podané z jiného než zákonného důvodu.",
+   "oblasti": [
+    "trestni",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:88110C9F0F59B714C1258ED6005293EB",
+   "spz": "22 Cdo 2394/2026",
+   "ecli": "ECLI:CZ:NS:2026:22.CDO.2394.2026.1",
+   "druh": "usnesení",
+   "senat": 22,
+   "rejstrik": "Cdo",
+   "datum": "2026-10-27",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/88110C9F0F59B714C1258ED6005293EB?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/9F136A153E683DD2C1258ED6005325D4/$file/22%20Cdo%202394_2026.pdf?openElement",
+   "heslo": "Dovolání vyžaduje řádné vymezení přípustnosti a otázky",
+   "shrnuti": "Žalovaná podala dovolání proti rozsudku Městského soudu v Praze týkajícímu se vypořádání společného jmění manželů. Nejvyšší soud řešil, zda dovolání splňuje zákonné náležitosti ohledně vymezení předpokladů jeho přípustnosti. Dovolání odmítl pro vady, protože dovolatelka řádně nevymezila zobecnitelnou právní otázku ani konkrétní předpoklady přípustnosti podle občanského soudního řádu.",
+   "oblasti": [
+    "civilni_proces",
+    "rodina_dedictvi"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:859A27830A4F521FC1258ED6005292BC",
+   "spz": "11 Tdo 1043/2026",
+   "ecli": "ECLI:CZ:NS:2026:11.TDO.1043.2026.1",
+   "druh": "usnesení",
+   "senat": 11,
+   "rejstrik": "Tdo",
+   "datum": "2026-12-01",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/859A27830A4F521FC1258ED6005292BC?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/604E141FDE830CA9C1258ED60052AC22/$file/11%20Tdo%201043_2026.pdf?openElement",
+   "heslo": "Souběh loupeže a nebezpečného vyhrožování",
+   "shrnuti": "Obviněný podal dovolání proti rozhodnutí odvolacího soudu, kterým bylo potvrzeno jeho odsouzení za zločin loupeže a přečin nebezpečného vyhrožování spáchané ve spolupachatelství. Nejvyšší soud řešil otázku naplnění znaků těchto trestných činů a přípustnosti jejich souběhu. Dovolání shledal zjevně neopodstatněným a odmítl jej.",
+   "oblasti": [
+    "trestni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:7C7963C6DC43879BC1258ED60052931F",
+   "spz": "11 Tvo 23/2026",
+   "ecli": "ECLI:CZ:NS:2026:11.TVO.23.2026.1",
+   "druh": "usnesení",
+   "senat": 11,
+   "rejstrik": "Tvo",
+   "datum": "2026-10-14",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/7C7963C6DC43879BC1258ED60052931F?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/F8B1FE0DE8FB2E61C1258ED60052E95A/$file/11%20Tvo%2023_2026.pdf?openElement",
+   "heslo": "Útěková vazba cizince po nepravomocném odsouzení",
+   "shrnuti": "Odsouzený cizí státní příslušník podal stížnost proti usnesení o vzetí do vazby z důvodu obavy z útěku dle § 67 písm. a) tr. ř., které bylo vydáno v průběhu odvolacího řízení po jeho nepravomocném odsouzení k nepodmíněnému trestu odnětí svobody. Nejvyšší soud řešil, zda byly dány zákonné podmínky pro útěkovou vazbu, zejména s ohledem na hrozbu vysokého trestu a plánované vycestování do zahraničí, a dospěl k závěru, že stížnost není důvodná, neboť obava z útěku byla odůvodněná a intenzivní.",
+   "oblasti": [
+    "trestni",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:77B30B333443235BC1258ED6005292EE",
+   "spz": "4 Tdo 1023/2026",
+   "ecli": "ECLI:CZ:NS:2026:4.TDO.1023.2026.1",
+   "druh": "usnesení",
+   "senat": 4,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-25",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/77B30B333443235BC1258ED6005292EE?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/BC9AC6FF7E672794C1258ED600533FBA/$file/4%20Tdo%201023_2026.pdf?openElement",
+   "heslo": "Opomenutí důkazu znaleckým posudkem v dopravní nehodě",
+   "shrnuti": "Obviněný se soudil v trestní věci kvůli ublížení na zdraví z nedbalosti při dopravní nehodě, přičemž v dovolání namítal opomenutí důkazu znaleckým posudkem předloženým v odvolacím řízení. Nejvyšší soud řešil, zda odvolací soud neprovedením tohoto důkazu porušil právo obhajoby, a dospěl k závěru, že dovolání je zjevně neopodstatněné, protože soudy se skutkovým stavem a dřívějšími posudky zabývaly dostatečně.",
+   "oblasti": [
+    "trestni",
+    "skoda"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:744DA1B5ADF2B6EAC1258ED60052936B",
+   "spz": "8 Tdo 973/2026",
+   "ecli": "ECLI:CZ:NS:2026:8.TDO.973.2026.1",
+   "druh": "usnesení",
+   "senat": 8,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-11",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/744DA1B5ADF2B6EAC1258ED60052936B?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/3F3DECD1CF4386D0C1258ED60053FC6D/$file/8%20Tdo%20973_2026.pdf?openElement",
+   "heslo": "Obstoupení poškozeného jako pohrůžka násilí",
+   "shrnuti": "Obviněný P. K. podal dovolání proti usnesení Krajského soudu v Brně, kterým bylo zamítnuto jeho odvolání proti odsuzujícímu rozsudku za zločin loupeže a další trestné činy. Nejvyšší soud řešil, zda obstoupení poškozeného skupinou pachatelů v nočních hodinách naplňuje znaky pohrůžky bezprostředního násilí ve smyslu § 173 odst. 1 tr. zákoníku, a dospěl k závěru, že takové jednání ve spojení s dalšími okolnostmi představuje konkludentní pohrůžku násilím.",
+   "oblasti": [
+    "trestni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:70D4AB5329182301C1258ED600529391",
+   "spz": "4 Tdo 925/2026",
+   "ecli": "ECLI:CZ:NS:2026:4.TDO.925.2026.1",
+   "druh": "usnesení",
+   "senat": 4,
+   "rejstrik": "Tdo",
+   "datum": "2026-10-20",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/70D4AB5329182301C1258ED600529391?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/2FA817731506DDCDC1258ED60053574C/$file/4%20Tdo%20925_2026.pdf?openElement",
+   "heslo": "Porušení povinnosti pod vlivem alkoholu",
+   "shrnuti": "Policista podal dovolání proti odsuzujícímu usnesení pro přečin porušení povinnosti příslušníka bezpečnostního sboru, kterého se dopustil tím, že během služební pohotovosti požil alkohol a následně naboural služební vozidlo. Nejvyšší soud řešil otázku naplnění znaků skutkové podstaty včetně zavinění a příčinné souvislosti a dovolání odmítl jako zjevně neopodstatněné.",
+   "oblasti": [
+    "trestni",
+    "pracovni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:5FA65FBF5C0F6E70C1258ED600529400",
+   "spz": "22 Cdo 2103/2026",
+   "ecli": "ECLI:CZ:NS:2026:22.CDO.2103.2026.1",
+   "druh": "usnesení",
+   "senat": 22,
+   "rejstrik": "Cdo",
+   "datum": "2026-10-27",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/5FA65FBF5C0F6E70C1258ED600529400?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/17999AEA997B0750C1258ED600530EDC/$file/22%20Cdo%202103_2026.pdf?openElement",
+   "heslo": "Zrušení spoluvlastnictví a disparita podílů",
+   "shrnuti": "Žalobkyně se domáhala zrušení a vypořádání podílu k bytové jednotce proti žalovanému. Nejvyšší soud řešil otázku posouzení dobrých mravů a disparity vypořádacích podílů a dospěl k závěru, že samotná skutečnost, že jeden ze spoluvlastníků vynaložil na společnou věc více finančních prostředků, neodůvodňuje odchýlení se od rovného rozdělení výtěžku zpeněžení, neboť tyto nároky lze vypořádat prostřednictvím vzájemných nároků.",
+   "oblasti": [
+    "vecna_prava",
+    "zavazky",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:540061E228A32E0EC1258ED60052938A",
+   "spz": "11 Tdo 830/2026",
+   "ecli": "ECLI:CZ:NS:2026:11.TDO.830.2026.1",
+   "druh": "usnesení",
+   "senat": 11,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-03",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/540061E228A32E0EC1258ED60052938A?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/7621013F08AE2B2FC1258ED60052BA5A/$file/11%20Tdo%20830_2026.pdf?openElement",
+   "heslo": "Souhlas s přečtením úředního záznamu obhájcem",
+   "shrnuti": "Obviněný se dovoláním domáhal zrušení odsuzujícího rozhodnutí pro krádež s poukazem na nesprávné hodnocení důkazů a absenci osobního souhlasu se čtením úředního záznamu o podaném vysvětlení. Nejvyšší soud konstatoval, že souhlas učiněný přítomným obhájcem je platným projevem vůle obviněného, a dovolání odmítl jako zjevně neopodstatněné.",
+   "oblasti": [
+    "trestni",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:50B33F6A3BDAADB4C1258ED600529373",
+   "spz": "4 Tdo 976/2026",
+   "ecli": "ECLI:CZ:NS:2026:4.TDO.976.2026.1",
+   "druh": "usnesení",
+   "senat": 4,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-11",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/50B33F6A3BDAADB4C1258ED600529373?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/420D45750F40969EC1258ED6005388A1/$file/4%20Tdo%20976_2026.pdf?openElement",
+   "heslo": "Neoprávněný zásah do bytu a subsidiarita trestní represe",
+   "shrnuti": "Obvinění podali dovolání proti rozhodnutí o odsouzení za přečin neoprávněného zásahu do práva k domu, bytu nebo k nebytovému prostoru, kterého se dopustili dlouhodobým užíváním cizí nemovitosti bez právního důvodu. Nejvyšší soud řešil, zda lze v takovém případě aplikovat zásadu subsidiarity trestní represe a vyčkat na výsledek civilního řízení. Dovolání odmítl s tím, že trestní odpovědnost je na místě a probíhající civilní spory jí nebrání.",
+   "oblasti": [
+    "trestni",
+    "vecna_prava",
+    "zavazky"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:44EC08E4D24E39C6C1258ED600529307",
+   "spz": "8 Tdo 936/2026",
+   "ecli": "ECLI:CZ:NS:2026:8.TDO.936.2026.1",
+   "druh": "usnesení",
+   "senat": 8,
+   "rejstrik": "Tdo",
+   "datum": "2026-10-27",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/44EC08E4D24E39C6C1258ED600529307?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/3309673C5B897B62C1258ED60053E51A/$file/8%20Tdo%20936_2026.pdf?openElement",
+   "heslo": "Pohlavní zneužití a hodnocení věrohodnosti důkazů",
+   "shrnuti": "Mladistvý se soudil o dovolání proti odsuzujícímu rozsudku za provinění pohlavního zneužití, přičemž namítal nesprávné hodnocení důkazů, porušení zásady in dubio pro reo a nevěrohodnost poškozené. Nejvyšší soud řešil otázku, zda lze vinu opřít o výpověď jediného svědka a zda byly naplněny podmínky pro dovolací přezkum. Dovolání odmítl jako zjevně neopodstatněné, neboť soudy nižších stupňů provedené důkazy řádně vyhodnotily a s obhajobou se vypořádaly.",
+   "oblasti": [
+    "trestni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:322F1545BEF5D707C1258ED6005292CF",
+   "spz": "11 Tdo 836/2026",
+   "ecli": "ECLI:CZ:NS:2026:11.TDO.836.2026.1",
+   "druh": "usnesení",
+   "senat": 11,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-03",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/322F1545BEF5D707C1258ED6005292CF?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/D35366844D3E82F5C1258ED60052C1DA/$file/11%20Tdo%20836_2026.pdf?openElement",
+   "heslo": "Neužití moderace trestu nezakládá porušení zákazu reformationis in peius",
+   "shrnuti": "Obvinění D. M. a R. K. podali dovolání proti rozsudku Vrchního soudu v Praze, kterým jim byly uloženy tresty odnětí svobody za zvlášť závažný zločin nedovolené výroby a jiného nakládání s omamnými a psychotropními látkami a s jedy. Nejvyšší soud řešil otázku, zda nepoužití moderačního ustanovení o mimořádném snížení trestu při aplikaci příznivější právní úpravy v odvolacím řízení porušuje zákaz změny k horšímu. Dospěl k závěru, že dovolání obou obviněných neodpovídají uplatněným dovolacím důvodům, a proto je podle § 265i odst. 1 písm. b) tr. ř. odmítl.",
+   "oblasti": [
+    "trestni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:31EA534E336C4F51C1258ED600529409",
+   "spz": "22 Cdo 846/2026",
+   "ecli": "ECLI:CZ:NS:2026:22.CDO.846.2026.1",
+   "druh": "usnesení",
+   "senat": 22,
+   "rejstrik": "Cdo",
+   "datum": "2026-10-27",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/31EA534E336C4F51C1258ED600529409?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/647E3E795D3169AEC1258ED600532BD6/$file/22%20Cdo%20846_2026.pdf?openElement",
+   "heslo": "Přípustnost dovolání založená na otázce hmotného nebo procesního práva",
+   "shrnuti": "Žalovaná se dovoláním domáhala změny rozhodnutí o vypořádání společného jmění manželů a zrušení spoluvlastnictví. Nejvyšší soud řešil otázku přípustnosti dovolání ve vztahu k uplatnění nových skutečností v odvolacím řízení, posouzení disparity podílů a závazků ze smlouvy o dílo. Dovolání odmítl pro nepřípustnost, neboť uplatněné otázky bud' vycházely z jiného než zjištěného skutkového stavu, nebo nebyly splněny předpoklady podle § 237 o. s. ř.",
+   "oblasti": [
+    "civilni_proces",
+    "rodina_dedictvi",
+    "vecna_prava"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:2D4C1501F636A68CC1258ED6005293FB",
+   "spz": "22 Cdo 2189/2026",
+   "ecli": "ECLI:CZ:NS:2026:22.CDO.2189.2026.1",
+   "druh": "usnesení",
+   "senat": 22,
+   "rejstrik": "Cdo",
+   "datum": "2026-10-26",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/2D4C1501F636A68CC1258ED6005293FB?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/F0B7B7C502A9E51BC1258ED600531209/$file/22%20Cdo%202189_2026.pdf?openElement",
+   "heslo": "Vypořádání společného jmění manželů po uplynutí tříleté lhůty",
+   "shrnuti": "Žalobkyně a žalovaný se vedli spor o vypořádání společného jmění manželů. Nejvyšší soud řešil přípustnost dovolání týkajícího se posouzení příjmů z nájmu, vnosů a dodržení lhůty pro uplatnění nároků a dovolání odmítl, neboť předpoklady přípustnosti nebyly řádně vymezeny a uplatněné nároky byly vzneseny po uplynutí tříleté prekluzivní lhůty.",
+   "oblasti": [
+    "rodina_dedictvi",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:2D1A46EB27A4546CC1258ED60052933B",
+   "spz": "4 Tdo 1049/2026",
+   "ecli": "ECLI:CZ:NS:2026:4.TDO.1049.2026.1",
+   "druh": "usnesení",
+   "senat": 4,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-25",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/2D1A46EB27A4546CC1258ED60052933B?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/0B0B9D62FC163B1BC1258ED6005343FF/$file/4%20Tdo%201049_2026.pdf?openElement",
+   "heslo": "Porušení důležité povinnosti při dohledu nad dětmi",
+   "shrnuti": "Obviněná K. P. se s obviněným J. H. soudila kvůli odsouzení za přečin těžkého ublížení na zdraví z nedbalosti, kterého se měli dopustit nedostatečným dohledem nad nezletilými dětmi. Nejvyšší soud řešil otázku naplnění znaků porušení důležité povinnosti a příčinné souvislosti u vychovatelky, která se krátkodobě vzdálila od dětí. Dovolání odmítl jako zjevně neopodstatněné s tím, že obviněná porušila povinnost zajistit odpovídající podmínky dohledu nad rizikovou skupinou dětí.",
+   "oblasti": [
+    "trestni",
+    "pracovni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:20BAFB6C6ACE9016C1258ED60052930D",
+   "spz": "4 Tdo 975/2026",
+   "ecli": "ECLI:CZ:NS:2026:4.TDO.975.2026.1",
+   "druh": "usnesení",
+   "senat": 4,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-11",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/20BAFB6C6ACE9016C1258ED60052930D?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/47A76C372F5296F5C1258ED600537997/$file/4%20Tdo%20975_2026.pdf?openElement",
+   "heslo": "Zánik trestnosti pokusu a dobrovolné upuštění",
+   "shrnuti": "Obviněný se dovoláním domáhal zproštění viny za pokus znásilnění a namítal nesprávné hodnocení důkazů, neprovedení některých důkazů a zánik trestnosti pokusu. Nejvyšší soud řešil otázku, zda šlo o dobrovolné upuštění od trestného činu a zda byly naplněny dovolací důvody. Dovolání odmítnul s tím, že k přerušení útoku nedošlo dobrovolně, ale v důsledku aktivního odporu poškozené.",
+   "oblasti": [
+    "trestni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:1AE8ED75726EE1F9C1258ED6005293F5",
+   "spz": "21 Cdo 2749/2026",
+   "ecli": "ECLI:CZ:NS:2026:21.CDO.2749.2026.1",
+   "druh": "usnesení",
+   "senat": 21,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-12",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/1AE8ED75726EE1F9C1258ED6005293F5?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/C62EE5E1AC179776C1258ED60052F62E/$file/21%20Cdo%202749_2026.pdf?openElement",
+   "heslo": "Přípustnost dovolání a hodnocení důkazů",
+   "shrnuti": "Žalobkyně se domáhala zaplacení finančních prostředků v souvislosti se zrušením pracovního poměru ve zkušební době proti žalované MAJER – ŘEZNICTVÍ A UZENÁŘSTVÍ. Nejvyšší soud řešil přípustnost dovolání z hlediska namítaného nesprávného hodnocení důkazů a porušení práva na spravedlivý proces. Dovolání odmítl, neboť skutková zjištění a hodnocení důkazů soudů nižších stupňů nevykazují extrémní rozpor a nemohou založit přípustnost dovolání.",
+   "oblasti": [
+    "pracovni",
+    "civilni_proces"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:19AB783C1F6B45AAC1258ED60052932B",
+   "spz": "8 Tdo 891/2026",
+   "ecli": "ECLI:CZ:NS:2026:8.TDO.891.2026.1",
+   "druh": "usnesení",
+   "senat": 8,
+   "rejstrik": "Tdo",
+   "datum": "2026-10-27",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/19AB783C1F6B45AAC1258ED60052932B?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/6BEC52AEEE582861C1258ED60053B455/$file/8%20Tdo%20891_2026.pdf?openElement",
+   "heslo": "Dřívější zdravotní stav a příčinná souvislost",
+   "shrnuti": "Obviněný podal dovolání proti usnesení Městského soudu v Praze, kterým bylo zamítnuto jeho odvolání proti odsuzujícímu rozsudku za přečin ublížení na zdraví. Nejvyšší soud řešil otázku naplnění příčinné souvislosti mezi úderem obviněného a zdravotními potížemi poškozené s ohledem na její starou anamnézu. Dospěl k závěru, že dřívější zdravotní předpoklady nevylučují příčinnou souvislost, pokud k újmě došlo v důsledku nového útoku.",
+   "oblasti": [
+    "trestni",
+    "skoda"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:143FCC073C578D61C1258ED6005293F0",
+   "spz": "27 Cdo 1636/2026",
+   "ecli": "ECLI:CZ:NS:2026:27.CDO.1636.2026.1",
+   "druh": "usnesení",
+   "senat": 27,
+   "rejstrik": "Cdo",
+   "datum": "2026-12-17",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/143FCC073C578D61C1258ED6005293F0?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/7FE4B74B2F378D66C1258ED60053349C/$file/27%20Cdo%201636_2026.pdf?openElement",
+   "heslo": "Hodnocení důkazů a vyvrácení písemného potvrzení o předání peněz",
+   "shrnuti": "Společnost Technostar Plus se s žalovaným soudila o zaplacení peněžních prostředků. Nejvyšší soud řešil otázku přípustnosti dovolání ve vztahu k hodnocení důkazů a zpochybnění písemného potvrzení o převzetí peněz. Dovolání odmítl jako nepřípustné, neboť soudy při hodnocení důkazů postupovaly v souladu s ustálenou judikaturou a zjištěný skutkový stav nelze v dovolacím řízení revidovat.",
+   "oblasti": [
+    "civilni_proces",
+    "zavazky"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:12A8C697C73F7E3AC1258ED6005292B1",
+   "spz": "8 Tdo 968/2026",
+   "ecli": "ECLI:CZ:NS:2026:8.TDO.968.2026.1",
+   "druh": "usnesení",
+   "senat": 8,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-24",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/12A8C697C73F7E3AC1258ED6005292B1?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/E911E6F023C24732C1258ED60053F2C8/$file/8%20Tdo%20968_2026.pdf?openElement",
+   "heslo": "Týrání osoby ve společném obydlí a trvalost deliktu",
+   "shrnuti": "Obviněný podal dovolání proti odsuzujícímu usnesení odvolacího soudu ve věci zločinu týrání osoby žijící ve společném obydlí, kterého se měl dopouštět na své bývalé družce. Nejvyšší soud řešil otázku, zda lze mnohaleté soužití s výraznou časovou prodlevou v páchání fyzických útoků posoudit jako jeden souvislý trvající trestný čin. Dospěl k závěru, že soudy nižších stupňů nedostatečně objasnily soustavnost a kontinuitu jednání v období, kdy fyzické násilí ustalo, a proto napadená rozhodnutí zrušil.",
+   "oblasti": [
+    "trestni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:05EAADAC959D7A44C1258ED6005292FE",
+   "spz": "8 Tdo 903/2026",
+   "ecli": "ECLI:CZ:NS:2026:8.TDO.903.2026.1",
+   "druh": "usnesení",
+   "senat": 8,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-11",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/05EAADAC959D7A44C1258ED6005292FE?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/BE4F6429763265DDC1258ED60053BCAF/$file/8%20Tdo%20903_2026.pdf?openElement",
+   "heslo": "Zavinění u obecného ohrožení vyžaduje prokázání srozumění",
+   "shrnuti": "Obviněný podal dovolání proti rozsudku odvolacího soudu, kterým byl uznán vinným zločinem obecného ohrožení a těžkého ublížení na zdraví spáchaným v nepřímém úmyslu v souvislosti s prováděním bouracích prací. Nejvyšší soud řešil otázku, zda skutková zjištění dostatečně odůvodňují naplnění subjektivní stránky úmyslného trestného činu, a dospěl k závěru, že odvolací soud pochybil, pokud existenci nepřímého úmyslu dovodil pouze z vědomostního porušení povinností bez prokázání volní složky a srozumění s následkem.",
+   "oblasti": [
+    "trestni",
+    "skoda"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:040B78C9BD413FBEC1258ED6005292E6",
+   "spz": "4 Tdo 1001/2026",
+   "ecli": "ECLI:CZ:NS:2026:4.TDO.1001.2026.1",
+   "druh": "usnesení",
+   "senat": 4,
+   "rejstrik": "Tdo",
+   "datum": "2026-11-25",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/040B78C9BD413FBEC1258ED6005292E6?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/02648271707FCB9BC1258ED6005336F9/$file/4%20Tdo%201001_2026.pdf?openElement",
+   "heslo": "Dovolací přezkum skutkových zjištění a ublížení na zdraví",
+   "shrnuti": "Obviněný podal dovolání proti usnesení odvolacího soudu, kterým byl uznán vinným přečinem porušování domovní svobody a ublížení na zdraví. Nejvyšší soud řešil, zda byly naplněny znaky skutkových podstat těchto trestných činů a zda soudy správně hodnotily důkazy. Dovolání odmítl jako zjevné neopodstatněné, protože námitky směřovaly primárně do skutkových zjištění a soudy své závěry řádně odůvodnily.",
+   "oblasti": [
+    "trestni"
+   ],
+   "procesni": true
+  },
+  {
+   "id": "ns:BF01E22D8B0B6257C1258ED6005293CE",
+   "spz": "21 Cdo 2953/2025",
+   "ecli": "ECLI:CZ:NS:2026:21.CDO.2953.2025.1",
+   "druh": "rozsudek",
+   "senat": 21,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-27",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-13T13:35:23Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/BF01E22D8B0B6257C1258ED6005293CE?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/E5A95A964E18EA38C1258ED60052F9EB/$file/21%20Cdo%202953_2025.pdf?openElement",
+   "heslo": "Zdravotní nezpůsobilost k práci a vymezení výpovědi",
+   "shrnuti": "Žalobce se domáhal určení neplatnosti výpovědi z pracovního poměru dané žalovaným Hlavním městem Praha z důvodu dlouhodobé zdravotní nezpůsobilosti. Soud řešil otázku určitosti vymezení výpovědního důvodu a náležitostí znaleckého posuzování zdravotního stavu. Dovolací soud dospěl k závěru, že výpovědní důvod byl vymezen dostatečně, avšak znalecký posudek neposkytuje pro závěr o nezpůsobilosti řádnou oporu.",
+   "oblasti": [
+    "pracovni",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:F6C80C95FD8AB174C1258ED6005293C4",
+   "spz": "22 Cdo 2244/2026",
+   "ecli": "ECLI:CZ:NS:2026:22.CDO.2244.2026.1",
+   "druh": "rozsudek",
+   "senat": 22,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-23",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-10T14:34:45Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/F6C80C95FD8AB174C1258ED6005293C4?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/E55708828BFF7A47C1258ED6005315A1/$file/22%20Cdo%202244_2026.pdf?openElement",
+   "heslo": "Přikázání věci menšinovému spoluvlastníku vyžaduje závažné důvody",
+   "shrnuti": "Žalobce se domáhal zrušení a vypořádání podílového spoluvlastnictví k nemovitostem proti žalované. Nejvyšší soud řešil otázku, zda lze předmětné nemovitosti přikázat menšinovému spoluvlastníku s podílem 1/12 oproti většinovému spoluvlastníku s podílem 11/12 na základě historické vazby a nestandardního převodu. Dospěl k závěru, že takový postup vyžaduje závažné a velmi přesvědčivé důvody, které v daném případě dány nebyly.",
+   "oblasti": [
+    "vecna_prava",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:52459192B78EAF32C1258ED6005293C9",
+   "spz": "22 Cdo 2247/2025",
+   "ecli": "ECLI:CZ:NS:2026:22.CDO.2247.2025.1",
+   "druh": "rozsudek",
+   "senat": 22,
+   "rejstrik": "Cdo",
+   "datum": "2026-11-23",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-12-10T14:34:45Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/52459192B78EAF32C1258ED6005293C9?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/DF6C724DD61BFB9DC1258ED600531DE8/$file/22%20Cdo%202247_2025.pdf?openElement",
+   "heslo": "Výmaz služebnosti z katastru založený na neúčinné dohodě",
+   "shrnuti": "Žalobci se domáhali určení promlčení služebnosti, případně jejího zrušení, vůči žalované. Nejvyšší soud řešil otázku, zda výmaz služebnosti z katastru nemovitostí na základě dohody, jejíž účinnost je sporná, bez dalšího prokazuje neexistenci práva. Dospěl k závěru, že domněnka neexistence práva zapsaná v katastru je vyvratitelná, a soud se proto musí zabývat platností a účinností takové dohody.",
+   "oblasti": [
+    "vecna_prava",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:9B0D09A06C4ACE57C1258ED600529346",
+   "spz": "4 Tz 27/2026",
+   "ecli": "ECLI:CZ:NS:2026:4.TZ.27.2026.1",
+   "druh": "rozsudek",
+   "senat": 4,
+   "rejstrik": "Tz",
+   "datum": "2026-11-11",
+   "zverejneno": "2026-12-23",
+   "first_seen": "2026-11-12T07:22:57Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/9B0D09A06C4ACE57C1258ED600529346?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/CDB9F41A313284D1C1258ED6005396A3/$file/4%20Tz%2027_2026.pdf?openElement",
+   "heslo": "Kombinace trestů v trestním příkazu",
+   "shrnuti": "Ministr spravedlnosti podal stížnost pro porušení zákona ve prospěch obviněného proti pravomocnému trestnímu příkazu Obvodního soudu pro Prahu 8, kterým mu byl vedle podmíněného trestu odnětí svobody uložen i peněžitý trest. Nejvyšší soud řešil otázku, zda taková kombinace trestů v trestním příkazu nepřekračuje zákonný limit stanovený v § 314e odst. 5 trestního řádu. Dospěl k závěru, že součet trestu odnětí svobody a počtu denních sazeb peněžitého trestu nesmí přesáhnout jeden rok, a proto byl napadeným rozhodnutím porušen zákon v neprospěch obviněného.",
+   "oblasti": [
+    "trestni",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
   {
    "id": "ns:deska:3tz25/2026",
    "spz": "3 Tz 25/2026",
@@ -73,6 +1002,7 @@
    "zverejneno": "2026-12-22",
    "first_seen": "2026-12-23T04:00:48Z",
    "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/F8CA89CC4AF8F611C1258ED50052C144?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/18FBA3591F49CD0FC1258ED600210D5C/$file/20%20Cdo%201840_2026.pdf?openElement",
    "heslo": "Zahájení exekuce staví promlčení bez ohledu na exekutorovu chybu",
    "shrnuti": "V exekuční věci oprávněné CDV-2, LTD. proti povinnému D. K. řešil Nejvyšší soud otázku promlčení úroků, které soudní exekutor opomenul uvést ve vyrozumění o zahájení exekuce, a následků chybného oznámení o ukončení exekuce. Dovolací soud uzavřel, že podáním exekučního návrhu se promlčecí doba staví a nesprávný postup či nečinnost exekutora nejdou k tíži oprávněného, takže k promlčení nedošlo. Oznámení o skončení exekuce má navíc jen deklaratorní povahu, a pokud exekuce neskončila, exekuce pokračuje bez ohledu na takové omylné oznámení.",
    "oblasti": [
@@ -2182,6 +3112,26 @@
     "zavazky",
     "vecna_prava",
     "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:deska:29icdo104/2024",
+   "spz": "29 ICdo 104/2024",
+   "druh": "rozsudek",
+   "senat": 29,
+   "rejstrik": "ICdo",
+   "datum": "2026-12-15",
+   "zverejneno": "2026-12-15",
+   "first_seen": "2026-12-24T04:00:48Z",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_ICdo_104_2024.pdf",
+   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_ICdo_104_2024.pdf",
+   "heslo": "Trvání zástavního práva po zrušení zajištění",
+   "shrnuti": "Finanční úřad vedl spory s insolvenčním správcem dlužníka Tabák Plus o určení pořadí pohledávek a jejich zajištění zástavním právem k movitým věcem na základě zajišťovacích příkazů. Nejvyšší soud řešil, zda pozdější zrušení zajišťovacích příkazů pro nezákonnost a dřívější neexistence pravomocně stanovené daně v době zahájení insolvenčního řízení mají vliv na trvání daňového zástavního práva a uspokojení ze zajištění. Soud dospěl k závěru, že pokud k právní moci dodatečných platebních výměrů došlo v době platnosti zajišťovacích příkazů, zástavní právo nadále trvalo podle daňového řádu a pozdější zrušení zajišťovacích příkazů na tom nic nemění.",
+   "oblasti": [
+    "insolvence",
+    "dane",
+    "zavazky"
    ],
    "procesni": false
   },
@@ -4940,25 +5890,6 @@
    "procesni": false
   },
   {
-   "id": "ns:deska:21cdo2953/2025",
-   "spz": "21 Cdo 2953/2025",
-   "druh": "rozsudek",
-   "senat": 21,
-   "rejstrik": "Cdo",
-   "datum": "2026-12-04",
-   "zverejneno": "2026-12-04",
-   "first_seen": "2026-12-13T13:35:23Z",
-   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_21_Cdo_2953_2025.pdf",
-   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_21_Cdo_2953_2025.pdf",
-   "heslo": "Zdravotní nezpůsobilost k práci a vymezení výpovědi",
-   "shrnuti": "Žalobce se domáhal určení neplatnosti výpovědi z pracovního poměru dané žalovaným Hlavním městem Praha z důvodu dlouhodobé zdravotní nezpůsobilosti. Soud řešil otázku určitosti vymezení výpovědního důvodu a náležitostí znaleckého posuzování zdravotního stavu. Dovolací soud dospěl k závěru, že výpovědní důvod byl vymezen dostatečně, avšak znalecký posudek neposkytuje pro závěr o nezpůsobilosti řádnou oporu.",
-   "oblasti": [
-    "pracovni",
-    "civilni_proces"
-   ],
-   "procesni": false
-  },
-  {
    "id": "ns:F2D4171BA3F2F8C8C1258EC30052D747",
    "spz": "28 Cdo 2320/2026 - II.",
    "ecli": "ECLI:CZ:NS:2026:28.CDO.2320.2026.3",
@@ -5637,25 +6568,6 @@
    "procesni": false
   },
   {
-   "id": "ns:deska:22cdo2244/2026",
-   "spz": "22 Cdo 2244/2026",
-   "druh": "rozsudek",
-   "senat": 22,
-   "rejstrik": "Cdo",
-   "datum": "2026-12-02",
-   "zverejneno": "2026-12-02",
-   "first_seen": "2026-12-10T14:34:45Z",
-   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_22_Cdo_2244_2026.pdf",
-   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_22_Cdo_2244_2026.pdf",
-   "heslo": "Přikázání věci menšinovému spoluvlastníku vyžaduje závažné důvody",
-   "shrnuti": "Žalobce se domáhal zrušení a vypořádání podílového spoluvlastnictví k nemovitostem proti žalované. Nejvyšší soud řešil otázku, zda lze předmětné nemovitosti přikázat menšinovému spoluvlastníku s podílem 1/12 oproti většinovému spoluvlastníku s podílem 11/12 na základě historické vazby a nestandardního převodu. Dospěl k závěru, že takový postup vyžaduje závažné a velmi přesvědčivé důvody, které v daném případě dány nebyly.",
-   "oblasti": [
-    "vecna_prava",
-    "civilni_proces"
-   ],
-   "procesni": false
-  },
-  {
    "id": "ns:F1CBF605BED84915C1258EC10052BF8E",
    "spz": "3 Tdo 806/2026",
    "ecli": "ECLI:CZ:NS:2026:3.TDO.806.2026.1",
@@ -5832,25 +6744,6 @@
    "shrnuti": "Insolvenční správce zhotovitele a objednatel se soudili o zaplacení pohledávek ze smlouvy o dílo. Nejvyšší soud řešil otázku správnosti výkladu právního jednání a zániku smlouvy o dílo odstoupením pro prodlení. Dospěl k závěru, že odvolací soud pochybil při zjišťování skutečné vůle stran a výkladu dopisu, neboť nedostatečně zohlednil všechny okolnosti a pravidla výkladu právních jednání.",
    "oblasti": [
     "zavazky",
-    "civilni_proces"
-   ],
-   "procesni": false
-  },
-  {
-   "id": "ns:deska:22cdo2247/2025",
-   "spz": "22 Cdo 2247/2025",
-   "druh": "rozsudek",
-   "senat": 22,
-   "rejstrik": "Cdo",
-   "datum": "2026-12-01",
-   "zverejneno": "2026-12-01",
-   "first_seen": "2026-12-10T14:34:45Z",
-   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_22_Cdo_2247_2025.pdf",
-   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_22_Cdo_2247_2025.pdf",
-   "heslo": "Výmaz služebnosti z katastru založený na neúčinné dohodě",
-   "shrnuti": "Žalobci se domáhali určení promlčení služebnosti, případně jejího zrušení, vůči žalované. Nejvyšší soud řešil otázku, zda výmaz služebnosti z katastru nemovitostí na základě dohody, jejíž účinnost je sporná, bez dalšího prokazuje neexistenci práva. Dospěl k závěru, že domněnka neexistence práva zapsaná v katastru je vyvratitelná, a soud se proto musí zabývat platností a účinností takové dohody.",
-   "oblasti": [
-    "vecna_prava",
     "civilni_proces"
    ],
    "procesni": false
@@ -11118,25 +12011,6 @@
    "oblasti": [
     "zavazky",
     "vecna_prava"
-   ],
-   "procesni": false
-  },
-  {
-   "id": "ns:deska:4tz27/2026",
-   "spz": "4 Tz 27/2026",
-   "druh": "rozsudek",
-   "senat": 4,
-   "rejstrik": "Tz",
-   "datum": "2026-11-11",
-   "zverejneno": "2026-11-11",
-   "first_seen": "2026-11-12T07:22:57Z",
-   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_trestni/Vyhlas._zneni_rozsudku_4_Tz_27_2026.pdf",
-   "pdf": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_trestni/Vyhlas._zneni_rozsudku_4_Tz_27_2026.pdf",
-   "heslo": "Kombinace trestů v trestním příkazu",
-   "shrnuti": "Ministr spravedlnosti podal stížnost pro porušení zákona ve prospěch obviněného proti pravomocnému trestnímu příkazu Obvodního soudu pro Prahu 8, kterým mu byl vedle podmíněného trestu odnětí svobody uložen i peněžitý trest. Nejvyšší soud řešil otázku, zda taková kombinace trestů v trestním příkazu nepřekračuje zákonný limit stanovený v § 314e odst. 5 trestního řádu. Dospěl k závěru, že součet trestu odnětí svobody a počtu denních sazeb peněžitého trestu nesmí přesáhnout jeden rok, a proto byl napadeným rozhodnutím porušen zákon v neprospěch obviněného.",
-   "oblasti": [
-    "trestni",
-    "civilni_proces"
    ],
    "procesni": false
   },
