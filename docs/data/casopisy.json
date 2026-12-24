@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T04:08:32Z",
+ "generated": "2026-12-24T04:12:51Z",
  "okno_od": "2026-11-01",
  "casopisy": [
   {
@@ -112,6 +112,28 @@
   }
  ],
  "polozky": [
+  {
+   "id": "ELJ-10.1111/eulj.70034",
+   "casopis": "elj",
+   "nazev": "Towards a Security‐Oriented EU Energy Law: Strategic Autonomy in a Geopolitical Energy Order",
+   "url": "https://doi.org/10.1111/eulj.70034",
+   "autori": "Onur Cagdas Artantas",
+   "heslo": "Energetická bezpečnost EU",
+   "shrnuti": "Článek zkoumá vývoj práva energetické bezpečnosti Evropské unie v kontextu geopolitických změn. Zaměřuje se na strategickou autonomii EU v novém uspořádání energetického trhu. Autor analyzuje dopady těchto trendů na budoucí směřování evropské energetické legislativy.",
+   "datum": "2026-12-22",
+   "first_seen": "2026-12-24T04:12:38Z"
+  },
+  {
+   "id": "JWIP-10.1111/jwip.70049",
+   "casopis": "jwip",
+   "nazev": "Notice‐and‐takedown in the age of algorithmic recommendation: Platform copyright liability in China and the United States",
+   "url": "https://doi.org/10.1111/jwip.70049",
+   "autori": "Shuhuan Zhou, Xianghan Tong, Qingqing Lin, Qingyi He",
+   "heslo": "Odpovědnost platforem",
+   "shrnuti": "Článek se zabývá odpovědností internetových platforem za autorská práva v kontextu algoritmických doporučení. Srovnává fungování mechanismů „notice-and-takedown“ a související právní úpravu v Číně a ve Spojených státech.",
+   "datum": "2026-12-22",
+   "first_seen": "2026-12-24T04:12:38Z"
+  },
   {
    "id": "GRUR Int-10.1093/grurint/ikag118",
    "casopis": "grur-int",
@@ -287,16 +309,6 @@
    "popis": "The Unified Patent Court – Three Years, Four Trajectories\nAutor: Peter Georg Picht\nGRUR International"
   },
   {
-   "id": "IIC-10.1007/s40319-026-01804-8",
-   "casopis": "iic",
-   "nazev": "“Jimai 22” – Decision of the Supreme People’s Court of China 3 April 2026 – Case No. (2026) Zui Gao Fa Zhi Min Zhong No. 51",
-   "url": "https://doi.org/10.1007/s40319-026-01804-8",
-   "heslo": "Ochrana odrůd",
-   "shrnuti": "Nejvyšší lidový soud Číny rozhodl ve věci porušení práv k chráněné rostlinné odrůdě. Zabýval se otázkou, zda prodej neoprávněně vyprodukovaných osiv po skončení doby platnosti ochranné známky představuje porušení práv. Soud dospěl k závěru, že takové jednání je pokračováním protiprávního stavu a tvoří porušení odrůdových práv, přičemž při stanovisu náhrady škody je nutné zohlednit i zisky z prodeje a účelně vynaložené náklady na právní zastoupení a dokazování.",
-   "datum": "2026-12-09",
-   "first_seen": "2026-12-10T14:24:56Z"
-  },
-  {
    "id": "IIC-10.1007/s40319-026-01795-6",
    "casopis": "iic",
    "nazev": "Can We Depart from the “Significant Departure” Criterion? Revisiting the Inherent Distinctiveness of Non-traditional Trade Marks",
@@ -308,14 +320,24 @@
    "first_seen": "2026-12-09T11:13:28Z"
   },
   {
-   "id": "IIC-10.1007/s40319-026-01806-6",
    "casopis": "iic",
-   "nazev": "“Metall auf Metall VI” – Decision of the Federal Court of Justice (Bundesgerichtshof) 3 September 2026 – Case No. I ZR 74/22",
-   "url": "https://doi.org/10.1007/s40319-026-01806-6",
-   "heslo": "Autorské právo",
-   "shrnuti": "Německý Spolkový soudní dvůr rozhodl dne 3. září 2026 ve věci sp. zn. I ZR 74/22 o výjimce pro „pastiche“ podle autorského zákona a jejím vztahu k právu proti nekalé soutěži. Zabýval se otázkou, za jakých podmínek představuje použití chráněných prvků formou samplingů přípustný pastiche a jak to ovlivňuje nároky z nekalé soutěže. Dospěl k závěru, že pastiche vyžaduje rozeznatelný umělecký či tvůrčí dialog s původním dílem a že zákonné použití v souladu s autorským právem zásadně vylučuje souběžné uplatnění nároků na ochranu před napodobením podle práva proti nekalé soutěži.",
    "datum": "2026-12-09",
-   "first_seen": "2026-12-09T11:13:28Z"
+   "first_seen": "2026-12-10T14:24:56Z",
+   "heslo": "Ochrana odrůd",
+   "id": "IIC-10.1007/s40319-026-01804-8",
+   "nazev": "“Jimai 22” – Decision of the Supreme People’s Court of China 3 April 2026 – Case No. (2026) Zui Gao Fa Zhi Min Zhong No. 51",
+   "shrnuti": "Nejvyšší lidový soud Číny rozhodl ve věci porušení práv k chráněné rostlinné odrůdě. Zabýval se otázkou, zda prodej neoprávněně vyprodukovaných osiv po skončení doby platnosti ochranné známky představuje porušení práv. Soud dospěl k závěru, že takové jednání je pokračováním protiprávního stavu a tvoří porušení odrůdových práv, přičemž při stanovisu náhrady škody je nutné zohlednit i zisky z prodeje a účelně vynaložené náklady na právní zastoupení a dokazování.",
+   "url": "https://doi.org/10.1007/s40319-026-01804-8"
+  },
+  {
+   "casopis": "iic",
+   "datum": "2026-12-09",
+   "first_seen": "2026-12-09T11:13:28Z",
+   "heslo": "Autorské právo",
+   "id": "IIC-10.1007/s40319-026-01806-6",
+   "nazev": "“Metall auf Metall VI” – Decision of the Federal Court of Justice (Bundesgerichtshof) 3 September 2026 – Case No. I ZR 74/22",
+   "shrnuti": "Německý Spolkový soudní dvůr rozhodl dne 3. září 2026 ve věci sp. zn. I ZR 74/22 o výjimce pro „pastiche“ podle autorského zákona a jejím vztahu k právu proti nekalé soutěži. Zabýval se otázkou, za jakých podmínek představuje použití chráněných prvků formou samplingů přípustný pastiche a jak to ovlivňuje nároky z nekalé soutěže. Dospěl k závěru, že pastiche vyžaduje rozeznatelný umělecký či tvůrčí dialog s původním dílem a že zákonné použití v souladu s autorským právem zásadně vylučuje souběžné uplatnění nároků na ochranu před napodobením podle práva proti nekalé soutěži.",
+   "url": "https://doi.org/10.1007/s40319-026-01806-6"
   },
   {
    "id": "JWIP-10.1111/jwip.70043",
@@ -329,14 +351,14 @@
    "first_seen": "2026-12-09T11:13:28Z"
   },
   {
-   "id": "IIC-10.1007/s40319-026-01801-x",
    "casopis": "iic",
-   "nazev": "“AGCOM (Online Gambling)” – Decision of the Court of Justice of the European Union (Second Chamber) 16 July 2026 – Case No. C 421/24",
-   "url": "https://doi.org/10.1007/s40319-026-01801-x",
-   "heslo": "Služby informační společnosti",
-   "shrnuti": "Soudní dvůr Evropské unie rozhodl dne 16. července 2026 ve věci C-421/24 o výkladu směrnice o elektronickém obchodu ve vztahu k online platformám sdílejícím videa s obsahem hazardních her. Zabýval se otázkou, zda a za jakých podmínek spadají takové služby do působnosti uvedené směrnice a zda se na provozovatele platformy vztahuje zodpovědnostní privilegium. Rozhodl, že hosting videí s hazardní reklamou tuto směrnice naplňuje, avšak provozovatel spojený se tvůrcem komerční partnerstvím a kontrolou obsahu se nemůže dovolávat příslušného zbavení odpovědnosti.",
    "datum": "2026-12-07",
-   "first_seen": "2026-12-08T10:54:32Z"
+   "first_seen": "2026-12-08T10:54:32Z",
+   "heslo": "Služby informační společnosti",
+   "id": "IIC-10.1007/s40319-026-01801-x",
+   "nazev": "“AGCOM (Online Gambling)” – Decision of the Court of Justice of the European Union (Second Chamber) 16 July 2026 – Case No. C 421/24",
+   "shrnuti": "Soudní dvůr Evropské unie rozhodl dne 16. července 2026 ve věci C-421/24 o výkladu směrnice o elektronickém obchodu ve vztahu k online platformám sdílejícím videa s obsahem hazardních her. Zabýval se otázkou, zda a za jakých podmínek spadají takové služby do působnosti uvedené směrnice a zda se na provozovatele platformy vztahuje zodpovědnostní privilegium. Rozhodl, že hosting videí s hazardní reklamou tuto směrnice naplňuje, avšak provozovatel spojený se tvůrcem komerční partnerstvím a kontrolou obsahu se nemůže dovolávat příslušného zbavení odpovědnosti.",
+   "url": "https://doi.org/10.1007/s40319-026-01801-x"
   },
   {
    "id": "IIC-10.1007/s40319-026-01800-y",
@@ -641,25 +663,25 @@
    "first_seen": "2026-12-01T16:00:31Z"
   },
   {
-   "id": "IIC-10.1007/s40319-026-01803-9",
    "casopis": "iic",
-   "nazev": "The Transformative Influence of the UN Convention on the Rights of Persons with Disabilities on Intellectual Property Law: Twenty Years On",
-   "url": "https://doi.org/10.1007/s40319-026-01803-9",
-   "autori": "Delia Ferri",
    "datum": "2026-12-01",
    "first_seen": "2026-12-01T16:00:31Z",
-   "poznamka": "Shrnutí není k dispozici.",
-   "popis": "The Transformative Influence of the UN Convention on the Rights of Persons with Disabilities on Intellectual Property Law: Twenty Years On\nAutor: Delia Ferri\nIIC – International Review of Intellectual Property and Competition Law"
+   "heslo": "Autorské právo",
+   "id": "IIC-10.1007/s40319-026-01798-3",
+   "nazev": "“Constitutionality of the Copyright Amendment Bill and the Performers’ Protection Amendment Bill” – Decision of the Constitutional Court of South Africa 26 June 2026 – Case No. [2026] ZACC 26",
+   "shrnuti": "Ústavní soud Jihoafrické republiky rozhodoval o ústavnosti vládních návrhů novel zákona o autorském právu a o ochraně výkonných umělců. Posuzoval, zda zákonné výjimky z autorských práv a omezení (fair use, vzdělávání, software) představují protiprávní či arbitrární zásah do vlastnických práv. Soud dospěl k závěru, že většina navrhovaných výjimek je ústavně souladná a přiměřená, avšak ustanovení týkající se kopírování celých knih pro vzdělávací účely (subsections 12D(1)–(5)) představují nepřípustný a arbitrární zásah do práv autorů.",
+   "url": "https://doi.org/10.1007/s40319-026-01798-3"
   },
   {
-   "id": "IIC-10.1007/s40319-026-01798-3",
+   "autori": "Delia Ferri",
    "casopis": "iic",
-   "nazev": "“Constitutionality of the Copyright Amendment Bill and the Performers’ Protection Amendment Bill” – Decision of the Constitutional Court of South Africa 26 June 2026 – Case No. [2026] ZACC 26",
-   "url": "https://doi.org/10.1007/s40319-026-01798-3",
-   "heslo": "Autorské právo",
-   "shrnuti": "Ústavní soud Jihoafrické republiky rozhodoval o ústavnosti vládních návrhů novel zákona o autorském právu a o ochraně výkonných umělců. Posuzoval, zda zákonné výjimky z autorských práv a omezení (fair use, vzdělávání, software) představují protiprávní či arbitrární zásah do vlastnických práv. Soud dospěl k závěru, že většina navrhovaných výjimek je ústavně souladná a přiměřená, avšak ustanovení týkající se kopírování celých knih pro vzdělávací účely (subsections 12D(1)–(5)) představují nepřípustný a arbitrární zásah do práv autorů.",
    "datum": "2026-12-01",
-   "first_seen": "2026-12-01T16:00:31Z"
+   "first_seen": "2026-12-01T16:00:31Z",
+   "id": "IIC-10.1007/s40319-026-01803-9",
+   "nazev": "The Transformative Influence of the UN Convention on the Rights of Persons with Disabilities on Intellectual Property Law: Twenty Years On",
+   "popis": "The Transformative Influence of the UN Convention on the Rights of Persons with Disabilities on Intellectual Property Law: Twenty Years On\nAutor: Delia Ferri\nIIC – International Review of Intellectual Property and Competition Law",
+   "poznamka": "Shrnutí není k dispozici.",
+   "url": "https://doi.org/10.1007/s40319-026-01803-9"
   },
   {
    "id": "JIPLP-10.1093/jiplp/jpag102",
@@ -838,15 +860,15 @@
    "first_seen": "2026-11-29T07:18:40Z"
   },
   {
-   "id": "IIC-10.1007/s40319-026-01786-7",
-   "casopis": "iic",
-   "nazev": "Between Effectiveness and Fundamental Rights: Sports Piracy and the Privatisation of Copyright Enforcement in the EU",
-   "url": "https://doi.org/10.1007/s40319-026-01786-7",
    "autori": "João Pedro Quintais, Miquel Aznar Company",
-   "heslo": "Ochrana sportovních přenosů",
-   "shrnuti": "Článek zkoumá právní rámec EU pro ochranu audiovizuálního šíření sportovních událostí a upozorňuje na napětí mezi efektivitou vymáhání práva a ochranou základních lidských práv. Analýza ukazuje, že přestože samotné sportovní události nepředstavují autorská díla, platná legislativní úprava poskytuje komplexní ochranu jejich exploatace. Současné trendy v oblasti vymáhání, jako jsou dynamické blokovací příkazy a privatizace prosazování práva, však nesou rizika nadměrného blokování a nedostatku transparentnosti na úkor proporcionality.",
+   "casopis": "iic",
    "datum": "2026-11-27",
-   "first_seen": "2026-11-27T08:20:35Z"
+   "first_seen": "2026-11-27T08:20:35Z",
+   "heslo": "Ochrana sportovních přenosů",
+   "id": "IIC-10.1007/s40319-026-01786-7",
+   "nazev": "Between Effectiveness and Fundamental Rights: Sports Piracy and the Privatisation of Copyright Enforcement in the EU",
+   "shrnuti": "Článek zkoumá právní rámec EU pro ochranu audiovizuálního šíření sportovních událostí a upozorňuje na napětí mezi efektivitou vymáhání práva a ochranou základních lidských práv. Analýza ukazuje, že přestože samotné sportovní události nepředstavují autorská díla, platná legislativní úprava poskytuje komplexní ochranu jejich exploatace. Současné trendy v oblasti vymáhání, jako jsou dynamické blokovací příkazy a privatizace prosazování práva, však nesou rizika nadměrného blokování a nedostatku transparentnosti na úkor proporcionality.",
+   "url": "https://doi.org/10.1007/s40319-026-01786-7"
   },
   {
    "id": "CMLRev-COLA2026093",
@@ -909,25 +931,25 @@
    "first_seen": "2026-11-26T08:14:48Z"
   },
   {
-   "id": "IIC-10.1007/s40319-026-01799-2",
    "casopis": "iic",
-   "nazev": "“Tesla, Inc and another v. InterDigital Patent Holdings, Inc and others” – Decision of the Supreme Court of the United Kingdom 27 July 2026 – Case No. [2026] UKSC 27",
-   "url": "https://doi.org/10.1007/s40319-026-01799-2",
-   "heslo": "FRAND licence",
-   "shrnuti": "Nejvyšší soud Spojeného království rozhodl ve věci *Tesla v. InterDigital*, zda britské soudy mají jurisdikci řešit celosvětové spory o licenční podmínky FRAND týkající se standardizovaných patentů (SEP). Soud konstatoval, že anglické soudy mají pravomoc rozhodovat o FRAND sporech v celosvětovém měřítku a že licenční nároky se týkají domácích patentů, neboť licence slouží jako obrana proti porušení práva. Zároveň potvrdil flexibilitu při vydávání deklaratorních rozsudků a zohlednil komerční realitu licenčních struktur a platforem.",
    "datum": "2026-11-25",
-   "first_seen": "2026-11-26T08:14:48Z"
+   "first_seen": "2026-11-26T08:14:48Z",
+   "heslo": "FRAND licence",
+   "id": "IIC-10.1007/s40319-026-01799-2",
+   "nazev": "“Tesla, Inc and another v. InterDigital Patent Holdings, Inc and others” – Decision of the Supreme Court of the United Kingdom 27 July 2026 – Case No. [2026] UKSC 27",
+   "shrnuti": "Nejvyšší soud Spojeného království rozhodl ve věci *Tesla v. InterDigital*, zda britské soudy mají jurisdikci řešit celosvětové spory o licenční podmínky FRAND týkající se standardizovaných patentů (SEP). Soud konstatoval, že anglické soudy mají pravomoc rozhodovat o FRAND sporech v celosvětovém měřítku a že licenční nároky se týkají domácích patentů, neboť licence slouží jako obrana proti porušení práva. Zároveň potvrdil flexibilitu při vydávání deklaratorních rozsudků a zohlednil komerční realitu licenčních struktur a platforem.",
+   "url": "https://doi.org/10.1007/s40319-026-01799-2"
   },
   {
-   "id": "IIC-10.1007/s40319-026-01794-7",
-   "casopis": "iic",
-   "nazev": "Patent Plausibility: Another Word for Utility",
-   "url": "https://doi.org/10.1007/s40319-026-01794-7",
    "autori": "Konstantinos Pantelidis",
-   "heslo": "Patentová plausibilita",
-   "shrnuti": "Článek se zabývá doktrínou plausibility v britském a evropském patentovém právu a poukazuje na nejistoty pramenící z nesouladu mezi odůvodněním zveřejnění a skutečně aplikovaným požadavkem užitečnosti. Autor navrhuje conceptualizovat plausibilitu jako posouzení užitečnosti a na základě srovnání s USA navrhuje legislativní úpravy pro britskou patentovou doktrínu.",
+   "casopis": "iic",
    "datum": "2026-11-24",
-   "first_seen": "2026-11-24T09:48:52Z"
+   "first_seen": "2026-11-24T09:48:52Z",
+   "heslo": "Patentová plausibilita",
+   "id": "IIC-10.1007/s40319-026-01794-7",
+   "nazev": "Patent Plausibility: Another Word for Utility",
+   "shrnuti": "Článek se zabývá doktrínou plausibility v britském a evropském patentovém právu a poukazuje na nejistoty pramenící z nesouladu mezi odůvodněním zveřejnění a skutečně aplikovaným požadavkem užitečnosti. Autor navrhuje conceptualizovat plausibilitu jako posouzení užitečnosti a na základě srovnání s USA navrhuje legislativní úpravy pro britskou patentovou doktrínu.",
+   "url": "https://doi.org/10.1007/s40319-026-01794-7"
   },
   {
    "id": "IIC-10.1007/s40319-026-01796-5",
@@ -985,16 +1007,6 @@
    "first_seen": "2026-11-21T07:00:06Z"
   },
   {
-   "id": "IIC-10.1007/s40319-026-01802-w",
-   "casopis": "iic",
-   "nazev": "“VG Wort” – Decision of the Court of Justice of the European Union (Fifth Chamber) 22 October 2026 – Case No. C-840/24",
-   "url": "https://doi.org/10.1007/s40319-026-01802-w",
-   "heslo": "Kolektivní správa",
-   "shrnuti": "Soudní dvůr Evropské unie rozhodl dne 22. října 2026 ve věci C-840/24 o výkladu směrnice 2014/26/EU týkající se kolektivního správce VG Wort. Zabýval se otázkou, zda a za jakých podmínek lze příjmy z autorských práv použít k financování sociálních, kulturních či vzdělávacích služeb pro osoby, které nejsou nositeli práv. Rozhodl, že financování takových služeb z příjmů z práv pro osoby bez autorských práv je nepřípustné, pokud je prováděno formou srážek z těchto příjmů, avšak je přípustné, je-li hrazeno z nerozdělitelných částek.",
-   "datum": "2026-11-18",
-   "first_seen": "2026-11-19T07:24:59Z"
-  },
-  {
    "casopis": "cmlr",
    "datum": "2026-11-18",
    "first_seen": "2026-11-18T07:21:15Z",
@@ -1013,6 +1025,16 @@
    "nazev": "Recalibrating regulation 1/2003: How to restore proportionality in EU remedy",
    "shrnuti": "Článek poukazuje na neschopnost nařízení 1/2003 a stávajících pravidel EU účinně obnovit hospodářskou soutěž po zásahech proti digitálním monopolům. Porovnává situaci s USA a analyzuje možné způsoby nápravy, přičemž jako nejvhodnější řešení vidí revizi zmíněného nařízení. Ta by Evropské komisi umožnila ukládat restitutivní opatření k dosažení proporcionality a efektivity vymáhání práva.",
    "url": "https://kluwerlawonline.com/JournalArticle/Common+Market+Law+Review/63.5/COLA2026092"
+  },
+  {
+   "casopis": "iic",
+   "datum": "2026-11-18",
+   "first_seen": "2026-11-19T07:24:59Z",
+   "heslo": "Kolektivní správa",
+   "id": "IIC-10.1007/s40319-026-01802-w",
+   "nazev": "“VG Wort” – Decision of the Court of Justice of the European Union (Fifth Chamber) 22 October 2026 – Case No. C-840/24",
+   "shrnuti": "Soudní dvůr Evropské unie rozhodl dne 22. října 2026 ve věci C-840/24 o výkladu směrnice 2014/26/EU týkající se kolektivního správce VG Wort. Zabýval se otázkou, zda a za jakých podmínek lze příjmy z autorských práv použít k financování sociálních, kulturních či vzdělávacích služeb pro osoby, které nejsou nositeli práv. Rozhodl, že financování takových služeb z příjmů z práv pro osoby bez autorských práv je nepřípustné, pokud je prováděno formou srážek z těchto příjmů, avšak je přípustné, je-li hrazeno z nerozdělitelných částek.",
+   "url": "https://doi.org/10.1007/s40319-026-01802-w"
   },
   {
    "id": "GRUR Int-10.1093/grurint/ikag116",
@@ -1069,17 +1091,6 @@
    "first_seen": "2026-11-11T07:24:59Z"
   },
   {
-   "id": "IIC-10.1007/s40319-026-01785-8",
-   "casopis": "iic",
-   "nazev": "Automated Journalism: A New Technological Context for the European Press Publishers’ Right?",
-   "url": "https://doi.org/10.1007/s40319-026-01785-8",
-   "autori": "Samuel Walsh",
-   "heslo": "Práva vydavatelů a umělá inteligence",
-   "shrnuti": "Článek zkoumá, zda lze evropské právo vydavatelů tiskovin zavedené směrnicí o jednotném digitálním trhu aplikovat na žurnalistiku vytvářenou pomocí umělé inteligence. Analýza ustanovení směrnice ukazuje, že rozhodující hranicí není lidské autorství, nýbrž celková kompozice publikace. Publikace tvořené převážně AI stojí mimo ochranu, avšak tvoří-li prvky AI menšinovou část, na ochranu dosáhnou, díky čemuž je toto právo méně antropocentricky omezené než tradiční autorské právo.",
-   "datum": "2026-11-10",
-   "first_seen": "2026-11-11T07:24:59Z"
-  },
-  {
    "casopis": "cmlr",
    "datum": "2026-11-10",
    "first_seen": "2026-11-10T07:56:27Z",
@@ -1098,6 +1109,17 @@
    "popis": "ERTA exclusivity and unity in the international representation of the European Union: Commission v Hungary (Cannabis) - Case C-271/23 Commission v Hungary EU:C:2026:45, Judgment of the Court of Justice (Grand Chamber) of 27 January 2026\nCommon Market Law Review",
    "poznamka": "Shrnutí není k dispozici.",
    "url": "https://kluwerlawonline.com/JournalArticle/Common+Market+Law+Review/63.6%20[pre-publication]/COLA2026090"
+  },
+  {
+   "autori": "Samuel Walsh",
+   "casopis": "iic",
+   "datum": "2026-11-10",
+   "first_seen": "2026-11-11T07:24:59Z",
+   "heslo": "Práva vydavatelů a umělá inteligence",
+   "id": "IIC-10.1007/s40319-026-01785-8",
+   "nazev": "Automated Journalism: A New Technological Context for the European Press Publishers’ Right?",
+   "shrnuti": "Článek zkoumá, zda lze evropské právo vydavatelů tiskovin zavedené směrnicí o jednotném digitálním trhu aplikovat na žurnalistiku vytvářenou pomocí umělé inteligence. Analýza ustanovení směrnice ukazuje, že rozhodující hranicí není lidské autorství, nýbrž celková kompozice publikace. Publikace tvořené převážně AI stojí mimo ochranu, avšak tvoří-li prvky AI menšinovou část, na ochranu dosáhnou, díky čemuž je toto právo méně antropocentricky omezené než tradiční autorské právo.",
+   "url": "https://doi.org/10.1007/s40319-026-01785-8"
   },
   {
    "autori": "Bohumil Dvořák",
@@ -1198,27 +1220,6 @@
    "popis": "No Requirement to Prove Likelihood of Confusion for Well-Known Trade Mark Infringement\nGRUR International"
   },
   {
-   "id": "IIC-10.1007/s40319-026-01777-8",
-   "casopis": "iic",
-   "nazev": "Subsistence of Copyright – Some Critical Observations on “USM Haller II” Bypassing CJEU Case Law",
-   "url": "https://doi.org/10.1007/s40319-026-01777-8",
-   "autori": "Henning Hartwig",
-   "heslo": "autorské právo",
-   "shrnuti": "Článek kriticky analyzuje rozhodnutí německého Nejvyššího soudu ve věci „USM Haller II“ ve vztahu k judikatuře Soudního dvora EU týkající se autorskoprávní ochrany užitého umění. Autor dává do závěru, že německý soud obchází unijní judikaturu, když zohledňuje vnější a následné faktory namísto posouzení stavu při vzniku díla. Rozhodnutí tak podle článku vykazuje účelovou argumentaci a zvyšuje právní nejistotu v oblasti unijního autorského práva.",
-   "datum": "2026-11-04",
-   "first_seen": "2026-11-05T07:38:29Z"
-  },
-  {
-   "id": "IIC-10.1007/s40319-026-01778-7",
-   "casopis": "iic",
-   "nazev": "“USM Haller II” – Decision of the Federal Court of Justice of Germany (Bundesgerichtshof) 2 July 2026 – Case No. I ZR 96/22",
-   "url": "https://doi.org/10.1007/s40319-026-01778-7",
-   "heslo": "Autorské právo",
-   "shrnuti": "Spolkový soudní dvůr Německa rozhodoval ve věci autorskoprávní ochrany užitého umění a posuzování originality díla. Zabýval se tím, jaké požadavky musí splňovat tvůrčí činnost autora a za jakých podmínek lze konstatovat porušení autorských práv převzetím chráněných prvků. Dospěl k závěru, že originalita se posuzuje jednotně pro všechny druhy děl a rozsah ochrany závisí na míře tvůrčí svobody a rozeznatelnosti převzatých prvků.",
-   "datum": "2026-11-04",
-   "first_seen": "2026-11-05T07:38:29Z"
-  },
-  {
    "id": "IIC-10.1007/s40319-026-01793-8",
    "casopis": "iic",
    "nazev": "“MUNICH X” – Decision of the Supreme Court of Spain (Tribunal Supremo) 28 May 2025 – Case No. STS 860/2025",
@@ -1227,6 +1228,27 @@
    "shrnuti": "Nejvyšší soud Španělska rozhodl dne 28. května 2025 ve věci známkového práva sp. zn. STS 860/2025. Soud řešil otázku, zda užití napadeného označení představuje porušení práva k známce s renomé či ohrožení její rozlišovací způsobilosti bez nutnosti záměny. Dospěl k závěru, že k porušení práva nedošlo, protože s ohledem na odlišnou povahu a umístění napadeného označení na sportovní obuvi nedochází k propojení obou známek u relevantní veřejnosti.",
    "datum": "2026-11-04",
    "first_seen": "2026-11-05T07:38:29Z"
+  },
+  {
+   "autori": "Henning Hartwig",
+   "casopis": "iic",
+   "datum": "2026-11-04",
+   "first_seen": "2026-11-05T07:38:29Z",
+   "heslo": "autorské právo",
+   "id": "IIC-10.1007/s40319-026-01777-8",
+   "nazev": "Subsistence of Copyright – Some Critical Observations on “USM Haller II” Bypassing CJEU Case Law",
+   "shrnuti": "Článek kriticky analyzuje rozhodnutí německého Nejvyššího soudu ve věci „USM Haller II“ ve vztahu k judikatuře Soudního dvora EU týkající se autorskoprávní ochrany užitého umění. Autor dává do závěru, že německý soud obchází unijní judikaturu, když zohledňuje vnější a následné faktory namísto posouzení stavu při vzniku díla. Rozhodnutí tak podle článku vykazuje účelovou argumentaci a zvyšuje právní nejistotu v oblasti unijního autorského práva.",
+   "url": "https://doi.org/10.1007/s40319-026-01777-8"
+  },
+  {
+   "casopis": "iic",
+   "datum": "2026-11-04",
+   "first_seen": "2026-11-05T07:38:29Z",
+   "heslo": "Autorské právo",
+   "id": "IIC-10.1007/s40319-026-01778-7",
+   "nazev": "“USM Haller II” – Decision of the Federal Court of Justice of Germany (Bundesgerichtshof) 2 July 2026 – Case No. I ZR 96/22",
+   "shrnuti": "Spolkový soudní dvůr Německa rozhodoval ve věci autorskoprávní ochrany užitého umění a posuzování originality díla. Zabýval se tím, jaké požadavky musí splňovat tvůrčí činnost autora a za jakých podmínek lze konstatovat porušení autorských práv převzetím chráněných prvků. Dospěl k závěru, že originalita se posuzuje jednotně pro všechny druhy děl a rozsah ochrany závisí na míře tvůrčí svobody a rozeznatelnosti převzatých prvků.",
+   "url": "https://doi.org/10.1007/s40319-026-01778-7"
   },
   {
    "id": "JWIP-10.1111/jwip.70045",

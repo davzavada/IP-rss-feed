@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-23T04:08:54+00:00",
+  "generated": "2026-12-24T04:13:17+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
       "zkratka": "ČAK",
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
-      "pocet": 21,
-      "stazeno": "2026-12-23T04:08:38+00:00",
+      "pocet": 22,
+      "stazeno": "2026-12-24T04:12:59+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -18,7 +18,7 @@
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
       "pocet": 4,
-      "stazeno": "2026-12-23T04:08:39+00:00",
+      "stazeno": "2026-12-24T04:13:00+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "3eca147729f90889"
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 5,
-      "stazeno": "2026-12-23T04:08:42+00:00",
+      "stazeno": "2026-12-24T04:13:05+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "db6ef1acfa2777b2"
+      "otisk": "68778fdc564f35fb"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 0,
-      "stazeno": "2026-12-23T04:08:43+00:00",
+      "stazeno": "2026-12-24T04:13:06+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "57b5ed01a3e1e8c5"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-23T04:08:43+00:00",
+      "stazeno": "2026-12-24T04:13:07+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -2260,6 +2260,29 @@
         "it"
       ],
       "oblasti_klic": "ee5ef795be39"
+    },
+    {
+      "id": "84c86ed6b612f6d6621b",
+      "poradatel": "CAK",
+      "datum": "2027-03-11",
+      "zacatek": "09:00",
+      "konec": "16:00",
+      "nazev": "Kybernetická bezpečnost v advokacii v éře AI: Jak chránit klienty, data a vlastní praxi (od právních povinností a bezpečného používání AI po skutečné kybernetické útoky)",
+      "misto": "Praha 1, Národní 10, palác Dunaj",
+      "forma": "prezencne",
+      "lektori": [
+        "JUDr. Ing. Jindřich Kalíšek, Ph.D.",
+        "Daniel Hejda"
+      ],
+      "cena": "1.936,- Kč včetně DPH",
+      "anotace": "Celodenní interaktivní odborný workshop propojuje právní, regulatorní a technický pohled na kybernetickou bezpečnost při výkonu advokacie. Zaměřuje se na bezpečné používání umělé inteligence, ochranu klientských dat a prevenci před kybernetickými útoky.",
+      "url": "https://www.cak.cz/akce/1592",
+      "detail_pokusy": 2,
+      "oblasti": [
+        "it",
+        "gdpr"
+      ],
+      "oblasti_klic": "ed60d333d70f"
     },
     {
       "id": "df6b9facd7e1c0a12636",
