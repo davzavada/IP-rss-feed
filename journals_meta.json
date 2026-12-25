@@ -1,12 +1,4 @@
 {
-  "GRUR Int-10.1093/grurint/ikag081": {
-    "summary": "Článek analyzuje interpretaci a aplikaci výjimky z doplňkového ochranného certifikátu (SPC waiver) v EU, zejména v kontextu exportní výjimky a judikatury. Hodnotí soulad tohoto režimu s dohodou CETA a rovnováhu mezi podporou konkurence a ochranou inovací. Autor identifikuje praktické nedostatky a navrhuje zlepšení pro efektivnější implementaci výjimky.",
-    "tag": "Výjimka z SPC"
-  },
-  "GRUR Int-10.1093/grurint/ikag078": {
-    "summary": "Článek se zabývá odnětím svobody jako trestem za horizontální omezující dohody. Analýza se zaměřuje na problematiku věznění v kontextu sankcí za kartelové dohody.",
-    "tag": "Věznění za kartely"
-  },
   "GRUR Int-10.1093/grurint/ikag086": {
     "summary": "Článek se zabývá prahem autorskoprávní ochrany u modulárního nábytkového systému.",
     "tag": "Autorskoprávní ochrana nábytku"
@@ -1500,5 +1492,13 @@
   "JWIP-10.1111/jwip.70049": {
     "summary": "Článek se zabývá odpovědností internetových platforem za autorská práva v kontextu algoritmických doporučení. Srovnává fungování mechanismů „notice-and-takedown“ a související právní úpravu v Číně a ve Spojených státech.",
     "tag": "Odpovědnost platforem"
+  },
+  "GRUR Int-10.1093/grurint/ikag114": {
+    "summary": "Článek zkoumá regulaci generativní umelecké inteligence (AI) v rámci jihokorejského Zákona o základech AI a analyzuje právní status, povinnosti provozovatelů a extrateritoriální působnost tohoto předpisu. Srovnává přitom specifická právní rizika generativní AI, jako jsou dezinformace, deepfakes či ochrana osobních údajů, s přístupem EU AI Act.",
+    "tag": "Korejský zákon o AI"
+  },
+  "GRUR Int-10.1093/grurint/ikag095": {
+    "summary": "Článek se zabývá územním rozsahu jurisdikce Jednotného patentového soudu (UPC) ve sporech týkajících se evropských patentů, a to i mimo území Dohody o jednotném patentovém soudu v rámci Úmluvy o evropském patentu. Analýza pokrývá předpoklady této rozšířené jurisdikce včetně místa bydliště, deliktu a spolupachatelů, jakož i související otázky rozhodného práva, námitek neplatnosti a vymahatelnosti. Závěrem autor nastiňuje přesah vnitrostátních patentových sporů na cizí prvcích například u německých soudů.",
+    "tag": "Jednotný patentový soud"
   }
 }
