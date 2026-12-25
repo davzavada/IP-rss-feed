@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T04:00:48Z",
+ "generated": "2026-12-25T04:00:52Z",
  "soud": "sdeu",
  "okno_od": "2026-11-01",
  "polozky": [
@@ -5454,16 +5454,13 @@
    "first_seen": "2026-11-13T06:55:24Z",
    "nazev": "KSV1870 Information",
    "url": "https://curia.europa.eu/juris/liste.jsf?num=C-1185/26&language=cs",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Oprava úvěrového ratingu a ochrana osobních údajů",
+   "shrnuti": "Rakouský Nejvyšší soud se v řízení mezi podnikatelem MK a společností KSV1870 Information obrací na Soudní dvůr EU s předběžnými otázkami týkajícími se výkladu článku 16 GDPR. Ptá se, zda úvěrový rating zohledňující věcné skutečnosti i lidské hodnocení může být předmětem práva na opravu údajů. Dále řeší rozsah důkazního břemene subjektu údajů a případnou povinnost správce zveřejnit použité metody a podklady.",
    "oblasti": [
-    "prumyslova_prava",
-    "autorske",
-    "gdpr"
+    "gdpr",
+    "civilni_proces"
    ],
-   "procesni": false,
-   "stav_shrnuti": "ceka_na_text",
-   "poznamka": "Podáno 5. 11. 2026. Položené otázky zatím nejsou zveřejněné."
+   "procesni": true
   },
   {
    "id": "sdeu:62025TO0620",
