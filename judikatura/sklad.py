@@ -114,6 +114,7 @@ class Sklad:
         self._nacteno = set()  # načtené měsíce
         self._spinave = set()  # měsíce k zápisu
         self._nove_v_indexu = []
+        self.upozorneni = None  # věta pro čtenáře; None = nezjištěno, nechá se dosavadní
 
     # --- čtení ---
 
@@ -269,11 +270,15 @@ class Sklad:
         # a dělí seznam po měsících. Mění se jednou za měsíc, ne každý běh.
         obsah = {"soud": self.soud, "okno_od": fc.okno_od_den(self.hranice_okna(nyni, okno_dni)),
                  "polozky": polozky}
+        if self.upozorneni:
+            obsah["upozorneni"] = self.upozorneni
         if os.path.exists(self.web):
             try:
                 with open(self.web, encoding="utf-8") as f:
                     stary = json.load(f)
                 stary.pop("generated", None)
+                if self.upozorneni is None and stary.get("upozorneni"):
+                    obsah["upozorneni"] = stary["upozorneni"]
                 if stary == obsah:
                     return False
             except (ValueError, OSError):

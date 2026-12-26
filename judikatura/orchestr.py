@@ -77,7 +77,12 @@ def zapis_nalezene(sklad, nalezene, nyni, bootstrap, adapter=None, odlozene=None
                         odlozene.append(n["id"])
                     continue
                 print(f"    [diag] {n['id']}: detail nedostupný ({type(e).__name__})")
-        n["first_seen"] = model.iso(model.prvni_vyskyt(n.get("zverejneno"), nyni, bootstrap))
+        # Rozsudek na desce NS je novinka, i když se na ni dostal pozdě
+        # (vypisuje jen nejstarší řádky, viz soudy/ns.py).
+        zverejneno = n.get("zverejneno")
+        if not bootstrap and n["id"].startswith("ns:deska:"):
+            zverejneno = ""
+        n["first_seen"] = model.iso(model.prvni_vyskyt(zverejneno, nyni, bootstrap))
         n["bootstrap"] = bootstrap
         if not _prevezmi_predbezne(sklad, n):
             continue
@@ -359,6 +364,7 @@ def beh(adaptery, soudy, nyni=None, max_polozek=60, max_minut=20, stav_cesta=Non
         adapter = adaptery[soud]
         try:
             nalezene = adapter.objev(od, nyni.date())
+            sklad.upozorneni = getattr(adapter, "upozorneni", "") or ""
         except Exception as e:
             traceback.print_exc()
             zdravi[soud] = {"objev": model.iso(nyni), "chyba": type(e).__name__,

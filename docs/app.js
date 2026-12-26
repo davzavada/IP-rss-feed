@@ -72,6 +72,8 @@ function zJson(r) {
     autori: "",
     oblasti: r.oblasti || [],
     sdeu: /^sdeu:/.test(r.id || ""),
+    // Rozsudek z úřední desky NS: soud ho vyvěsí i týdny po rozhodnutí.
+    rozhodnuto: /^ns:deska:/.test(r.id || "") && r.datum && r.datum !== r.zverejneno ? r.datum : "",
     stav: r.stav_shrnuti || "",
     senat: r.senat,
     druh: r.druh || "",
@@ -250,6 +252,9 @@ function polozkaHtml(p) {
   html += '<div class="polozka-hlava"><h3 class="polozka-titul">' + titul +
     (ikony ? '&nbsp;<span class="polozka-ikony">' + ikony + "</span>" : "") + "</h3></div>";
   if (p.vecText) html += '<div class="polozka-vec">' + esc(p.vecText) + "</div>";
+  if (p.rozhodnuto) {
+    html += '<div class="polozka-dny">Rozhodnuto ' + esc(czDate(p.rozhodnuto)) + ", vyvěšeno " + esc(czDate(p.datum)) + "</div>";
+  }
   // Bez shrnutí ještě může být poznámka, proč žádné není – třeba že u žádosti
   // o předběžnou otázku zatím nejsou zveřejněné otázky.
   // ai-disclosure: strojově čitelné označení AI textu (čl. 50 AI Act), návrh
@@ -477,6 +482,7 @@ function nactiZdroj(f) {
     f.aktualizovano = d.generated || "";
     f.oknoOd = d.okno_od || "";
     if (Array.isArray(d.casopisy)) nastavCasopisy(d.casopisy);
+    f.upozorneni = d.upozorneni || "";
     return (d.polozky || []).map(r => pripravPolozku((f.prevod || zJson)(r), f.key));
   });
 }
@@ -602,7 +608,8 @@ function renderArchiv(f, vsechny) {
       mesicHlavaHtml(g, i === 0) +
       (g.items.length ? g.items.map(polozkaHtml).join("")
         : '<p class="feed-empty mesic-prazdny">' + (i === 0 ? "Tento měsíc zatím nic." : "V tomto měsíci nic.") + "</p>") +
-      "</section>").join("") + aiPoznamkaHtml(items);
+      "</section>").join("") + aiPoznamkaHtml(items) +
+      (f.upozorneni ? '<p class="ai-poznamka">' + esc(f.upozorneni) + "</p>" : "");
   } else if (vse && vsechny.length) {
     container.innerHTML = prazdnyFiltrHtml();
   } else if (!vse && vsechny.length) {
