@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T04:07:26+00:00",
+  "generated": "2026-12-26T04:06:15+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
@@ -7,7 +7,7 @@
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
       "pocet": 22,
-      "stazeno": "2026-12-25T04:07:20+00:00",
+      "stazeno": "2026-12-26T04:06:10+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -18,7 +18,7 @@
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
       "pocet": 4,
-      "stazeno": "2026-12-25T04:07:21+00:00",
+      "stazeno": "2026-12-26T04:06:11+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "3eca147729f90889"
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 5,
-      "stazeno": "2026-12-25T04:07:25+00:00",
+      "stazeno": "2026-12-26T04:06:13+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "1c24ee4c8384165c"
+      "otisk": "0467638635fa5881"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 0,
-      "stazeno": "2026-12-25T04:07:26+00:00",
+      "stazeno": "2026-12-26T04:06:14+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "57b5ed01a3e1e8c5"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-25T04:07:26+00:00",
+      "stazeno": "2026-12-26T04:06:15+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -102,48 +102,6 @@
       "detail_pokusy": 1,
       "oblasti": [],
       "oblasti_klic": "0081288c8db5"
-    },
-    {
-      "id": "07d098081d52fc885a7d",
-      "poradatel": "CAK",
-      "datum": "2026-11-10",
-      "zacatek": "09:00",
-      "konec": "13:00",
-      "nazev": "Pojištění profesní odpovědnosti - příklady z praxe",
-      "misto": "Brno, ONLINE SEMINÁŘ",
-      "forma": "online",
-      "lektori": [
-        "Mgr. Tereza Poláková",
-        "Ing. Stanislav Pažout",
-        "DiS. Tomáš Lekner"
-      ],
-      "cena": "zdarma",
-      "anotace": "Online seminář zaměřený na pojištění profesní odpovědnosti advokátů, principy odpovědnostního pojištění a příklady z praxe.",
-      "url": "https://www.cak.cz/akce/1314",
-      "oblasti": [
-        "finance"
-      ],
-      "oblasti_klic": "739322e17527",
-      "detail_pokusy": 1
-    },
-    {
-      "id": "abd33de52a6b3fad3565",
-      "poradatel": "CAK",
-      "datum": "2026-11-10",
-      "zacatek": "09:00",
-      "konec": "16:00",
-      "nazev": "Slovní pohotovost advokáta - jak reagovat pod tlakem",
-      "misto": "Praha 1, Národní 10, palác Dunaj",
-      "forma": "prezencne",
-      "lektori": [
-        "PhDr. Miloslav Hrubý"
-      ],
-      "cena": "1.100,- Kč včetně DPH",
-      "anotace": "Advokátní profese klade vysoké nároky na výkon, odpovědnost i zvládání tlaku. Tento seminář Vám nabídne konkrétní nástroje, jak si udržet vnitřní stabilitu, energii a dlouhodobou profesní výkonnost.",
-      "url": "https://www.cak.cz/akce/1334",
-      "oblasti": [],
-      "oblasti_klic": "2d0a2236c586",
-      "detail_pokusy": 2
     },
     {
       "id": "2fb52c1636396f8f9649",
