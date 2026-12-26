@@ -189,13 +189,15 @@ def schema(tax):
 
 def hlavicka(z):
     """Úvod dotazu: kdo, co, kdy a úřední údaje jako vodítko."""
-    radky = [f"Soud: {NAZVY_SOUDU.get(z['soud'], z['soud'])}"]
+    # Rozhodnutí nižšího soudu ze Sbírky NS: vydal ho on, ne Nejvyšší soud.
+    vydal = (z.get("meta") or {}).get("soud_vydal")
+    radky = [f"Soud: {vydal or NAZVY_SOUDU.get(z['soud'], z['soud'])}"]
     for popis, klic in (("Druh", "druh"), ("Spisová značka", "spz"), ("Název věci", "nazev"),
                         ("Datum rozhodnutí", "datum")):
-        if z.get(klic):
+        if z.get(klic) and not (vydal and klic == "nazev"):
             radky.append(f"{popis}: {z[klic]}")
     napoveda = [f"{k}: {v}" for k, v in (z.get("meta") or {}).items()
-                if v and k not in ("soudce",) and isinstance(v, (str, int))]
+                if v and k not in ("soudce", "soud_vydal") and isinstance(v, (str, int))]
     napoveda += [f"{k}: {', '.join(v)}" for k, v in (z.get("meta") or {}).items()
                  if isinstance(v, list) and v]
     if napoveda:
