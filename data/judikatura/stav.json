@@ -1,17 +1,5 @@
 {
  "ai": {
-  "2026-12-10": {
-   "gemini-flash-lite-latest": {
-    "volani": 67,
-    "vstup": 764250,
-    "vystup": 14100
-   },
-   "gemma-4-31b-it": {
-    "volani": 5,
-    "vstup": 31789,
-    "vystup": 7636
-   }
-  },
   "2026-12-11": {
    "gemini-flash-lite-latest": {
     "volani": 86,
@@ -124,33 +112,40 @@
     "vstup": 111587,
     "vystup": 2188
    }
+  },
+  "2026-12-25": {
+   "gemini-flash-lite-latest": {
+    "volani": 6,
+    "vstup": 68511,
+    "vystup": 1011
+   }
   }
  },
- "aktualizovano": "2026-12-25T04:00:52Z",
+ "aktualizovano": "2026-12-26T04:01:34Z",
  "soudy": {
   "ns": {
    "chyba": null,
-   "nalezeno": 203,
-   "nove": 14,
-   "objev": "2026-12-25T04:00:52Z"
+   "nalezeno": 169,
+   "nove": 4,
+   "objev": "2026-12-26T04:01:34Z"
   },
   "nss": {
    "chyba": null,
-   "nalezeno": 268,
+   "nalezeno": 239,
    "nove": 0,
-   "objev": "2026-12-25T04:00:52Z"
+   "objev": "2026-12-26T04:01:34Z"
   },
   "sdeu": {
    "chyba": null,
-   "nalezeno": 56,
+   "nalezeno": 58,
    "nove": 0,
-   "objev": "2026-12-25T04:00:52Z"
+   "objev": "2026-12-26T04:01:34Z"
   },
   "us": {
    "chyba": null,
-   "nalezeno": 93,
+   "nalezeno": 49,
    "nove": 0,
-   "objev": "2026-12-25T04:00:52Z"
+   "objev": "2026-12-26T04:01:34Z"
   }
  }
 }
