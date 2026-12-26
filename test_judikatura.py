@@ -674,6 +674,11 @@ a2.zaznamy = [db2]
 beh({"ns": a2}, TRETI_DEN)
 a2.zaznamy = [db2, deska2]
 beh({"ns": a2}, TRETI_DEN + timedelta(hours=2))
+check("pozdě objevený rozsudek z desky je novinka, ne staré rozhodnutí", (lambda s, z: (
+      orchestr.zapis_nalezene(s, [z], DRUHY_DEN, False), z["first_seen"] == model.iso(DRUHY_DEN))[1])(
+          Sklad("ns", data_dir=tempfile.mkdtemp(), web_dir=tempfile.mkdtemp()),
+          model.novy_zaznam("ns", "ns:deska:23cdo1/2026", spz="23 Cdo 1/2026",
+                            zverejneno=(DRUHY_DEN - timedelta(days=20)).date().isoformat())))
 check("deska se nepřidá, když databáze rozhodnutí už má", "ns:deska:23cdo500/2026" not in archiv())
 
 # Výpadky: soud bez odpovědi, AI bez odpovědi, rozhodnutí bez textu.
@@ -1035,7 +1040,8 @@ nalezene = adapter.objev(date(2026, 9, 14), date(2026, 9, 24))
 ids = sorted(z["id"] for z in nalezene)
 check("všechny stránky výsledků, rejstřík po senátech, obě desky",
       ids == sorted([f"ns:{'1' * 32}", f"ns:{'2' * 32}", f"ns:{'3' * 32}", f"ns:{'4' * 32}",
-                     "ns:deska:23cdo418/2026", "ns:deska:3tz21/2026"]), str(ids))
+                     "ns:deska:23cdo418/2026", "ns:deska:3tz21/2026",
+                     "ns:deska:7tdo677/2026"]), str(ids))
 check("prázdný výsledek není chyba – bez opakování a dělení po senátech",
       [q for q, _ in hledane].count("[spzn2]=icdo AND [datum_predani_na_web]>=14.09.2026") == 1
       and not any(q.startswith("[spzn1]=") and "icdo" in q for q, _ in hledane))
@@ -1050,8 +1056,8 @@ check("rejstřík, který spadne, se zkusí ještě jednou a pak po senátech",
 pokusy = len([u for u in web.volani if u.startswith(ns.HLEDANI)])
 check("každý dotaz s čerstvou relací přes úvodní stránku",
       web.volani.count(ns.HOST + "/") == pokusy and web.relaci >= pokusy, f"{web.relaci} relací, {pokusy} dotazů")
-check("stará rozhodnutí z desky se neberou",
-      "ns:deska:28cdo3880/2023-II" not in ids and "ns:deska:7tdo677/2026" not in ids)
+check("z desky se bere i rozsudek starší než hledané okno, bez PDF ne",
+      "ns:deska:7tdo677/2026" in ids and "ns:deska:28cdo3880/2023-II" not in ids)
 check("stanoviska kolegií a pléna (Cpjn, Tpjn, Plsn) se hledají, po senátech se nedělí",
       all(f"[spzn2]={r} AND [datum_predani_na_web]>=14.09.2026" in [q for q, _ in hledane]
           for r in ("cpjn", "tpjn", "plsn"))
@@ -1190,7 +1196,7 @@ check("skutečný detail: text začíná rozhodnutím, bez navigace a poučení 
       and d["text"].rstrip().endswith("senátu") and len(d["text"]) > ns.MIN_TEXT, d["text"][:80])
 out = ns.parse_deska(fixture("deska_civilni.html"))
 check("skutečná civilní deska: 15 rozsudků s datem a PDF",
-      len(out) == 15 and out[0]["id"] == "ns:deska:30cdo1765/2026" and out[0]["datum"] == "2026-09-09"
+      len(out) == 15 and out[0]["id"] == "ns:deska:30cdo1765/2026" and out[0]["datum"] == ""
       and out[0]["zverejneno"] == "2026-09-09" and out[0]["druh"] == "rozsudek"
       and all(z["pdf"].startswith("https://www.nsoud.cz/fileadmin/") for z in out),
       str([(z["id"], z["zverejneno"]) for z in out[:3]]))
@@ -1235,8 +1241,28 @@ d_z = model.novy_zaznam("ns", "ns:deska:23cdo418/2026", spz="23 Cdo 418/2026",
 web = Web(stranky={d_z["pdf"]: Odp(content=b"%PDF-1.7 ...")})
 adapter = ns.NS(session_factory=web.session)
 adapter.doplnit(d_z)
-check("deska nemá detail – nic se nestahuje", web.volani == [])
-check("deska: rovnou PDF", adapter.text(d_z)["zdroj"] == "pdf" and web.volani == [d_z["pdf"]])
+check("deska: PDF bez textu datum nedá, modelu jde celé",
+      d_z["datum"] == "" and adapter.text(d_z)["zdroj"] == "pdf" and web.volani == [d_z["pdf"]] * 2)
+check("den rozhodnutí z podpisu na konci rozsudku",
+      ns.datum_podpisu("V Brně dne 1. 1. 2020 … V Brně dne 2. 12. 2026 L. S.", "2026-12-17") == "2026-12-02")
+check("nesmyslný nebo chybějící podpis datum nedá",
+      [ns.datum_podpisu(t, "2026-12-17") for t in ("", "V Brně dne 31. 2. 2026", "V Brně dne 18. 12. 2026",
+                                                   "V Brně dne 2. 12. 2024")] == [""] * 4)
+puvodni_pdf_text, ns.pdf_text = ns.pdf_text, lambda data: "x" * ns.MIN_TEXT + " V Brně dne 2. 12. 2026"
+web = Web(stranky={d_z["pdf"]: Odp(content=b"%PDF-1.7 ...")})
+adapter = ns.NS(session_factory=web.session)
+d_z.update(zverejneno="2026-12-17", datum="2026-12-17")
+check("deska: dřívější záznam dostane den rozhodnutí, podruhé se PDF nestahuje",
+      adapter.doplnit_existujici(d_z) and d_z["datum"] == "2026-12-02"
+      and not adapter.doplnit_existujici(d_z) and len(web.volani) == 1)
+check("deska: text pro AI z už staženého PDF",
+      adapter.text(d_z)["zdroj"] == "pdf-text" and len(web.volani) == 1)
+ns.pdf_text = puvodni_pdf_text
+adapter = ns.NS(session_factory=Web(stranky={ns.DESKY[0]: Odp(text=fixture("deska_civilni.html")),
+                                             ns.DESKY[1]: Odp(text="<html></html>")}).session)
+check("plná deska: varování do logu a věta pro čtenáře",
+      len(adapter.objev(date(2026, 9, 24), date(2026, 9, 24))) == 15
+      and any("useknutá" in v for v in adapter.varovani) and adapter.upozorneni == ns.DESKA_USEKNUTA)
 
 # =====================================================================
 print("\n8) NSS, ÚS a SDEU: stránky, hledání, první zařazení")

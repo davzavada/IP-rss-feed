@@ -21,7 +21,10 @@ v `chyby` (databáze nedala nic) nebo `varovani` (jen část).
 než je databáze zveřejní; záznam z desky pak převezme záznam z databáze se
 stejnou spisovou značkou (orchestr._prevezmi_predbezne). Deska ohlašuje
 vyhlášení i předem, bez přílohy – bere se jen řádek s PDF a datem, které
-už nastalo.
+už nastalo. Web desky vypíše nejvýš DESKA_RADKU řádků od nejstaršího a další
+stránku nemá, takže se rozsudek ukáže, až starší spadnou (i po deseti dnech).
+Proto se z desky bere všechno, co na ní je, bez ohledu na stáří, a plný
+seznam se hlásí (`varovani`, na webu `upozorneni`).
 
 Tvar stránek odpovídá odpovědím, které stáhla sonda (tests/fixtures/ns/).
 """
@@ -29,6 +32,7 @@ Tvar stránek odpovídá odpovědím, které stáhla sonda (tests/fixtures/ns/).
 import io
 import re
 import time
+from datetime import date, timedelta
 from urllib.parse import quote
 
 import requests
@@ -46,6 +50,11 @@ DESKY = (
     "https://www.nsoud.cz/uredni-deska/trestni-kolegium/vyhlasovana-rozhodnuti",
 )
 NSOUD_HOST = "https://www.nsoud.cz"
+DESKA_RADKU = 15     # víc řádků deska nevypíše (září i prosinec 2026)
+DESKA_USEKNUTA = ("Úřední deska Nejvyššího soudu vypisuje jen patnáct nejstarších rozsudků. "
+                  "Novější se tu objeví, až se na ni dostanou, někdy i po deseti dnech.")
+# Závěr rozsudku: „V Brně dne 2. 12. 2026"
+PODPIS_RE = re.compile(r"V\s+Brně\s+dne\s+(\d{1,2})\s*\.\s*(\d{1,2})\s*\.\s*(\d{4})")
 HLAVICKY = {
     "User-Agent": USER_AGENT,
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
@@ -213,15 +222,30 @@ def parse_deska(html):
         odkaz = row.find("a", href=True)
         pdf = abs_url(odkaz["href"], NSOUD_HOST) if odkaz else ""
         klic, cast = model.spz_klic(spz)
-        # Datum vyhlášení je u rozsudku zároveň datem rozhodnutí.
+        # Deska zná jen den vyvěšení; kdy soud rozhodl, je až v PDF (doplnit).
         vyhlaseno = cz_datum(bunky[1].get_text(" ", strip=True))
         out.append(model.novy_zaznam(
             "ns", f"ns:deska:{klic}" + (f"-{cast}" if cast else ""), spz=spz, url=pdf,
             pdf=pdf, druh="rozsudek", senat=senat, rejstrik=rejstrik,
-            datum=vyhlaseno, zverejneno=vyhlaseno,
+            zverejneno=vyhlaseno,
             meta={"zdroj": "úřední deska (vyhlášené rozhodnutí)"},
         ))
     return out
+
+
+def datum_podpisu(text, nejpozdeji):
+    """Den rozhodnutí ze závěru rozsudku („V Brně dne…"), ISO; '' když chybí
+    nebo nedává smysl (po vyvěšení, víc než rok před ním)."""
+    nalezy = PODPIS_RE.findall(text or "")
+    if not nalezy:
+        return ""
+    d, m, r = map(int, nalezy[-1])
+    try:
+        den = date(r, m, d)
+        konec = date.fromisoformat(nejpozdeji)
+    except ValueError:
+        return ""
+    return den.isoformat() if konec - timedelta(days=366) <= den <= konec else ""
 
 
 def pdf_text(data):
@@ -244,10 +268,12 @@ class NS:
         self._session_factory = session_factory
         self._deska = deska
         self._texty = {}   # id -> text z detailu (ať se stránka nestahuje dvakrát)
+        self._texty_pdf = {}   # totéž pro PDF z desky
         self._pripravit_hledani()
 
     def _pripravit_hledani(self):
         self.chyby, self.varovani = [], []   # pro orchestr (stav.json, workflow)
+        self.upozorneni = ""      # věta pro čtenáře na stránku soudu
         self.nedostupny = False   # pro orchestr: chyba je výpadek webu, ne změna webu
         self._konec = time.monotonic() + MAX_MINUT * 60
         self._sitova = 0          # síťová selhání za sebou
@@ -346,8 +372,8 @@ class NS:
         return out, cely
 
     def objev(self, od, do):
-        """Rozhodnutí zveřejněná od `od` (databáze) a vyhlášená na desce
-        (s PDF, vyhlášená od `od` do `do`)."""
+        """Rozhodnutí zveřejněná od `od` (databáze) a všechna, která jsou teď
+        na desce (s PDF, vyhlášená do `do`; na stáří nezáleží)."""
         self._pripravit_hledani()
         nalezene = {}
         datum = domino_datum(od)
@@ -376,11 +402,15 @@ class NS:
                 r = self._session_factory().get(url, headers={"User-Agent": USER_AGENT},
                                                 timeout=30)
                 r.raise_for_status()
-                for z in parse_deska(r.text):
+                radky = parse_deska(r.text)
+                if len(radky) >= DESKA_RADKU:
+                    self.varovani.append(f"úřední deska ({url.rsplit('/', 2)[-2]}) má {len(radky)} "
+                                         "řádků, nejspíš je useknutá")
+                    self.upozorneni = DESKA_USEKNUTA
+                for z in radky:
                     # Předem ohlášené vyhlášení (bez přílohy, s datem, které
                     # teprve přijde) ještě není rozhodnutí – najde se po něm.
-                    if z["pdf"] and (not z["zverejneno"]
-                                     or od.isoformat() <= z["zverejneno"] <= do.isoformat()):
+                    if z["pdf"] and (not z["zverejneno"] or z["zverejneno"] <= do.isoformat()):
                         nalezene.setdefault(z["id"], z)
             except Exception as e:
                 kolegium = url.rsplit('/', 2)[-2]
@@ -393,7 +423,10 @@ class NS:
     def doplnit(self, z):
         """Metadata z detailu (data, druh, ECLI, heslo, předpisy); text si
         adaptér schová pro AI v témže běhu."""
-        if z["id"].startswith("ns:deska:") or not z.get("url"):
+        if z["id"].startswith("ns:deska:"):
+            self._datum_z_pdf(z)
+            return
+        if not z.get("url"):
             return
         time.sleep(self.pauza)
         r = self._session_factory().get(z["url"], headers=HLAVICKY, timeout=30)
@@ -409,6 +442,30 @@ class NS:
         z["meta"] = {**(z.get("meta") or {}), **{k: v for k, v in d["meta"].items() if v}}
         if d["text"]:
             self._texty[z["id"]] = d["text"]
+
+    def _datum_z_pdf(self, z):
+        """Den rozhodnutí z PDF z desky. Vrací True, když se datum změnilo."""
+        if not z.get("pdf"):
+            return False
+        time.sleep(self.pauza)
+        r = self._session_factory().get(z["pdf"], headers=HLAVICKY, timeout=60)
+        r.raise_for_status()
+        text = pdf_text(r.content)
+        if len(text) >= MIN_TEXT:
+            self._texty_pdf[z["id"]] = text
+        datum = datum_podpisu(text, z.get("zverejneno") or date.today().isoformat())
+        if not datum or datum == z.get("datum"):
+            return False
+        z["datum"] = datum
+        return True
+
+    def doplnit_existujici(self, z):
+        """Dřívější záznamy z desky mají místo dne rozhodnutí den vyvěšení."""
+        if not z["id"].startswith("ns:deska:") or z.get("nahrazeno"):
+            return False
+        if z.get("datum") and z["datum"] != z.get("zverejneno"):
+            return False
+        return self._datum_z_pdf(z)
 
     def text(self, z):
         """Celý text: ze stránky rozhodnutí, jinak z PDF (text, případně PDF
@@ -426,6 +483,9 @@ class NS:
             return {"text": text, "zdroj": "html"}
         if not z.get("pdf"):
             return {}
+        text = self._texty_pdf.pop(z["id"], "")
+        if text:
+            return {"text": text, "zdroj": "pdf-text"}
         try:
             r = self._session_factory().get(z["pdf"], headers=HLAVICKY, timeout=60)
             r.raise_for_status()

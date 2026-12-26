@@ -337,6 +337,7 @@ html:not(.smi-kalendar) [data-jen="kalendar"] { display: none !important; }
 }
 .ai-poznamka svg { width: 12px; height: 12px; vertical-align: -1px; color: var(--faint); }
 .ai-poznamka-nahore { margin: 0 0 4px; }
+.polozka-dny { font-size: 13px; color: var(--muted-foreground); }
 .polozka-vec { display: none; font-size: 13px; color: var(--muted-foreground); }
 /* Na desktopu do bloku s českým dělením slov (lang="cs" na <html>), ať
    v řádcích nezůstávají velké mezery; na telefonu zarovnání doleva. */
