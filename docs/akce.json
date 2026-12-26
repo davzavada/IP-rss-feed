@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T04:06:15+00:00",
+  "generated": "2026-12-26T09:12:01+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
@@ -7,7 +7,7 @@
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
       "pocet": 22,
-      "stazeno": "2026-12-26T04:06:10+00:00",
+      "stazeno": "2026-12-26T09:10:55+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -18,7 +18,7 @@
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
       "pocet": 4,
-      "stazeno": "2026-12-26T04:06:11+00:00",
+      "stazeno": "2026-12-26T09:10:57+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "3eca147729f90889"
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 5,
-      "stazeno": "2026-12-26T04:06:13+00:00",
+      "stazeno": "2026-12-26T09:11:00+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "0467638635fa5881"
+      "otisk": "8a4430aac9b91817"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -42,7 +42,7 @@
       "pocet": 0,
       "stazeno": "2026-12-26T04:06:14+00:00",
       "cesta": "ai",
-      "chyba": null,
+      "chyba": "HTTPSConnectionPool(host='www.alai.cz', port=443): Max retries exceeded with url: /index.php?up (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.alai.cz', port=443) at 0x7f68a9e596d0>, 'Connection to www.alai.cz timed out. (connect timeout=60)'))",
       "otisk": "57b5ed01a3e1e8c5"
     },
     "UPV": {
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-26T04:06:15+00:00",
+      "stazeno": "2026-12-26T09:12:01+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -1900,7 +1900,7 @@
       ],
       "cena": "2 975 Kč",
       "anotace": "Praktický online seminář zaměřený na zvládnutí požadavků na AI gramotnost a transparentnost dle nařízení AI Act.",
-      "url": "https://www.epravo.cz/eshop/ai-act-v-praxi-jak-zvladnout-pozadavky-na-ai-gramotnost-a-transparentnost-online-zive-vysilani-19-1-2027-1652.html",
+      "url": "https://www.epravo.cz/eshop/ai-act-v-praxi-jak-zvladnut-pozadavky-na-ai-gramotnost-a-transparentnost-online-zive-vysilani-19-1-2027-1652.html",
       "detail_pokusy": 2,
       "z_detailu": [
         "misto"
