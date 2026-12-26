@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T04:01:34Z",
+ "generated": "2026-12-26T09:03:48Z",
  "soud": "ns",
  "okno_od": "2026-11-01",
  "polozky": [
@@ -2698,6 +2698,63 @@
    "procesni": false
   },
   {
+   "id": "ns:8D72117C329893D2C1258ED40033911F",
+   "spz": "1 Tmo 37/2024",
+   "ecli": "ECLI:CZ:VSPH:2024:1.TMO.37.2024.1",
+   "druh": "usnesení",
+   "rejstrik": "Tmo",
+   "datum": "2024-11-21",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-26T09:03:48Z",
+   "nazev": "Vrchní soud v Praze",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/8D72117C329893D2C1258ED40033911F?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/FA5943FF726AD4DDC1258ED400421B87/$file/1%20Tmo%2037_2024.pdf?openElement",
+   "heslo": "Účel vazby mladistvého lze dosáhnout výkonem trestu",
+   "shrnuti": "Státní zástupkyně podala stížnost proti usnesení soudu pro mládež, kterým byl mladistvý propuštěn z vazby z důvodu převedení do výkonu dříve uloženého nepodmíněného trestního opatření odnětí svobody. Vrchní soud v Praze řešil otázku, zda lze vazbu nahradit výkonem jiného trestu i přesto, že to výslovně neuvádí § 49 zákona o soudnictví ve věcech mládeže. Rozhodl, že účelem vazby je zabránit páchání trestné činnosti či úprku, čehož lze dosáhnout i výkonem trestu v souladu s § 46 odst. 1 téhož zákona, a stížnost zamítl.",
+   "oblasti": [
+    "trestni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:6779344D23155576C1258ED400337CC8",
+   "spz": "67 To 296/2025",
+   "druh": "usnesení",
+   "rejstrik": "To",
+   "datum": "2025-09-29",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-26T09:03:48Z",
+   "nazev": "Městský soud v Praze",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/6779344D23155576C1258ED400337CC8?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/289183E6E5F7CD0AC1258ED400421DCC/$file/67%20To%20296_2025.pdf?openElement",
+   "heslo": "Podmíněné propuštění: časová podmínka a organizovaná skupina",
+   "shrnuti": "Odsouzený podal stížnost proti usnesení soudu prvního stupně, kterým byla zamítnuta jeho žádost o podmíněné propuštění z výkonu trestu odnětí svobody. Městský soud v Praze dospěl k závěru, že naplnění negativní podmínky vylučující podmíněné propuštění po výkonu jedné třetiny trestu pro spáchání činu jako člen organizované skupiny lze dovozovat pouze z výroku odsuzujícího rozsudku, nikoli jen z jeho odůvodnění. Napadené usnesení proto zrušil a vrátil věc k novému projednání.",
+   "oblasti": [
+    "trestni"
+   ],
+   "procesni": false
+  },
+  {
+   "id": "ns:660047A2171D5533C1258ED00046CB66",
+   "spz": "2 To 26/2025",
+   "ecli": "ECLI:CZ:VSOL:2025:2.TO.26.2025.1",
+   "druh": "rozsudek",
+   "rejstrik": "To",
+   "datum": "2025-05-06",
+   "zverejneno": "2026-12-17",
+   "first_seen": "2026-12-26T09:03:48Z",
+   "nazev": "Vrchní soud v Olomouci",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/660047A2171D5533C1258ED00046CB66?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/770072AB2789170AC1258ED000529644/$file/2%20To%2026_2025.pdf?openElement",
+   "heslo": "Použití výpovědi bývalého spoluobviněného jako svědka",
+   "shrnuti": "Vrchní soud v Olomouci řešil odvolání obviněného proti odsuzujícímu rozsudku za drogovou trestnou činnost včetně způsobení smrti poškozeného. Zabýval se otázkou přípustnosti čtení dřívější výpovědi spoluobviněného, který v dalším řízení v postavení svědka odepřel vypovídat. Soud dospěl k závěru, že takovou výpověď lze za splnění podmínek číst per analogiam podle § 211 odst. 4 tr. ř., avšak v projednávané věci zrušil část napadeného rozsudku o vině smrtelným následkem pro neúplnost skutkových zjištění.",
+   "oblasti": [
+    "trestni",
+    "civilni_proces"
+   ],
+   "procesni": false
+  },
+  {
    "id": "ns:deska:26cdo2791/2026",
    "spz": "26 Cdo 2791/2026",
    "druh": "rozsudek",
@@ -3269,6 +3326,26 @@
     "civilni_proces"
    ],
    "procesni": true
+  },
+  {
+   "id": "ns:C2F0F3E4E2624D4FC1258ECF005296DA",
+   "spz": "1 Skno 2/2026",
+   "ecli": "ECLI:CZ:NS:2026:1.SKNO.2.2026.1",
+   "druh": "usnesení",
+   "senat": 1,
+   "rejstrik": "Skno",
+   "datum": "2026-11-18",
+   "zverejneno": "2026-12-16",
+   "first_seen": "2026-12-26T09:03:48Z",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/C2F0F3E4E2624D4FC1258ECF005296DA?openDocument",
+   "pdf": "https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/11F75BE722C0DEC5C1258ED00020F7B0/$file/1%20Skno%202_2026.pdf?openElement",
+   "heslo": "Zproštění kárného obvinění předsedkyně soudu",
+   "shrnuti": "Předsedkyně Krajského soudu v Ústí nad Labem podala kárný návrh na předsedkyni Okresního soudu v Litoměřicích kvůli údajnému neoprávněnému zasahování do rozhodovací činnosti jiných soudců, obcházení rozvrhu práce a poskytnutí neoprávněného volna zaměstnancům. Nejvyšší soud jako odvolací kárný soud projednal odvolání a dospěl k závěru, že vytýkaná jednání nebyla prokázána v rozsahu tvrzeném v kárném návrhu, nešlo o zaviněné porušení povinností a nedosáhla intenzity kárného provinění. Proto odvolání zamítl a potvrdil zprošťující rozsudek.",
+   "oblasti": [
+    "pracovni",
+    "civilni_proces"
+   ],
+   "procesni": false
   },
   {
    "id": "ns:deska:6tz28/2026",
