@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T09:12:01+00:00",
+  "generated": "2026-12-26T10:06:36+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
@@ -7,7 +7,7 @@
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
       "pocet": 22,
-      "stazeno": "2026-12-26T09:10:55+00:00",
+      "stazeno": "2026-12-26T10:06:23+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -18,7 +18,7 @@
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
       "pocet": 4,
-      "stazeno": "2026-12-26T09:10:57+00:00",
+      "stazeno": "2026-12-26T10:06:24+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "3eca147729f90889"
@@ -29,10 +29,10 @@
       "barva": "#15803d",
       "url": "https://www.epravo.cz/top/aktualne/vzdelavaci_akce/",
       "pocet": 5,
-      "stazeno": "2026-12-26T09:11:00+00:00",
+      "stazeno": "2026-12-26T10:06:28+00:00",
       "cesta": "ai",
       "chyba": null,
-      "otisk": "8a4430aac9b91817"
+      "otisk": "fc5b90887117066b"
     },
     "ALAI": {
       "nazev": "ALAI Česká republika",
@@ -40,9 +40,9 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 0,
-      "stazeno": "2026-12-26T04:06:14+00:00",
+      "stazeno": "2026-12-26T10:06:30+00:00",
       "cesta": "ai",
-      "chyba": "HTTPSConnectionPool(host='www.alai.cz', port=443): Max retries exceeded with url: /index.php?up (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.alai.cz', port=443) at 0x7f68a9e596d0>, 'Connection to www.alai.cz timed out. (connect timeout=60)'))",
+      "chyba": null,
       "otisk": "57b5ed01a3e1e8c5"
     },
     "UPV": {
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-26T09:12:01+00:00",
+      "stazeno": "2026-12-26T10:06:30+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -1798,7 +1798,7 @@
       "datum": "2027-01-14",
       "zacatek": "09:00",
       "konec": "12:00",
-      "nazev": "EU regulace a retail (online - živé vysílání)",
+      "nazev": "EU regulace a retail (online - živé vysílání) - 14.1.2027",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1813,10 +1813,10 @@
         "misto"
       ],
       "oblasti": [
-        "spravni",
+        "it",
         "spotrebitel"
       ],
-      "oblasti_klic": "860deb36402e"
+      "oblasti_klic": "0d7d9e431bd6"
     },
     {
       "id": "729467a7770dcfa9d926",
@@ -1886,12 +1886,12 @@
       "oblasti_klic": "191b36117e05"
     },
     {
-      "id": "568581d5d35db9d98ea8",
+      "id": "e00c895c0c71cde1c66a",
       "poradatel": "EPRAVO",
       "datum": "2027-01-19",
       "zacatek": "10:00",
       "konec": "12:00",
-      "nazev": "AI Act v praxi: Jak zvládnout požadavky na AI gramotnost a transparentnost (online - živé vysílání)",
+      "nazev": "AI Act v praxi: Jak zvládnout požadavky na AI gramotnost a transparentnost (online - živé vysílání) - 19.1.2027",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1899,8 +1899,8 @@
         "Mgr. Karel Pelikán"
       ],
       "cena": "2 975 Kč",
-      "anotace": "Praktický online seminář zaměřený na zvládnutí požadavků na AI gramotnost a transparentnost dle nařízení AI Act.",
-      "url": "https://www.epravo.cz/eshop/ai-act-v-praxi-jak-zvladnut-pozadavky-na-ai-gramotnost-a-transparentnost-online-zive-vysilani-19-1-2027-1652.html",
+      "anotace": "Seminář se věnuje praktickému zvládnutí požadavků na AI gramotnost a transparentnost dle AI Act.",
+      "url": "https://www.epravo.cz/eshop/ai-act-v-praxi-jak-zvladnout-pozadavky-na-ai-gramotnost-a-transparentnost-online-zive-vysilani-19-1-2027-1652.html",
       "detail_pokusy": 2,
       "z_detailu": [
         "misto"
@@ -1908,7 +1908,7 @@
       "oblasti": [
         "it"
       ],
-      "oblasti_klic": "30d6e3fb7234"
+      "oblasti_klic": "c3ac78bb00f0"
     },
     {
       "id": "232ed304842da04f2808",
@@ -1916,7 +1916,7 @@
       "datum": "2027-01-19",
       "zacatek": "13:00",
       "konec": "14:30",
-      "nazev": "Územní plánování z pohledu investora po velké novele (online - živé vysílání)",
+      "nazev": "Územní plánování z pohledu investora po velké novele (online - živé vysílání) - 19.1.2027",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1930,9 +1930,10 @@
         "misto"
       ],
       "oblasti": [
-        "stavebni_zp"
+        "stavebni_zp",
+        "vecna_prava"
       ],
-      "oblasti_klic": "3a0dce64f7ca"
+      "oblasti_klic": "220a176be851"
     },
     {
       "id": "1693abd49c1f3200ada6",
@@ -1940,7 +1941,7 @@
       "datum": "2027-01-20",
       "zacatek": "09:00",
       "konec": "11:00",
-      "nazev": "Problematické instituty ZZVZ (online - živé vysílání)",
+      "nazev": "Problematické instituty ZZVZ (online - živé vysílání) - 20.1.2027",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -1956,7 +1957,7 @@
       "oblasti": [
         "verejne_zakazky"
       ],
-      "oblasti_klic": "d92f8967c3bf"
+      "oblasti_klic": "d2739d8b4a51"
     },
     {
       "id": "93e3229345d38babc307",
@@ -1985,7 +1986,7 @@
       "datum": "2027-01-21",
       "zacatek": "10:00",
       "konec": "12:00",
-      "nazev": "PPP pro municipality aneb dotace nejsou jediná cesta, jak maximalizovat finanční páku investičních peněz obcí a krajů (online - živé vysílání)",
+      "nazev": "PPP pro municipality aneb dotace nejsou jediná cesta, jak maximalizovat finanční páku investičních peněz obcí a krajů (online - živé vysílání) - 21.1.2027",
       "misto": "online",
       "forma": "online",
       "lektori": [
@@ -2001,9 +2002,9 @@
       ],
       "oblasti": [
         "verejne_zakazky",
-        "zavazky"
+        "spravni"
       ],
-      "oblasti_klic": "2a220d1ccba5"
+      "oblasti_klic": "ca8ddaa5b887"
     },
     {
       "id": "33852083b2f841522057",
