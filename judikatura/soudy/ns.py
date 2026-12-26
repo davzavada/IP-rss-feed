@@ -62,6 +62,11 @@ REJSTRIKY_TRESTNI = ("tdo", "tz", "td", "ntd", "tcu", "tvo")
 # Stanoviska občanskoprávního a trestního kolegia a pléna – značka nemá
 # senát, takže se dotaz po senátech nedělí (a je malý, na 500 nepadá).
 REJSTRIKY_STANOVISKA = ("cpjn", "tpjn", "plsn")
+# Vzácné rejstříky NS (pár rozhodnutí ročně): kárné věci (Skno), přezkum
+# odposlechů (Pzo), určení lhůty (Cul, Tul). A rozhodnutí nižších soudů,
+# která NS vybral do Sbírky (To, Tmo, Co, Cmo, Nt; asi patnáct ročně).
+# Dotazy jsou malé, po senátech se nedělí.
+REJSTRIKY_VZACNE = ("skno", "pzo", "cul", "tul", "to", "tmo", "co", "cmo", "nt")
 # Téměř vždy jen procesní rozhodnutí (přikázání věci, určení příslušnosti).
 PROCESNI_REJSTRIKY = {"nd", "td", "ntd"}
 # Senáty pro dělení dotazu, když celý rejstřík spadne.
@@ -109,8 +114,9 @@ def pocet_radku(html):
 
 
 def parse_seznam(html):
-    """Řádky výsledků hledání -> záznamy (jen Nejvyšší soud, ne nižší soudy
-    ze Sbírky, které databáze také drží)."""
+    """Řádky výsledků hledání -> záznamy. Databáze drží i rozhodnutí nižších
+    soudů vybraná do Sbírky: ta mají v `nazev` a `meta.soud_vydal` svůj soud
+    a nemají senát – číslo by se pletlo se senáty NS (výběr „Senáty NS")."""
     soup = BeautifulSoup(html, "html.parser")
     out = []
     for row in soup.select("table#tabl tr"):
@@ -118,8 +124,8 @@ def parse_seznam(html):
         if not odkaz:
             continue
         soud = row.select_one("td.td-short-wrap")
-        if soud and "Nejvyšší soud" not in soud.get_text(" ", strip=True):
-            continue
+        soud = soud.get_text(" ", strip=True) if soud else ""
+        nizsi = soud if soud and "Nejvyšší soud" not in soud else ""
         spz = odkaz.get_text(" ", strip=True)
         ids = row.select_one("input[name='ids']")
         unid = (ids.get("value") if ids else "") or ""
@@ -139,10 +145,13 @@ def parse_seznam(html):
         if not rejstrik:
             m = REJSTRIK_RE.match(spz)
             rejstrik = m.group(1) if m else ""
+        meta = {"kategorie": kategorie.get_text(strip=True) if kategorie else ""}
+        if nizsi:
+            senat, meta["soud_vydal"] = None, nizsi
         out.append(model.novy_zaznam(
-            "ns", f"ns:{unid.upper()}", spz=spz, url=abs_url(odkaz.get("href", "")) or
+            "ns", f"ns:{unid.upper()}", nazev=nizsi, spz=spz, url=abs_url(odkaz.get("href", "")) or
             DETAIL.format(unid=unid), pdf=pdf, senat=senat, rejstrik=rejstrik,
-            meta={"kategorie": kategorie.get_text(strip=True) if kategorie else ""},
+            meta=meta,
             procesni_meta=(rejstrik or "").lower() in PROCESNI_REJSTRIKY,
         ))
     return out
@@ -345,7 +354,8 @@ class NS:
         dotazu = 0
         for rejstriky, senaty in ((REJSTRIKY_CIVILNI, SENATY_CIVILNI),
                                   (REJSTRIKY_TRESTNI, SENATY_TRESTNI),
-                                  (REJSTRIKY_STANOVISKA, None)):
+                                  (REJSTRIKY_STANOVISKA, None),
+                                  (REJSTRIKY_VZACNE, None)):
             for rej in rejstriky:
                 dotaz = f"[spzn2]={rej} AND [datum_predani_na_web]>={datum}"
                 dotazu += 1

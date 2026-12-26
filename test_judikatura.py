@@ -899,8 +899,16 @@ U1, U2, U3 = "A" * 32, "B" * 32, "C" * 32
 out = ns.parse_seznam(seznam(radek_seznamu(U1, "23 Cdo 418/2026"),
                              radek_seznamu(U2, "7 Cmo 5/2025", soud="Vrchní soud v Praze"),
                              radek_seznamu(U3, "22 Nd 55/2026", pdf=False, ids=False)))
-check("jen Nejvyšší soud, ne nižší soudy ze Sbírky", [z["id"] for z in out] == [f"ns:{U1}", f"ns:{U3}"],
+check("i nižší soudy ze Sbírky", [z["id"] for z in out] == [f"ns:{U1}", f"ns:{U2}", f"ns:{U3}"],
       str([z["id"] for z in out]))
+nizsi = out.pop(1)
+check("nižší soud: v názvu je, kdo rozhodl, a číslo senátu se neplete se senáty NS",
+      nizsi["nazev"] == "Vrchní soud v Praze" and nizsi["senat"] is None and nizsi["rejstrik"] == "Cmo"
+      and out[0]["nazev"] == "" and "soud_vydal" not in out[0]["meta"], str(nizsi))
+uvod = analyza.hlavicka(nizsi)
+check("nižší soud: AI se dozví skutečný soud, ne Nejvyšší",
+      "Soud: Vrchní soud v Praze" in uvod and "Nejvyšší" not in uvod.split("Pokyn")[0]
+      and "Název věci" not in uvod, uvod)
 check("odkaz na detail a PDF", out[0]["url"] == DETAIL_URL.format(U1)
       and out[0]["pdf"].startswith(ns.HOST + "/Judikatura/att.nsf/") and out[1]["pdf"] == "")
 check("senát, rejstřík, kategorie", out[0]["senat"] == 23 and out[0]["rejstrik"] == "Cdo"
@@ -1035,7 +1043,7 @@ check("hledá se po rejstřících od data zveřejnění",
       ("[spzn2]=cdo AND [datum_predani_na_web]>=14.09.2026", 1) in hledane
       and ("[spzn2]=cdo AND [datum_predani_na_web]>=14.09.2026", 3) in hledane
       and all(any(f"[spzn2]={r} AND" in q for q, _ in hledane)
-              for r in ns.REJSTRIKY_CIVILNI + ns.REJSTRIKY_TRESTNI))
+              for r in ns.REJSTRIKY_CIVILNI + ns.REJSTRIKY_TRESTNI + ns.REJSTRIKY_VZACNE))
 check("rejstřík, který spadne, se zkusí ještě jednou a pak po senátech",
       [q for q, _ in hledane].count("[spzn2]=tdo AND [datum_predani_na_web]>=14.09.2026") == 2
       and sum(1 for q, _ in hledane if q.startswith("[spzn1]=") and "tdo" in q) == len(ns.SENATY_TRESTNI))
@@ -1094,7 +1102,8 @@ check("NS nedostupná: deska se vezme, výpadek je chyba pro orchestr",
 web = Web(lambda dotaz, start: Odp(500, "<html>Field is too large (32K)</html>"), PRAZDNA_DESKA)
 adapter = ns.NS(session_factory=web.session)
 adapter.objev(date(2026, 9, 14), date(2026, 9, 24))
-ocekavano = 2 * (len(ns.REJSTRIKY_CIVILNI) + len(ns.REJSTRIKY_TRESTNI) + len(ns.REJSTRIKY_STANOVISKA)) \
+ocekavano = 2 * (len(ns.REJSTRIKY_CIVILNI) + len(ns.REJSTRIKY_TRESTNI) + len(ns.REJSTRIKY_STANOVISKA)
+                 + len(ns.REJSTRIKY_VZACNE)) \
     + 2 * ns.SENATU_NA_ZKOUSKU * (len(ns.REJSTRIKY_CIVILNI) + len(ns.REJSTRIKY_TRESTNI))
 check("NS vrací jen 500: dělení po senátech se po třech neúspěšných vzdá, výpadek je chyba",
       pocet_hledani(web) == ocekavano and adapter.chyby and "žádný" in adapter.chyby[0],
