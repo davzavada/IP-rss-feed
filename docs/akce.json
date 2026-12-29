@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T04:06:40+00:00",
+  "generated": "2026-12-29T04:07:19+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
@@ -7,7 +7,7 @@
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
       "pocet": 22,
-      "stazeno": "2026-12-28T04:06:37+00:00",
+      "stazeno": "2026-12-29T04:07:14+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -18,7 +18,7 @@
       "barva": "#6d28d9",
       "url": "https://www.prf.cuni.cz/events",
       "pocet": 4,
-      "stazeno": "2026-12-28T04:06:39+00:00",
+      "stazeno": "2026-12-29T04:07:16+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "3eca147729f90889"
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 0,
-      "stazeno": "2026-12-28T04:06:40+00:00",
+      "stazeno": "2026-12-29T04:07:19+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "57b5ed01a3e1e8c5"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-28T04:06:40+00:00",
+      "stazeno": "2026-12-29T04:07:19+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
@@ -102,37 +102,6 @@
       "detail_pokusy": 1,
       "oblasti": [],
       "oblasti_klic": "0081288c8db5"
-    },
-    {
-      "id": "87b634e4ed40b4d9824c",
-      "poradatel": "PFUK",
-      "datum": "2026-11-13",
-      "zacatek": "09:00",
-      "konec": "",
-      "nazev": "The EU Inc.: A New Challenge for Company Law in Europe?",
-      "misto": "Právnická fakulta Univerzity Karlovy v Praze, místnost 120",
-      "forma": "prezencne",
-      "lektori": [
-        "Prof. Caroline Coupet",
-        "Prof. Jesper Lau Hansen",
-        "Prof. Katarzyna Bilewska",
-        "Prof. Corrado Malberti",
-        "Prof. Kristián Csach",
-        "Prof. Sebastian Mock",
-        "dr. Klára Hurychová",
-        "doc. Bohumil Havel"
-      ],
-      "cena": "700 Kč bez DPH (847 Kč vč. DPH)",
-      "anotace": "Mezinárodní konference se zaměří na návrh tzv. EU Inc. a jeho možné dopady na evropské a národní právo obchodních korporací. Program nabídne národní reporty odborníků z různých evropských jurisdikcí a následnou plenární panelovou diskusi.",
-      "url": "https://www.prf.cuni.cz/aktuality/eu-inc-a-new-challenge-company-law-europe",
-      "detail_pokusy": 2,
-      "z_detailu": [
-        "misto"
-      ],
-      "oblasti": [
-        "korporace"
-      ],
-      "oblasti_klic": "f704b5a1ae43"
     },
     {
       "id": "fe409db7cfa3af11afc0",
