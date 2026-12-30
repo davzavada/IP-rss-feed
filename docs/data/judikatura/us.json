@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T04:01:23Z",
+ "generated": "2026-12-30T08:15:30Z",
  "soud": "us",
  "okno_od": "2026-11-01",
  "polozky": [
@@ -14,12 +14,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-3173-26_1",
    "soudce": "Michal Bartoň",
-   "heslo": "",
-   "shrnuti": "",
-   "oblasti": [],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "heslo": "Procesní pochybení soudce nezakládá jeho podjatost",
+   "shrnuti": "Stěžovatelka napadla rozhodnutí, jimiž soudy zamítly její žalobu pro zmatečnost založenou na tom, že o žalobě na obnovu řízení v pracovněprávním sporu rozhodla podjatá soudkyně, která odmítla odročit jednání a námitku podjatosti nepředložila nadřízenému soudu. Ústavní soud porušení práva na soudní ochranu ani na zákonného soudce neshledal a stížnost odmítl jako zjevně neopodstatněnou. Okolnosti, které spočívají jen v postupu soudce v projednávané věci, jeho podjatost nezakládají ani v řízení o žalobě pro zmatečnost; je třeba prokázat jeho osobní vztah k věci, účastníkům nebo jejich zástupcům.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": false
   },
   {
    "id": "us:4-3144-26_1",
@@ -32,14 +32,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-3144-26_1",
    "soudce": "Michal Bartoň",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Restituční náhrada je splatná tři roky po výzvě",
+   "shrnuti": "Stěžovatelka napadla rozhodnutí, jimiž soudy zamítly jako předčasnou její žalobu proti Státnímu pozemkovému úřadu na peněžitou náhradu za nevydané pozemky. Ústavní soud porušení práva na soudní ochranu, vlastnictví ani rovnosti restituentů neshledal: tříletá lhůta podle § 16 odst. 1 zákona o půdě je hmotněprávní, pohledávka se stává splatnou až jejím uplynutím a spor o ocenění ani věk oprávněné osoby na tom nic nemění. Stížnost odmítl jako zjevně neopodstatněnou, protože nárok nezanikl, jen jej zatím nelze uplatnit u soudu, a tvrzení o dřívější výzvě z roku 2008 přišlo až v odvolání, tedy pozdě.",
    "oblasti": [
     "vecna_prava"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:4-3044-26_1",
@@ -52,14 +50,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-3044-26_1",
    "soudce": "Michal Bartoň",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Názor dítěte lze zjistit prostřednictvím OSPOD",
+   "shrnuti": "Otec napadl prozatímní rozhodnutí Obvodního soudu pro Prahu 4, které omezilo jeho styk s nezletilým synem na dvě hodiny každý lichý víkend a zamítlo jeho vlastní návrh. Ústavní soud porušení práva na péči o dítě ani práva na spravedlivý proces neshledal a stížnost odmítl jako zjevně neopodstatněnou, protože rozhodnutí mělo zákonný podklad, vydal je příslušný soud a nebylo svévolné. Dítě nemusel soud slyšet osobně: vzhledem k jeho nízkému věku a konfliktu rodičů stačily pohovory vedené orgánem sociálně-právní ochrany dětí.",
    "oblasti": [
-    "rodina_dedictvi"
+    "rodina_dedictvi",
+    "ustavni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:3-817-26_1",
@@ -72,12 +69,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-817-26_1",
    "soudce": "Jan Svatoň",
-   "heslo": "",
-   "shrnuti": "",
-   "oblasti": [],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "heslo": "Hodnota zajištěných nemovitostí smí převýšit pohledávku",
+   "shrnuti": "Stěžovatel napadl předběžné opatření, kterým mu soudy na návrh společnosti Manoth Property zakázaly nakládat s nemovitostmi, a namítal porušení práva na spravedlivý proces a na ochranu majetku, mimo jiné proto, že hodnota nemovitostí několikanásobně převyšuje žalovanou částku. Ústavní soud porušení neshledal, protože neústavnost může plynout až ze zásadního nepoměru mezi případnou pohledávkou a jejím zajištěním a obavy o schopnost žalovaných dostát závazkům byly důvodné. Předběžnému opatření nebrání ani to, že vkladové řízení začalo dříve, než byl podán návrh na jeho nařízení, ani dopad na třetí osoby, a stížnost je proto zjevně neopodstatněná.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": false
   },
   {
    "id": "us:3-3670-25_1",
@@ -90,14 +87,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-3670-25_1",
    "soudce": "Jan Svatoň",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Zjevně nepřiměřená obrana není nutnou obranou",
+   "shrnuti": "Stěžovatel, odsouzený za těžké ublížení na zdraví, napadl usnesení Nejvyššího soudu a tvrdil, že poškozeného bodl nožem do krku v nutné obraně; konflikt podle soudů vyvolal sám, když nakopl psa. Ústavní soud porušení presumpce neviny ani práva na život neshledal: soudy se nutnou obranou podrobně zabývaly a uzavřely, že obrana byla způsobu a intenzitě útoku zcela zjevně nepřiměřená. Stížnost odmítl jako zjevně neopodstatněnou, protože vina nestála na osamocené výpovědi jednoho z účastníků konfliktu, ale také na nezúčastněném svědkovi a na výpovědích samotného stěžovatele, a pro pravidlo in dubio pro reo tak nebyl důvod.",
    "oblasti": [
     "trestni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:3-3219-26_1",
@@ -110,14 +105,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-3219-26_1",
    "soudce": "Veronika Křesťanová",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Zdržovací žaloba vyžaduje trvající nebo hrozící zásah",
+   "shrnuti": "Stěžovatelé napadli rozhodnutí, kterými soudy zamítly jejich žalobu, aby se sousedé zdrželi snímání jejich nemovitostí kamerou. Ústavní soud porušení práva na soukromí ani práva na soudní ochranu neshledal a stížnost odmítl jako zjevně neopodstatněnou: pro zdržovací nárok není podstatné, zda kamera nemovitosti snímala v minulosti, ale zda zásah trvá v době rozhodnutí soudu nebo reálně hrozí. Protože sousedé kameru sklopili a obnovení snímání nehrozilo, nemusely soudy provádět test proporcionality ani použít pravidla GDPR.",
    "oblasti": [
-    "osobnost_media"
+    "osobnost_media",
+    "gdpr"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:3-3086-26_1",
@@ -130,14 +124,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-3086-26_1",
    "soudce": "Daniela Zemanová",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Neuznané cizí odsouzení český soud nezahladí",
+   "shrnuti": "Stěžovatel, kterému německé odsouzení bránilo v přijetí do Armády České republiky, napadl usnesení Krajského soudu v Praze, jímž neuspěl s žádostí o zahlazení tohoto odsouzení. Ústavní soud porušení práva na soudní ochranu ani dalších namítaných práv neshledal a stížnost odmítl jako zjevně neopodstatněnou. Český soud může podle § 364a trestního řádu zahladit cizozemské odsouzení, jen pokud bylo zapsáno do rejstříku trestů na základě uznání nebo rozhodnutí Nejvyššího soudu; jinak je k zahlazení příslušný výhradně stát, kde bylo odsouzení vydáno.",
    "oblasti": [
     "trestni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:3-2576-26_1",
@@ -150,14 +142,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2576-26_1",
    "soudce": "Milan Hulmák",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Úřad v dávkovém řízení nepřezkoumává vyúčtování energií",
+   "shrnuti": "Stěžovatelka napadla usnesení Nejvyššího správního soudu ve sporu o snížení doplatku a příspěvku na bydlení, do jejichž výpočtu Úřad práce promítl přeplatek z vyúčtování elektřiny, podle ní chybného. Ústavní soud porušení práva na pomoc v hmotné nouzi ani na soudní ochranu neshledal: správní orgán nesmí v řízení o dávkách autoritativně přezkoumávat správnost vyúčtování, ta je věcí sporu mezi odběratelem a dodavatelem, a vrácený přeplatek proto započítal správně. Stížnost odmítl jako zjevně neopodstatněnou a odmítl i námitku diskriminace vlastníků domů, protože srovnatelné náklady podle zákona zahrnují i údržbu nemovitosti.",
    "oblasti": [
     "socialni_cizinci"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:3-2249-26_1",
@@ -170,12 +160,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2249-26_1",
    "soudce": "Milan Hulmák",
-   "heslo": "",
-   "shrnuti": "",
-   "oblasti": [],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "heslo": "Vyvlastnitel nemusí přistoupit na podmínky vlastníka",
+   "shrnuti": "Stěžovatel napadl rozsudky správních soudů, které potvrdily vyvlastnění jeho podílu na pozemcích pro obchvat Pardubic ve prospěch Ředitelství silnic a dálnic, a tvrdil, že předchozí jednání o výkupu bylo jen formální a cena vycházela z vadného posudku. Ústavní soud porušení vlastnického práva ani práva na soudní ochranu neshledal: vyvlastnitel nemusí přijmout požadovanou cenu ani rozšířit předmět výkupu a správní soudy zkoumají nabídkovou cenu jen potud, zda její excesivně nízká výše nesvědčí o nabídce učiněné pouze naoko. Stížnost odmítl jako zjevně neopodstatněnou, protože jednání trvalo přes rok a ztroskotalo na požadavku vykoupit další pozemek; k rozšíření vyvlastnění přitom nestačí, že se užívání zbylých nemovitostí může ztížit.",
+   "oblasti": [
+    "vecna_prava",
+    "spravni"
+   ],
+   "procesni": false
   },
   {
    "id": "us:3-2203-26_2",
@@ -188,14 +179,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2203-26_2",
    "soudce": "Daniela Zemanová",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Příkaz k prohlídce smí vycházet z úředních záznamů",
+   "shrnuti": "Dva manažeři a jejich zaměstnavatelka napadli příkazy k domovním prohlídkám a prohlídkám jiných prostor, vydané kvůli podezření z manipulace s aukcemi na podporu výroby elektřiny a tepla a z dotačního podvodu, i postup policie při prohlídkách. Ústavní soud porušení základních práv neshledal a stížnosti odmítl jako zjevně neopodstatněné: i stručný příkaz obstojí, je-li individualizovaný, a soud v něm smí odkázat na úřední záznamy a převzít formulace z návrhu státního zástupce. Nepřítomnost zástupce České advokátní komory při prohlídce bytu, kde se vykonává advokacie, může namítat advokát nebo jeho klient, nikoli podezřelý, který v bytě jen bydlí.",
    "oblasti": [
     "trestni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:3-1764-26_1",
@@ -208,14 +197,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-1764-26_1",
    "soudce": "Milan Hulmák",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Obstrukce dlužníka v insolvenci mohou být trestné",
+   "shrnuti": "Stěžovatel napadal své odsouzení k peněžitému trestu za porušení povinnosti v insolvenčním řízení: předběžné insolvenční správkyni neposkytl součinnost, nepředložil úplný seznam majetku a řetězil námitky podjatosti. Ústavní soud porušení práva na spravedlivý proces neshledal a stížnost odmítl jako zjevně neopodstatněnou. Trestní postih podle něj neodporuje zásadě subsidiarity trestní represe, protože vzhledem k rozsahu a intenzitě jednání by jiné prostředky nebyly účinné, a na vině nic nemění ani to, že věřitelé po letech insolvenční návrhy stáhli.",
    "oblasti": [
-    "trestni"
+    "trestni",
+    "insolvence"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:3-1633-26_1",
@@ -228,14 +216,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-1633-26_1",
    "soudce": "Daniela Zemanová",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Péče o děti nevylučuje nepodmíněný trest",
+   "shrnuti": "Stěžovatel, odsouzený za pohlavní zneužití a ohrožování výchovy dítěte, napadl rozhodnutí Vrchního soudu v Praze, který mu podmíněný trest zpřísnil na čtyři a půl roku vězení, a navazující usnesení Nejvyššího soudu; namítal nedostatečné odůvodnění, dopad na své nezletilé děti a délku řízení. Ústavní soud porušení práva na soudní ochranu ani na rodinný život neshledal a stížnost odmítl jako zjevně neopodstatněnou, protože odvolací soud trest uložil v dolní polovině sazby a důvody zpřísnění vyložil stručně, ale srozumitelně. Zájem dítěte na péči odsouzeného rodiče nepřeváží vždy nad zájmem na potrestání pachatele, zvlášť když o děti řádně pečuje druhý rodič.",
    "oblasti": [
     "trestni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:3-1472-26_1",
@@ -248,12 +234,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-1472-26_1",
    "soudce": "Jan Svatoň",
-   "heslo": "",
-   "shrnuti": "",
-   "oblasti": [],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "heslo": "Spor o bagatelní náklady vyžaduje mimořádné okolnosti",
+   "shrnuti": "Stěžovatelka napadla výrok Městského soudu v Praze, který jí nepřiznal náhradu nákladů řízení o žalobě proti nečinnosti Ministerstva vnitra, vzaté zpět poté, co ministerstvo rozhodlo o jejím státním občanství; namítala porušení práva na soudní ochranu a na majetek. Ústavní soud stížnost odmítl jako zjevně neopodstatněnou, protože rozhodnutí o nákladech přezkoumává jen omezeně a u bagatelní částky, zde 10 140 Kč, musí být dány mimořádné okolnosti, které věc činí ústavně významnou. Vysvětlit je má především stěžovatel, stěžovatelka je však ani netvrdila.",
+   "oblasti": [
+    "spravni",
+    "civilni_proces"
+   ],
+   "procesni": false
   },
   {
    "id": "us:3-1130-26_2",
@@ -266,14 +253,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-1130-26_2",
    "soudce": "Jan Svatoň",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Informace o zpoždění splátek nemění splatnost úvěru",
+   "shrnuti": "Společnost ITT REAL CZ napadala rozhodnutí, jimiž soudy odmítly zastavit exekuce vedené pro její úvěrové dluhy vůči společnosti Zoxo Financial. Tvrdila, že si strany e-mailem dohodly novou splatnost, soudy však e-mail vyhodnotily jen jako informaci o opožděných splátkách, nikoli jako návrh na změnu závazku. Ústavní soud porušení práva na soudní ochranu neshledal a stížnost odmítl jako zjevně neopodstatněnou, protože tento závěr není v extrémním rozporu s provedenými důkazy.",
    "oblasti": [
+    "zavazky",
     "civilni_proces"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:2-756-26_1",
@@ -286,12 +272,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-756-26_1",
    "soudce": "Jiří Přibáň",
-   "heslo": "",
-   "shrnuti": "",
-   "oblasti": [],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "heslo": "Vzdálená podmínka škody nezakládá příčinnou souvislost",
+   "shrnuti": "Stěžovatelka napadla odmítnutí dovolání ve sporu, v němž po dražebníkovi Královské dražební a původní vlastnici bytu Zuzana Property požadovala náhradu škody za neplatnou dražbu, a namítala porušení práva na přístup k soudu a práva na majetek. Ústavní soud porušení neshledal, protože Nejvyšší soud dostatečně vysvětlil, proč chybí příčinná souvislost: dražba byla neplatná kvůli zrušení exekučního titulu. To, že si vlastnice bytu nevybírala datovou schránku a dražbě nezabránila, bylo jen vzdálenou podmínkou, nikoli adekvátní příčinou škody, a stížnost je proto zjevně neopodstatněná.",
+   "oblasti": [
+    "skoda",
+    "civilni_proces"
+   ],
+   "procesni": false
   },
   {
    "id": "us:2-3290-26_1",
@@ -304,14 +291,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-3290-26_1",
    "soudce": "Veronika Křesťanová",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Návrh proti územnímu plánu nelze dodatečně rozšířit",
+   "shrnuti": "Společnost F.A.Dvořák a další stěžovatelka napadly rozsudky správních soudů, které zamítly jejich návrh na zrušení části územního plánu města Brna; vadilo jim, že je soud nevyzval k upřesnění návrhu, který vedle dvou označených pozemků mířil i na blíže neurčené „další pozemky“. Ústavní soud porušení práva na soudní ochranu neshledal a stížnost odmítl jako zjevně neopodstatněnou. Je-li návrh na zrušení opatření obecné povahy alespoň zčásti projednatelný, nelze jej rozšiřovat na dosud nenapadené části, a soud proto navrhovatele nemůže vyzvat k upřesnění, které by takové rozšíření umožnilo.",
    "oblasti": [
-    "stavebni_zp"
+    "stavebni_zp",
+    "spravni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:2-3225-26_1",
@@ -324,14 +310,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-3225-26_1",
    "soudce": "Martin Smolek",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Vazba musí zohlednit předchozí zahraniční detenci",
+   "shrnuti": "Stěžovatel stíhaný pro drogovou trestnou činnost napadal své vzetí do útěkové a předstižné vazby a namítal, že soudy nezohlednily jeho téměř devítiměsíční detenci na Filipínách. Ústavní soud porušení osobní svobody ani práva na soudní ochranu neshledal a stížnost odmítl jako zjevně neopodstatněnou. K předchozí zahraniční detenci musí soud přihlédnout už při prvním rozhodnutí o vazbě, nemusí však kvůli ní automaticky splnit stejné požadavky, jaké platí pro prodlužování vazby vykonávané v České republice.",
    "oblasti": [
     "trestni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:2-3196-26_1",
@@ -344,12 +328,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-3196-26_1",
    "soudce": "Martin Smolek",
-   "heslo": "",
-   "shrnuti": "",
-   "oblasti": [],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "heslo": "Rehabilitace sama nezakládá příplatek k důchodu",
+   "shrnuti": "Stěžovatel, soudně rehabilitovaný za nezákonné zbavení osobní svobody v listopadu 1989, napadl rozsudky správních soudů, které potvrdily zamítnutí jeho žádosti o příplatek k důchodu, a namítal porušení práva na soudní ochranu, rovnosti a legitimního očekávání. Ústavní soud porušení neshledal: příplatek podle § 25 odst. 7 zákona o soudní rehabilitaci je jen alternativou k nárokům podle předchozích odstavců, a kdo jejich podmínky nesplňuje, například proto, že mu byla započtena celá doba zaměstnání, na něj nárok nemá. V této části je stížnost zjevně neopodstatněná, námitka ustálené správní praxe je nepřípustná, protože ji stěžovatel řádně neuplatnil už v kasační stížnosti.",
+   "oblasti": [
+    "socialni_cizinci"
+   ],
+   "procesni": false
   },
   {
    "id": "us:2-3168-26_1",
@@ -362,14 +346,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-3168-26_1",
    "soudce": "Martin Smolek",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Rušení obchodů bez jasných kritérií je zneužívající",
+   "shrnuti": "Obchodník s finančními nástroji TF Global Markets (UK) napadl rozhodnutí, podle nichž musí spotřebiteli vyplatit zisk ze zrušených měnových obchodů, protože ujednání o rušení obchodů za ceny zjevně odchýlené od převažující tržní ceny je zneužívající. Ústavní soud porušení práva na soudní ochranu ani vlastnického práva neshledal a stížnost odmítl jako zjevně neopodstatněnou. Závěr, že ujednání bez předem daného zdroje cen a prahu odchylky dává obchodníkovi nepřiměřeně široké uvážení, je srozumitelně odůvodněný a neprovedené důkazy o tržní ceně na něm nemohly nic změnit.",
    "oblasti": [
-    "spotrebitel"
+    "spotrebitel",
+    "finance"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:2-3090-26_1",
@@ -382,12 +365,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-3090-26_1",
    "soudce": "Veronika Křesťanová",
-   "heslo": "",
-   "shrnuti": "",
-   "oblasti": [],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "heslo": "Mlčení k předžalobní výzvě může založit procesní zavinění",
+   "shrnuti": "Společnost PMT Profi Business napadala povinnost nahradit pronajímatelům náklady řízení o vyklizení pronajatých prostor, které bylo zastaveno poté, co pronajímatelé zjistili, že jsou prostory prázdné, a vzali žalobu zpět. Ústavní soud porušení práva na soudní ochranu neshledal a stížnost odmítl jako zjevně neopodstatněnou. Závěr, že zastavení procesně zavinila nájemkyně, není excesivní, protože prostory protokolárně nevrátila, klíče nepředala a na předžalobní výzvu nereagovala, ačkoli mohla sporu zabránit.",
+   "oblasti": [
+    "civilni_proces",
+    "zavazky"
+   ],
+   "procesni": false
   },
   {
    "id": "us:2-3067-26_1",
@@ -400,14 +384,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-3067-26_1",
    "soudce": "Martin Smolek",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Restituci může bránit funkční celek sídliště",
+   "shrnuti": "Stěžovatel napadl rozhodnutí civilních soudů, podle nichž mu pozemky v areálu brněnského sídliště nelze vydat a náleží mu jen náhrada podle zákona o půdě. Ústavní soud porušení vlastnického práva ani práva na soudní ochranu neshledal a stížnost odmítl jako zjevně neopodstatněnou: vydání může bránit i to, že nezastavěné pozemky tvoří se zastavěnými funkční celek, pokud soudy pečlivě zhodnotí skutkový stav a přiměřenost takového omezení. Pro posouzení, zda stavba začala před účinností zákona o půdě, lze vycházet ze zahájení výstavby sídliště jako celku, nikoli prací na jednotlivém pozemku.",
    "oblasti": [
-    "vecna_prava"
+    "vecna_prava",
+    "ustavni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:2-3051-26_1",
@@ -420,12 +403,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-3051-26_1",
    "soudce": "Jiří Přibáň",
-   "heslo": "",
-   "shrnuti": "",
-   "oblasti": [],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "heslo": "Dobrá víra vyžaduje kontrolu zápisu v katastru",
+   "shrnuti": "Stěžovatel napadal rozsudky, podle nichž nenabyl polovinu nemovitostí, protože ji koupil od společnosti Psáry wife, která v katastru nebyla zapsána jako vlastník a sama podíl nenabyla pro neúčinnost předchozí kupní smlouvy. Ústavní soud porušení práva na spravedlivý proces ani práva vlastnit majetek neshledal a stížnost odmítl jako zjevně neopodstatněnou. Dobrá víra nabyvatele musí existovat v době návrhu na vklad, a pokud byl v té době v katastru stále zapsán někdo jiný než prodávající, kupující se ochrany podle § 984 občanského zákoníku dovolat nemůže.",
+   "oblasti": [
+    "vecna_prava",
+    "zavazky"
+   ],
+   "procesni": false
   },
   {
    "id": "us:2-3041-26_1",
@@ -438,14 +422,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-3041-26_1",
    "soudce": "Pavel Šámal",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Nemajetnost pro bezplatnou obhajobu dokládá obviněný",
+   "shrnuti": "Obviněný z podvodů napadl rozhodnutí brněnských soudů, které mu nepřiznaly bezplatnou obhajobu ani obhajobu za sníženou odměnu. Ústavní soud porušení práva na obhajobu a spravedlivý proces neshledal a stížnost odmítl jako zjevně neopodstatněnou: nedostatek prostředků musí osvědčit sám obviněný a soudy nemají povinnost jeho majetkové poměry vyšetřovat. Obviněný sice smí odmítnout sdělit, jak naložil s více než 20 miliony Kč vybranými v hotovosti, jeho tvrzení o nemajetnosti pak ale nelze považovat za dostatečně doložené.",
    "oblasti": [
-    "trestni"
+    "trestni",
+    "ustavni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:2-3027-26_1",
@@ -458,14 +441,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-3027-26_1",
    "soudce": "Pavel Šámal",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Výpověď nezvěstného svědka lze před soudem přečíst",
+   "shrnuti": "Stěžovatelka, odsouzená k deseti letům vězení za prodej pervitinu, po jehož užití poškozená zemřela, napadla rozhodnutí Vrchního soudu v Olomouci a Nejvyššího soudu hlavně proto, že odvolací soud klíčového svědka znovu nevyslechl a jen přečetl jeho dřívější výpovědi. Ústavní soud porušení práva na spravedlivý proces a obhajobu neshledal a stížnost odmítl jako zjevně neopodstatněnou: soud se svědka skutečně snažil vypátrat i předvést, obhájce se účastnil jeho výslechu v přípravném řízení a výpověď nebyla jediným usvědčujícím důkazem. Soudy sice pochybily, když dosud nerozhodly o žádosti o bezplatnou obhajobu, stěžovatelka však měla obhájce po celou dobu a o žádosti lze rozhodnout i zpětně.",
    "oblasti": [
     "trestni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:2-2951-26_1",
@@ -478,15 +459,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-2951-26_1",
    "soudce": "Jiří Přibáň",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Trestní řízení neslouží ke zjištění totožnosti dlužníka",
+   "shrnuti": "Stěžovatel napadl postup policie a státních zastupitelství, která neshledala důvod zahájit úkony trestního řízení a nesdělila mu totožnost ženy, které půjčil 26 900 Kč a kterou chtěl žalovat u civilního soudu; namítal mimo jiné porušení práva na soudní ochranu a na majetek. Ústavní soud porušení základních práv neshledal, protože orgány činné v trestním řízení nemají prostředky trestního řízení používat k tomu, aby věřiteli opatřily údaje pro civilní spor. Nemohou nahradit předchozí neobezřetnost toho, kdo vědomě půjčil peníze osobě s neznámou totožností a sám netvrdí, že spáchala trestný čin, a stížnost je proto zjevně neopodstatněná.",
    "oblasti": [
-    "trestni",
-    "gdpr"
+    "trestni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:2-2837-26_1",
@@ -499,12 +477,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-2837-26_1",
    "soudce": "Jiří Přibáň",
-   "heslo": "",
-   "shrnuti": "",
-   "oblasti": [],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "heslo": "Opožděné dovolání uzavírá cestu k ústavní stížnosti",
+   "shrnuti": "Stěžovatelka napadala rozhodnutí, podle nichž byla v souladu se zákonem převzata do Psychiatrické nemocnice Bohnice, a odmítnutí svého dovolání pro opožděnost. Ústavní soud porušení základních práv neshledal: dovolání bylo podáno po dvouměsíční lhůtě, i kdyby se počítala až od pozdějšího doručení, které tvrdila sama stěžovatelka. Námitkami proti samotnému převzetí se proto nezabýval, protože bez řádně podaného dovolání je v této části ústavní stížnost nepřípustná.",
+   "oblasti": [
+    "civilni_proces"
+   ],
+   "procesni": true
   },
   {
    "id": "us:2-2623-26_1",
@@ -517,14 +495,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-2623-26_1",
    "soudce": "Jiří Přibáň",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Dřívější odsouzení může odůvodnit předstižnou vazbu",
+   "shrnuti": "Stěžovatel stíhaný pro týrání matky ve společném obydlí napadal rozhodnutí, jímž ho krajský soud ponechal v předstižné vazbě a odmítl ji nahradit mírnějšími opatřeními. Ústavní soud porušení osobní svobody neshledal a stížnost odmítl jako zjevně neopodstatněnou: obavu z opakování konkrétně dokládá předchozí odsouzení za obdobné jednání vůči téže poškozené, stíhané jednání ve zkušební době, nesplněná povinnost podrobit se psychologickému poradenství i znalecký posudek. Proti pozdějšímu usnesení okresního soudu o vazbě byla stížnost nepřípustná, protože stěžovatel netvrdil, že proti němu podal opravný prostředek.",
    "oblasti": [
     "trestni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:2-2295-26_1",
@@ -537,14 +513,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-2295-26_1",
    "soudce": "Jiří Přibáň",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Nesoučinnost rodiče může vyloučit pokutu za zmařený styk",
+   "shrnuti": "Otec napadl rozsudky Okresního soudu v Havlíčkově Brodě a Krajského soudu v Hradci Králové, které zamítly jeho návrhy na výkon rozhodnutí o styku s dětmi, zúžily jeho péči a určily výživné. Ústavní soud porušení práva na péči o děti ani na soudní ochranu neshledal: soudy tentokrát posoudily jednotlivé zmařené kontakty zvlášť a vysvětlily, že jejich příčina neležela výlučně na straně matky, protože otec děti opakovaně odmítal převzít. Pokutovat jen jednoho z rodičů, kteří za stav odpovídají oba, není přiléhavé řešení, a stížnost je proto zjevně neopodstatněná; pokud by však matka děti ve svém bydlišti bez přijatelného důvodu nepředala, soudy by k návrhu otce zasáhnout musely.",
    "oblasti": [
-    "rodina_dedictvi"
+    "rodina_dedictvi",
+    "civilni_proces"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:2-1785-26_1",
@@ -557,12 +532,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-1785-26_1",
    "soudce": "Martin Smolek",
-   "heslo": "",
-   "shrnuti": "",
-   "oblasti": [],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "heslo": "Vážný důvod dlouhodobého nájmu se posuzuje objektivně",
+   "shrnuti": "Obec Rančířov napadla usnesení Nejvyššího soudu o odmítnutí dovolání ve sporu, v němž se podle § 2000 občanského zákoníku domáhala zrušení nájmu areálu sjednaného na patnáct let; tvrdila, že Nejvyšší soud nevypořádal její otázky k investicím pronajímatele a ke konkrétním podmínkám smlouvy. Ústavní soud porušení práva na soudní ochranu neshledal a stížnost odmítl jako zjevně neopodstatněnou, protože z usnesení lze seznat, proč obě otázky přípustnost dovolání nezaložily. Nejvyšší soud vyšel z toho, že vážný důvod dlouhodobého závazku se posuzuje objektivně podle všech okolností, zde zejména neobsazenosti a špatného stavu areálu a zájmu nájemce na neměnných podmínkách; investice byly jen jednou z nich.",
+   "oblasti": [
+    "zavazky"
+   ],
+   "procesni": false
   },
   {
    "id": "us:2-1443-26_1",
@@ -575,14 +550,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-1443-26_1",
    "soudce": "Martin Smolek",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Odškodné za průtahy není nutné automaticky valorizovat",
+   "shrnuti": "Stěžovatelka napadala usnesení Nejvyššího soudu, který odmítl její dovolání ve sporu se státem o výši zadostiučinění za nepřiměřeně dlouhé řízení. Ústavní soud porušení práva na soudní ochranu neshledal a stížnost odmítl jako zjevně neopodstatněnou: soudy nemusí základní částky automaticky zvyšovat podle inflace a růstu životní úrovně a Nejvyšší soud mohl odkázat na judikaturu, která se s touto otázkou už vypořádala. Zadostiučinění lze snížit pro počet instancí a zároveň zvýšit za nesprávný postup soudů, pokud část řízení nebyla zatížena závažnými vadami.",
    "oblasti": [
     "skoda"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:2-1170-26_1",
@@ -595,14 +568,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-1170-26_1",
    "soudce": "Jiří Přibáň",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Uniforma nevylučuje čerpání přestávky ve službě",
+   "shrnuti": "Policista napadl rozhodnutí policejních orgánů a správních soudů, které mu nepřiznaly doplacení služebního příjmu za přestávky na jídlo a odpočinek, jež podle něj nemohl fakticky čerpat. Ústavní soud porušení práva na soudní ochranu neshledal a stížnost odmítl jako zjevně neopodstatněnou, protože soudy logicky vysvětlily, že organizace služby skutečný odpočinek umožňovala, a výslechy dalších policistů mohly pro nadbytečnost odmítnout. Účel přestávky nezávisí na tom, zda má policista na sobě stejnokroj nebo u sebe služební zbraň.",
    "oblasti": [
-    "pracovni"
+    "pracovni",
+    "spravni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:1-3366-26_1",
@@ -615,14 +587,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-3366-26_1",
    "soudce": "Dita Řepková",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Nezákonná kampaň neznamená automaticky neplatnost voleb",
+   "shrnuti": "Dvě volební strany a tři fyzické osoby napadly výrok, kterým Krajský soud v Praze zamítl jejich návrh na neplatnost obecních voleb, ačkoli zjistil, že obecní zpravodaj jednostranně propagoval jednu z kandidujících stran. Ústavní soud porušení volebního práva ani práva na soudní ochranu neshledal: české právo nezná absolutní volební vady a pouhá abstraktní možnost, že vada ovlivnila výsledek, ke zrušení voleb nestačí. Stížnost odmítl jako zjevně neopodstatněnou i proto, že stěžovatelé u krajského soudu dosáhli vyslovení neplatnosti hlasování a vedle něj už neplatnost voleb vyslovit nelze.",
    "oblasti": [
-    "osobnost_media"
+    "ustavni",
+    "spravni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:1-3121-26_1",
@@ -635,14 +606,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-3121-26_1",
    "soudce": "Tomáš Langášek",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Odsouzení může stát na výpovědi spoluobžalovaného",
+   "shrnuti": "Stěžovatel napadl rozhodnutí, jimiž ho soudy odsoudily za pokus pojistného podvodu, protože si u spoluobžalovaného objednal fiktivní krádež svého auta, a namítal, že vina stojí jen na výpovědi tohoto spoluobžalovaného. Ústavní soud porušení práva na spravedlivý proces ani presumpce neviny neshledal: výpověď byla v podstatných bodech shodná v přípravném řízení i u hlavního líčení a podporovaly ji nepřímé důkazy, zejména zjištění, že auto někdo odvezl za použití originálního klíče. Stížnost odmítl jako zjevně neopodstatněnou; svědecké výpovědi přečtené u hlavního líčení se souhlasem stran nejsou opomenutými důkazy.",
    "oblasti": [
     "trestni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:1-3109-26_1",
@@ -655,14 +624,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-3109-26_1",
    "soudce": "Kateřina Ronovská",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Opožděný soudní poplatek nezvrátí zastavení řízení",
+   "shrnuti": "Stěžovatel napadl rozhodnutí, jimiž soudy zastavily odvolací řízení ve sporu o vypořádání společného jmění manželů, protože soudní poplatek zaplatil čtyři dny po lhůtě. Ústavní soud porušení práva na přístup k soudu neshledal a stížnost odmítl jako zjevně neopodstatněnou: k poplatku zaplacenému po marném uplynutí lhůty se podle zákona nepřihlíží a soudy nemusí zvažovat délku prodlení, délku řízení ani hodnotu sporu. Poplatník se může bránit jen ve lhůtě k zaplacení, a to žádostí o její prodloužení nebo doložením, že mu hrozí újma z prodlení a poplatek nemohl bez své viny zaplatit.",
    "oblasti": [
-    "rodina_dedictvi"
+    "civilni_proces"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:1-3094-26_1",
@@ -675,14 +642,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-3094-26_1",
    "soudce": "Kateřina Ronovská",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Obnova trestního řízení: nestačí pouhá novost důkazu",
+   "shrnuti": "Stěžovatel, odsouzený za těžké ublížení na zdraví po prohlášení viny, napadl rozhodnutí Okresního soudu v Blansku a Krajského soudu v Brně, které mu nepovolily obnovu řízení. Ústavní soud porušení práva na spravedlivý proces, práva na obhajobu ani presumpce neviny neshledal: soudy nového svědka vyslechly a vysvětlily, proč jeho výpověď nemůže vést k jinému rozhodnutí o vině, trestu ani náhradě újmy. Stížnost odmítl jako zjevně neopodstatněnou i proto, že stěžovatel prohlásil vinu dobrovolně, po řádném poučení a se znalostí právní kvalifikace, takže se nemůže dovolávat omylu.",
    "oblasti": [
     "trestni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:1-3092-26_1",
@@ -695,14 +660,14 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-3092-26_1",
    "soudce": "Tomáš Langášek",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Výluka soudního přezkumu dlouhodobých víz není protiústavní",
+   "shrnuti": "Ukrajinský občan, který přicestoval z Polska, napadl odmítnutí své žaloby proti neudělení víza za účelem strpění pobytu, namítal porušení práva na soudní ochranu, práva na soukromý a rodinný život a zákazu nelidského zacházení a navrhl zrušit zákonnou výluku soudního přezkumu. Ústavní soud porušení neshledal: výluka přezkumu neudělených dlouhodobých víz ústavně obstojí a neuplatní se zejména tam, kde věc spadá do působnosti unijního práva, které soudní přezkum vyžaduje. O takový případ nešlo a neudělení víza do základních práv stěžovatele nezasáhlo, protože z ochrany existujícího soukromého života neplyne nárok na vytvoření podmínek pro jeho vznik a stěžovatel mohl nadále legálně pobývat v Polsku.",
    "oblasti": [
-    "socialni_cizinci"
+    "socialni_cizinci",
+    "ustavni",
+    "spravni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:1-3007-26_1",
@@ -715,15 +680,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-3007-26_1",
    "soudce": "Tomáš Langášek",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Vyhrazené trasy parku si musí návštěvník ověřit",
+   "shrnuti": "Stěžovatel napadl pokutu 15 000 Kč za pohyb mimo vyhrazené trasy v klidovém území Krkonošského národního parku i navazující rozsudky správních soudů a namítal zejména neprokázané zavinění, porušení presumpce neviny a nepřiměřenou sankci. Ústavní soud porušení základních práv neshledal a za ústavně konformní označil výklad, podle něhož zákon neukládá značit vyhrazené trasy v terénu a kdo ví, že je v klidovém území, musí sám aktivně zjistit, kudy smí jít. Skutková zjištění měla racionální základ a výše pokuty byla podrobně odůvodněna, takže stížnost je zjevně neopodstatněná.",
    "oblasti": [
     "stavebni_zp",
     "spravni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:1-2825-26_1",
@@ -736,14 +699,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2825-26_1",
    "soudce": "Dita Řepková",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Na podmíněné propuštění není ústavní nárok",
+   "shrnuti": "Odsouzený napadl usnesení Městského soudu v Praze, který zamítl jeho žádost o podmíněné propuštění, a namítal porušení práva na soudní ochranu, práva na osobní svobodu a zákazu svévole. Ústavní soud porušení neshledal: ústavně zaručené právo na vyhovění takové žádosti neexistuje a i po novele účinné od 1. ledna 2026 musí být splněny všechny tři zákonné podmínky, jejichž posouzení náleží obecným soudům. Městský soud dostatečně zdůvodnil, proč chybí předpoklad vedení řádného života, a neopřel se jen o trestní minulost odsouzeného, takže stížnost je zjevně neopodstatněná.",
    "oblasti": [
-    "trestni"
+    "trestni",
+    "ustavni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:1-2658-26_1",
@@ -756,12 +718,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2658-26_1",
    "soudce": "Jan Wintr",
-   "heslo": "",
-   "shrnuti": "",
-   "oblasti": [],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "heslo": "Úvahu o výši výživného nelze exaktně vyčíslit",
+   "shrnuti": "Matka napadla rozsudek Krajského soudu v Ostravě, který dceři stanovil výživné od otce na 15 000 Kč měsíčně místo 30 000 Kč přiznaných okresním soudem, a namítala zejména nepřezkoumatelnost a svévoli při posouzení příjmů obou rodičů. Ústavní soud porušení základních práv neshledal, protože skutkové závěry o výši výživného přehodnocuje jen při zjevném excesu a závěr o potenciálním příjmu matky 50 000 Kč měsíčně není s důkazy v extrémním rozporu. Popíše-li soud všechny relevantní okolnosti a na jejich základě označí určitou částku za přiměřenou, zde čtvrtinu ceny prodaného bytu započtenou do příjmu otce, není jeho rozhodnutí nepřezkoumatelné.",
+   "oblasti": [
+    "rodina_dedictvi"
+   ],
+   "procesni": false
   },
   {
    "id": "us:1-2494-26_1",
@@ -774,14 +736,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2494-26_1",
    "soudce": "Tomáš Langášek",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Výzva k poplatku u obstrukčních podání",
+   "shrnuti": "Stěžovatel napadl usnesení Nejvyššího soudu, který zastavil dovolací řízení pro nezaplacení soudního poplatku, aniž ho sám k zaplacení vyzval a aniž přihlédl k jeho žádosti o osvobození od poplatků a ustanovení zástupce. Ústavní soud porušení práva na soudní ochranu neshledal a stížnost odmítl jako zjevně neopodstatněnou, protože Nejvyšší soud přesvědčivě a s oporou ve spise vysvětlil, že stěžovatel podává mimořádné množství zjevně bezúspěšných podání a jeho postup je obstrukční. Přihlédl i k tomu, že stěžovatel sedm let brojí proti zastavení exekuce pro dluh, který stát podle dohody s ním dávno zaplatil, takže případný úspěch by na výsledku věci nic nezměnil.",
    "oblasti": [
-    "skoda"
+    "civilni_proces"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:1-2255-26_1",
@@ -794,12 +754,13 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2255-26_1",
    "soudce": "Dita Řepková",
-   "heslo": "",
-   "shrnuti": "",
-   "oblasti": [],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "heslo": "Zjevně nezpůsobilý důkaz soud provést nemusí",
+   "shrnuti": "Stěžovatel napadl rozhodnutí, podle nichž musí společnosti APARTMENT BENEŠOV vydat jako bezdůvodné obohacení 908 800 Kč vybraných z jejího účtu, protože neprokázal, že je použil na rekonstrukci podle příkazní smlouvy. Ústavní soud porušení práva na spravedlivý proces neshledal a stížnost odmítl jako zjevně neopodstatněnou. Soud sice zásadně nemůže uzavřít, že účastník neunesl důkazní břemeno, pokud neprovedl všechny jím navržené důkazy, důkaz zjevně nezpůsobilý prokázat tvrzenou skutečnost ale provádět nemusí, a výslech pracovníků o vyplacených odměnách by původ peněz neprokázal.",
+   "oblasti": [
+    "zavazky",
+    "civilni_proces"
+   ],
+   "procesni": false
   },
   {
    "id": "us:1-1981-26_1",
@@ -812,14 +773,12 @@
    "first_seen": "2026-12-30T04:01:23Z",
    "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1981-26_1",
    "soudce": "Tomáš Langášek",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Policista musí při zákroku sledovat zdravotní stav osoby",
+   "shrnuti": "Policista odsouzený za usmrcení z nedbalosti, protože při zákroku klečel na ležícím muži, který se udusil, napadl rozhodnutí trestních soudů a zpochybňoval skutková zjištění i své zavinění. Ústavní soud porušení práva na soudní ochranu ani presumpce neviny neshledal: soudy vysvětlily, z jakých důkazů vyšly a proč další neprovedly, a není excesivní jejich závěr, že si stěžovatel znatelných známek dušení mohl a měl všimnout, kdyby zdravotní stav poškozeného sledoval. Stížnost odmítl jako zjevně neopodstatněnou, protože jen polemizovala se skutkovými závěry, které nejsou v extrémním rozporu se spisem.",
    "oblasti": [
     "trestni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "us:2-3176-26_1",
