@@ -1,8 +1,74 @@
 {
- "generated": "2026-12-24T04:00:48Z",
+ "generated": "2026-12-30T04:01:23Z",
  "soud": "nss",
  "okno_od": "2026-11-01",
  "polozky": [
+  {
+   "id": "nss:788977",
+   "spz": "2 As 283/2025-85",
+   "ecli": "ECLI:CZ:NSS:2026:2.As.283.2025.85",
+   "druh": "rozsudek",
+   "senat": 2,
+   "rejstrik": "As",
+   "datum": "2026-12-29",
+   "zverejneno": "2026-12-29",
+   "first_seen": "2026-12-30T04:01:23Z",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/788977",
+   "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/788977",
+   "soudce": "Eva Šonková",
+   "heslo": "",
+   "shrnuti": "",
+   "oblasti": [
+    "stavebni_zp"
+   ],
+   "procesni": false,
+   "stav_shrnuti": "pripravuje",
+   "poznamka": "Shrnutí se připravuje."
+  },
+  {
+   "id": "nss:788976",
+   "spz": "3 As 130/2026-46",
+   "ecli": "ECLI:CZ:NSS:2026:3.As.130.2026.46",
+   "druh": "usnesení",
+   "senat": 3,
+   "rejstrik": "As",
+   "datum": "2026-12-29",
+   "zverejneno": "2026-12-29",
+   "first_seen": "2026-12-30T04:01:23Z",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/788976",
+   "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/788976",
+   "soudce": "Jaroslav Vlašín",
+   "heslo": "",
+   "shrnuti": "",
+   "oblasti": [
+    "spravni"
+   ],
+   "procesni": true,
+   "stav_shrnuti": "pripravuje",
+   "poznamka": "Shrnutí se připravuje."
+  },
+  {
+   "id": "nss:788974",
+   "spz": "5 Azs 245/2026-18",
+   "ecli": "ECLI:CZ:NSS:2026:5.Azs.245.2026.18",
+   "druh": "usnesení",
+   "senat": 5,
+   "rejstrik": "Azs",
+   "datum": "2026-12-28",
+   "zverejneno": "2026-12-29",
+   "first_seen": "2026-12-30T04:01:23Z",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/788974",
+   "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/788974",
+   "soudce": "Lenka Matyášová",
+   "heslo": "",
+   "shrnuti": "",
+   "oblasti": [
+    "socialni_cizinci"
+   ],
+   "procesni": true,
+   "stav_shrnuti": "pripravuje",
+   "poznamka": "Shrnutí se připravuje."
+  },
   {
    "id": "nss:788762",
    "spz": "21 Azs 134/2026-56",

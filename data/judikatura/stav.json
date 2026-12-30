@@ -1,17 +1,5 @@
 {
  "ai": {
-  "2026-12-14": {
-   "gemini-flash-lite-latest": {
-    "volani": 50,
-    "vstup": 381466,
-    "vystup": 10024
-   },
-   "gemma-4-31b-it": {
-    "volani": 3,
-    "vstup": 24705,
-    "vystup": 4909
-   }
-  },
   "2026-12-15": {
    "gemini-flash-lite-latest": {
     "volani": 58,
@@ -102,36 +90,37 @@
    }
   },
   "2026-12-27": {},
-  "2026-12-28": {}
+  "2026-12-28": {},
+  "2026-12-29": {}
  },
- "aktualizovano": "2026-12-29T04:01:23Z",
+ "aktualizovano": "2026-12-30T04:01:23Z",
  "soudy": {
   "ns": {
    "chyba": null,
-   "nalezeno": 138,
-   "nove": 8,
-   "objev": "2026-12-29T04:01:23Z",
+   "nalezeno": 165,
+   "nove": 28,
+   "objev": "2026-12-30T04:01:23Z",
    "varovani": [
     "úřední deska (obcanskopravni-a-obchodni-kolegium) má 15 řádků, nejspíš je useknutá"
    ]
   },
   "nss": {
    "chyba": null,
-   "nalezeno": 155,
-   "nove": 13,
-   "objev": "2026-12-29T04:01:23Z"
+   "nalezeno": 192,
+   "nove": 26,
+   "objev": "2026-12-30T04:01:23Z"
   },
   "sdeu": {
    "chyba": null,
-   "nalezeno": 11,
+   "nalezeno": 17,
    "nove": 0,
-   "objev": "2026-12-29T04:01:23Z"
+   "objev": "2026-12-30T04:01:23Z"
   },
   "us": {
    "chyba": null,
-   "nalezeno": 43,
-   "nove": 0,
-   "objev": "2026-12-29T04:01:23Z"
+   "nalezeno": 54,
+   "nove": 42,
+   "objev": "2026-12-30T04:01:23Z"
   }
  }
 }
