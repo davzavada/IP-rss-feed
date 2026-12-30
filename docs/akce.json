@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T04:07:19+00:00",
+  "generated": "2026-12-30T04:12:53+00:00",
   "poradatele": {
     "CAK": {
       "nazev": "Česká advokátní komora",
@@ -7,7 +7,7 @@
       "barva": "#b42318",
       "url": "https://www.cak.cz/vzdelavaci-akce-cak-5",
       "pocet": 22,
-      "stazeno": "2026-12-29T04:07:14+00:00",
+      "stazeno": "2026-12-30T04:12:45+00:00",
       "cesta": "parser",
       "chyba": null,
       "otisk": null
@@ -20,7 +20,7 @@
       "pocet": 4,
       "stazeno": "2026-12-29T04:07:16+00:00",
       "cesta": "ai",
-      "chyba": null,
+      "chyba": "AI výpis nepřečetla (bez odpovědi nebo prázdná stránka)",
       "otisk": "3eca147729f90889"
     },
     "EPRAVO": {
@@ -40,7 +40,7 @@
       "barva": "#be185d",
       "url": "https://www.alai.cz/index.php?up",
       "pocet": 0,
-      "stazeno": "2026-12-29T04:07:19+00:00",
+      "stazeno": "2026-12-30T04:12:52+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "57b5ed01a3e1e8c5"
@@ -51,7 +51,7 @@
       "barva": "#0e7490",
       "url": "https://upv.gov.cz/vzdelavani/kurzy-a-seminare",
       "pocet": 0,
-      "stazeno": "2026-12-29T04:07:19+00:00",
+      "stazeno": "2026-12-30T04:12:53+00:00",
       "cesta": "ai",
       "chyba": null,
       "otisk": "d4f4289df3f215b9"
