@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T04:01:23Z",
+ "generated": "2026-12-30T08:15:30Z",
  "soud": "nss",
  "okno_od": "2026-11-01",
  "polozky": [
@@ -16,14 +16,13 @@
    "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/788977",
    "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/788977",
    "soudce": "Eva Šonková",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Územní plán nevyžaduje hlukovou studii",
+   "shrnuti": "Spolek zdravého bydlení Chrudichromy a spolek Za lepší životní prostředí se proti obci Malá Lhota domáhaly zrušení části územního plánu, která vymezila koridor pro silnici I/43. Nejvyšší správní soud řešil, jak podrobně se musí vlivy koridoru posoudit už v územním plánu, a uzavřel, že hluková studie v této fázi není zákonnou povinností a že podrobné posouzení hluku i variant vedení silnice uvnitř koridoru patří do územního řízení. Vady zásad územního rozvoje nelze namítat v řízení o zrušení územního plánu, a protože jsou zásady pro obec závazné, nezpůsobilo by nezákonnost plánu ani případné procesní pochybení při převzetí koridoru.",
    "oblasti": [
-    "stavebni_zp"
+    "stavebni_zp",
+    "spravni"
    ],
-   "procesni": false,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "nss:788976",
@@ -38,14 +37,12 @@
    "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/788976",
    "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/788976",
    "soudce": "Jaroslav Vlašín",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Určení advokáta k podání ústavní stížnosti",
+   "shrnuti": "Žalobce se soudil s Českou advokátní komorou, která zamítla jeho žádost o určení advokáta k podání ústavní stížnosti, a městský soud řízení zastavil pro nezaplacení soudního poplatku. Nejvyšší správní soud se věcí samou nezabýval a zastavil i řízení o kasační stížnosti, protože žalobce po zamítnutí žádosti o osvobození nezaplatil poplatek v určené patnáctidenní lhůtě. K poplatku zaplacenému po jejím marném uplynutí se nepřihlíží.",
    "oblasti": [
     "spravni"
    ],
-   "procesni": true,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": true
   },
   {
    "id": "nss:788974",
@@ -60,14 +57,13 @@
    "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Html/788974",
    "pdf": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/788974",
    "soudce": "Lenka Matyášová",
-   "heslo": "",
-   "shrnuti": "",
+   "heslo": "Odloučení manželů může odložit správní vyhoštění",
+   "shrnuti": "Cizinka se s Ředitelstvím služby cizinecké policie soudila o správní vyhoštění do Běloruska nebo jiné třetí země, která ji přijme, a pro řízení o kasační stížnosti žádala odkladný účinek, protože v Česku žije s manželem, občanem Ukrajiny. Nejvyšší správní soud dovodil, že odloučení od manžela by citelně zasáhlo do rodinného života a představuje nepoměrně větší újmu, než jakou může odklad způsobit jiným, zvlášť když manželé kvůli válce nemohou společně odejít ani na Ukrajinu. Pobyt bez oprávnění do rozhodnutí o kasační stížnosti neodporuje veřejnému zájmu, který by mohl nad rodinným životem převážit; o samotném vyhoštění tím soud nerozhodl.",
    "oblasti": [
-    "socialni_cizinci"
+    "socialni_cizinci",
+    "spravni"
    ],
-   "procesni": true,
-   "stav_shrnuti": "pripravuje",
-   "poznamka": "Shrnutí se připravuje."
+   "procesni": false
   },
   {
    "id": "nss:788762",
